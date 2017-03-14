@@ -4,7 +4,7 @@ In general if you don't want trash lying around in your database don't remove ma
 
 And **don't manually edit links to a different feed source** on pre-existing feeds. This will in all old articles being sent, which can be hundreds. New feed links *must* go through the initialization process of getting their old articles inserted into its own table in the database.
 
-###Managing the Database
+### Managing the Database
 
 If the database is getting too large, dropping/deleting the database is perfectly fine. The bot will create a new database, just as it did on first startup, and all articles of all feeds of that time will be stored as "seen".
 
