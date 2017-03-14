@@ -1,6 +1,6 @@
 Any configs with an asterisk `*` beside it indicates that it is *required*.
 
-####Definitions:
+#### Definitions:
 
 `Integer` - A whole, positive number.
 
@@ -10,7 +10,7 @@ Any configs with an asterisk `*` beside it indicates that it is *required*.
 
 `Array[String]` - A container enclosed by `[` and `]` with multiple strings inside, separated by commas. Example: `["mythinghere", "mysecondthinghere"]`
 
-##Logging
+## Logging
 
 |Config|Type|Description|
 |----|----|----|
@@ -19,7 +19,7 @@ Any configs with an asterisk `*` beside it indicates that it is *required*.
 |`sendConnectErrs`|Boolean|Log connection failures to on requests to feed URLs.|
 |`showUnfiltered`|Boolean|Log article links/titles that wasn't sent due to failing to pass specified filters.|
 
-##Bot Settings
+## Bot Settings
 
 |Config|Type|Description|
 |----|----|----|
@@ -29,7 +29,7 @@ Any configs with an asterisk `*` beside it indicates that it is *required*.
 |`controllerIds`|Array[String]|User IDs who have access to Bot Controller commands.|
 |`menuColor`|String|The color of the Discord embed menu commands, between 0 and 16777215. Must be an [*integer* color](https://www.shodor.org/stella2java/rgbint.html). Default is `7833753`.|
 
-##Feed Management
+## Feed Management
 
 |Config|Type|Description|
 |----|----|----|
@@ -46,7 +46,7 @@ If you don't already have MySQL installed on your system, [install it](https://d
 
 SQLite on the otherhand requires no setup. It will create the database in the same directory as server.js on first startup.
 
-###Automatic Backup System
+### Automatic Backup System
 The automatic backup system will handle the creation and restoration of corrupted guild profiles in the sources folder with the backups found in in sources/backups folder. Manually adding a backup file will also work, given that the file name is the guild's ID. If you manually edit your sources and for some reason do not check your the validity of your JSON configuration through something like JSONLint, do not enable this as it will overwrite your invalid file.
 
 If this is disabled, only warnings will show that it is an invalid guild profile and will not grab any feeds for that particular guild.
