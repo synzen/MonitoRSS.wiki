@@ -37,7 +37,7 @@ Any configs with an asterisk `*` beside it indicates that it is *required*.
 |`databaseName`*|String|Name of database that will be created and used.|
 |`enableBackups`|Boolean|See [Backup System](#automatic-backup-system)|
 
-###Database Selection
+### Database Selection
 It can be set to `sqlite3` or `mysql`. sqlite3 should be easier to work with since it doesn't require any credentials, and the database is created in the same directory as server.js. If you are working with a large number of feeds, `mysql` may be the more ideal choice as you may encounter a "database is busy/closed" error while using sqlite3 because it is constantly writing to the database while the bot is on its schedule and sqlite3 cannot have simultaneous connections.
 
 Should you wish to try and use MySQL, it is quite simple. If you already have it installed on your system, `npm install mysql` in the server.js directory, set up your credentials in mysqlCred.json, change the `sqltype` to `mysql` in config.json, and you're done!
