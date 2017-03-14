@@ -52,7 +52,7 @@ The automatic backup system will handle the creation and restoration of corrupte
 If this is disabled, only warnings will show that it is an invalid guild profile and will not grab any feeds for that particular guild.
 
 
-##Feed Settings
+## Feed Settings
 
 Config|Type|Description|
 |----|----|----|
