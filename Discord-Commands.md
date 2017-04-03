@@ -10,7 +10,7 @@ Bot controllers are specified through the config via IDs. See config for details
 
 |Command|Input Type|Description|
 |-------|----------|-----------|
-|setgame||Change the 'game' the bot is playing. Setting it to `null` will remove the game.|
+|setgame|Any|Change the 'game' the bot is playing. Setting it to `null` will remove the game.|
 |stats||Show current total number of users and number of guilds that the bot is in.|
 
 ## Guild Manager Commands
