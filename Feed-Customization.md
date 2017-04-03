@@ -8,7 +8,7 @@ I have implemented tags that can be used in custom feeds. I define tags as phras
 |{summary}|Definition of "Summary" varies from feed to feed.|
 |{link}|Link to the article.|
 |{imageX}|X replaced with a number 1-9. Sometimes feed image(s) are available - they will be shown with rsstest.|
-|{date}|The published date of the article. Timezone can be [customized](https://github.com/synzen/Discord.RSS/wiki/Timezone).|
+|{date}|The published date of the article. Timezone can be [customized](https://github.com/synzen/Discord.RSS/wiki/Timezone), as well as its format in config.|
 
 
 Putting tags such as {title}, {description}, {summary}, {author}, {link}, {imageX}, {date} will add the feed's respective information into the text. This can either be in the main message, or in the embed. 
