@@ -9,7 +9,7 @@ If *Input Type* is specified, it will prompt the user for input after the comman
 Bot controllers are specified through the config via IDs. See config for details
 
 |Command|Input Type|Description|
-|-------|----------|-----------|----|
+|-------|----------|-----------|
 |setgame||Change the 'game' the bot is playing. Setting it to `null` will remove the game.|
 |stats||Show current total number of users and number of guilds that the bot is in.|
 
