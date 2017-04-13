@@ -46,7 +46,7 @@ If you don't already have MySQL installed on your system, [install it](https://d
 
 SQLite on the otherhand requires no setup. It will create the database in the same directory as server.js on first startup.
 
-### Backup System
+#### Backup System
 The backup system will handle the creation of backups of guild profiles whenever a change is made, as well as the restoration their restoration if corruption occurs in the sources folder with the backups found in in sources/backups folder. Manually adding a backup file will also work, given that the file name is the guild's ID. If you manually edit your sources and for some reason do not check your the validity of your JSON configuration through something like JSONLint, do not enable this as it will overwrite your invalid file.
 
 If enabled, restoration will be automatic.
