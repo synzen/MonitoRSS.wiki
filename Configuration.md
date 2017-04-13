@@ -8,7 +8,7 @@ Any configs with an asterisk `*` beside it indicates that it is *required*.
 
 `String` - Text that must be enclosed with quotes (`"my text"`).
 
-`Array[String]` - A container enclosed by `[` and `]` with multiple strings inside, separated by commas. Example: `["mythinghere", "mysecondthinghere"]`
+`Array[String]` - A container enclosed by `[` and `]` with multiple strings inside, separated by commas. Example: `["mythinghere", "mysecondthinghere"]` or with a single item: `["myotherthing"]`
 
 ## Logging
 
