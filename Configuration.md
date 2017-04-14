@@ -38,7 +38,7 @@ Any configs with an asterisk `*` beside it indicates that it is *required*.
 |`enableBackups`|Boolean|See [Backup System](#automatic-backup-system)|
 
 ### Database Selection
-It can be set to `sqlite3` or `mysql`. sqlite3 should be easier to work with since it doesn't require any credentials, and the database is created in the same directory as server.js. If you are working with a large number of feeds, `mysql` may be the more ideal choice as you may encounter a "database is busy/closed" error while using sqlite3 because it is constantly writing to the database while the bot is on its schedule and sqlite3 cannot have simultaneous connections.
+It can be set to `sqlite3` or `mysql`. sqlite3 should be easier to work with since it doesn't require any credentials, and the database is created in the same directory as server.js. If you are working with a large number of feeds, `mysql` may be the more ideal choice as you may encounter a "database is busy/closed" error while using sqlite3 (see warning below).
 
 Should you wish to try and use MySQL, it is quite simple. If you already have it installed on your system, `npm install mysql` in the server.js directory, set up your credentials in mysqlCred.json, change the `sqltype` to `mysql` in config.json, and you're done!
 
@@ -46,7 +46,7 @@ If you don't already have MySQL installed on your system, [install it](https://d
 
 SQLite on the otherhand requires no setup. It will create the database in the same directory as server.js on first startup.
 
-**Warning!** When using SQLite and setting the refresh time too low while trying to add/remove feeds *will* cause an error that will stop the bot, printing `Error: SQLITE_MISUSE: Database is closed`. This is because a SQLite database can only handle one connection at a time, and you are trying interact with the database via commands while the RSS module is also trying to interact with the database on its cycle. Thus, *use higher refresh times or use MySQL* to prevent this from happening. There is no possible fix on my side because of the complexity that comes with the RSS module and the commands module being split in two different processes.
+**Warning!** When using SQLite and setting the refresh time too low while trying to add/remove feeds *will* cause an error that will stop the bot, printing `Error: SQLITE_MISUSE: Database is closed`. This is because a SQLite database cannot handle simultaneous, and you are trying interact with the database via commands while the RSS module is also trying to interact with the database on its cycle. Thus, *use higher refresh times or use MySQL* to prevent this from happening. There is no possible fix on my side because of the complexity that comes with the RSS module and the commands module being split in two different processes.
 
 ### Backup System
 The backup system will handle the creation of backups of guild profiles whenever a change is made, as well as the restoration their restoration if corruption occurs in the sources folder with the backups found in in sources/backups folder. Manually adding a backup file will also work, given that the file name is the guild's ID. If you manually edit your sources and for some reason do not check your the validity of your JSON configuration through something like JSONLint, do not enable this as it will overwrite your invalid file.
