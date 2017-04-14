@@ -1,3 +1,9 @@
+## Message Setting:
+
+{empty}
+
+## Embed Settings:
+
 **Color:** 3447003
 
 **Author Title:** {title}
@@ -12,6 +18,7 @@
 
 
 ```javascript
+"message": "{empty}",
 "embedMessage": {
   "enabled": 1,
   "properties": {
@@ -24,7 +31,6 @@
   }
 }
 ```
-
-Example:
+## Preview
 
 ![](http://i.imgur.com/o52242m.png)
