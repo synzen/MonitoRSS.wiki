@@ -17,4 +17,10 @@ Putting tags such as {title}, {description}, {summary}, {author}, {link}, {image
 
 As a side note, the tags are not actually the feed article's direct properties. They often contain HTML and other unsightly things unfit to be sent as human-readable feeds, thus the bot does some translating to clean up the content. I've done what I can with the translation to make the tags, particularly {summary} and {description}, reflect the actual source if you were to go the feed's link.
 
+
+---
+
+
 A special tag, `{empty}`, can be used in a feed's custom message to make it blank, but *only* if an embed is used. If there is no embed, then the message will convert back to the default message.
+
+---
