@@ -24,6 +24,7 @@ Any configs with an asterisk `*` beside it indicates that it is *required*.
 |Config|Type|Description|
 |----|----|----|
 |`token`*|String|Bot token to login.|
+|`enableCommands`|Boolean|Start the command server process after initialization. Disable this to prevent conserve memory/prevent memory buildup when unnecessary.
 |`prefix`*|String|Prefix for [Discord commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands)|
 |`defaultGame`|String|The game that the bot will show as playing on startup.|
 |`controllerIds`|Array[String]|User IDs who have access to Bot Controller commands.|
