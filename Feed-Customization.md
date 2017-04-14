@@ -9,6 +9,7 @@ I have implemented tags that can be used in custom feeds. I define tags as phras
 |{link}|Link to the article.|
 |{imageX}|X replaced with a number 1-9. Sometimes feed image(s) are available - they will be shown with rsstest.|
 |{date}|The published date of the article. Timezone can be [customized](https://github.com/synzen/Discord.RSS/wiki/Timezone), as well as its format in config.|
+|{empty}|A special tag only for custom messages. See below.|
 
 
 
