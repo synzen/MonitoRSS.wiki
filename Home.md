@@ -5,7 +5,7 @@ A "guild" is, in common terms, a server. In essence the only things that must be
 1. **[Starting the Bot](https://github.com/synzen/Discord.RSS/wiki/Starting-the-Bot)**
 
 2. **[Configuration](https://github.com/synzen/Discord.RSS/wiki/Configuration)**
-    * [RSS Guild Profiles](https://github.com/synzen/Discord.RSS/wiki/RSS-Guild-Profiles)
+    * [Guild Profiles](https://github.com/synzen/Discord.RSS/wiki/RSS-Guild-Profiles)
     * [Profile Management](https://github.com/synzen/Discord.RSS/wiki/Profile-Management)
 
 3. **[Discord Commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands)**
