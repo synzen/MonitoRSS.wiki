@@ -32,6 +32,9 @@
 1. Use `forever list` to show the process index, shown as `[#]` to the left.
 2. `forever stop #`
 
+#### Restarting
+**Don't use `forever restart`. This prevents the child process from being killed for certain OS.** Simply stop, then start the bot again.
+
 ## Using systemd
 (credited to [Danpiel](https://github.com/synzen/Discord.RSS/issues/4))
 
