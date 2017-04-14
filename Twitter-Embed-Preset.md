@@ -1,3 +1,9 @@
+## Message Setting
+
+{empty}
+
+## Embed Settings
+
 **Color:** 3447003
 
 **Author Title:** Twitter Name
@@ -12,6 +18,7 @@
 
 
 ```javascript
+"message": "{empty}",
 "embedMessage": {
   "enabled": 1,
   "properties": {
