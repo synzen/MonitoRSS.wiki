@@ -32,6 +32,6 @@
 }
 ```
 
-Example:
+## Preview
 
 ![](http://i.imgur.com/QAFjSxL.png)
