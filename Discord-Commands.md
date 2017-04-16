@@ -1,8 +1,8 @@
 **Each command must start with the prefix defined in config.json.**
 
-Each command will open a menu for you to select the RSS in that channel to modify, except `rssadd` which must have a link after it. Whatever you're trying to customize, if it is a non-URL/number field, you can use tags to add the feed's information. The user must have Manage Channels permission to use the commands.
+Whatever you're trying to customize, if it is a non-URL/number field, you can use tags to add the feed's information. The user must have Manage Channels permission to use the commands.
 
-If *Input Type* is not `Menu`, then it is the argument that comes after the command. e.g. ~rssadd <link> with link as the input type.
+If *Input Type* is `Menu`, it will prompt you for input. Otherwise, it is the argument that comes after the command. e.g. ~rssadd <link> with link as the input type.
 
 ## Bot Controller Commands
 
