@@ -2,7 +2,7 @@
 
 Whatever you're trying to customize, if it is a non-URL/number field, you can use tags to add the feed's information. The user must have Manage Channels permission to use the commands.
 
-If *Input Type* is `Menu`, it will prompt you for input. Otherwise, it is the argument that comes after the command. e.g. ~rssadd <link> with link as the input type.
+If *Input Type* is `Menu`, just typing the command is enough and it will prompt you for input. Otherwise, there is an argument that comes after the command. e.g. ~rssadd <link> with link as the input type.
 
 ## Bot Controller Commands
 
