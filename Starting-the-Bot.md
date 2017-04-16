@@ -10,6 +10,7 @@
     * Directly with `node rssServer.js`
     * With the [forever module](https://www.npmjs.com/package/forever) to automatically restart the bot if it crashes (see below)
     * With systemd (see below)
+    * Anything else you want that keeps it running in the background
 
 
 
@@ -32,8 +33,10 @@
 1. Use `forever list` to show the process index, shown as `[#]` to the left.
 2. `forever stop #`
 
+The bot spawns *two* nodejs processes - one for the RSS module and a child process for the Discord commands module. The forever module may perform different across different OS - but in general *make sure that the child process is killed when you use `forever stop`*. If it isn't killed (which is a known problem on Alpine Linux) you can try using another module, or just manually kill the process. 
+
 #### Restarting
-**Don't use `forever restart`. This prevents the child process from being killed for certain OS.** Simply stop, then start the bot again.
+Don't use `forever restart`. This prevents the child process from being killed for certain OS. Simply stop, then start the bot again.
 
 ## Using systemd
 (credited to [Danpiel](https://github.com/synzen/Discord.RSS/issues/4))
