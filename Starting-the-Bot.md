@@ -36,7 +36,7 @@
 The bot spawns *two* nodejs processes - one for the RSS module and a child process for the Discord commands module. The forever module may perform different across different OS so *make sure that the child process is killed when you use `forever stop`*. If it isn't killed (which is a known problem on Alpine Linux) you can try using another module, or just manually kill the process. 
 
 #### Restarting
-Don't use `forever restart`. This prevents the child process from being killed for certain OS. Simply stop, then start the bot again.
+Avoid using `forever restart`. The issue with child processes and forever (mentioned above) seems to be much more common with this command, particularly for Linux. Simply stop, then start the bot again.
 
 ## Using systemd
 (credited to [Danpiel](https://github.com/synzen/Discord.RSS/issues/4))
