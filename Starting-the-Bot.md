@@ -9,7 +9,7 @@
 7. Start the bot by one of the following methods:
     * Directly with `node rssServer.js`
     * With the [forever module](https://www.npmjs.com/package/forever) to automatically restart the bot if it crashes (see below)
-    * With systemd (see below)
+    * With systemd (see the bottom)
     * Anything else you want that keeps it running in the background
 
 
