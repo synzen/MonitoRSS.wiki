@@ -7,36 +7,35 @@
 5. Copy "Client ID" from that page and [generate an invite link](https://discordapi.com/permissions.html) to invite the bot to your server.
 6. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
 7. Start the bot by one of the following methods:
-    * Directly with `node rssServer.js`
-    * With the [forever module](https://www.npmjs.com/package/forever) to automatically restart the bot if it crashes (see below)
+    * Directly with `node rssServer.js` (this will terminate once SSH is closed since it does not start as a background process)
+    * With [Process Manager 2 module (pm2)](https://www.npmjs.com/package/pm2) to automatically restart the bot if it crashes (see below)
     * With systemd (see the bottom)
     * Anything else you want that keeps it running in the background
 
 
 
-## Using Forever
+## Using PM2
 
-1. `npm install forever -g` in terminal.
+1. `npm install pm2 -g` in terminal.
     * add `sudo` before npm if you have permission issues.
 2. `cd Discord.RSS` assuming your folder is named Discord.RSS
-3. `forever start rssServer.js`
+3. `pm2 start rssServer.js`
 
 #### Realtime Tracking
-1. Use `forever list` to show the process index, shown as `[#]` to the left.
-2. `forever logs # -f` - you'll now be shown a short recent history of the bot logs, and any further
+1. Use `pm2 list` to show the process ID.
+2. `pm2 logs ID -f` - you'll now be shown a short recent history of the bot logs, and any further
 
 #### Complete History of Bot
-1. 1. Use `forever list` to show the `logfile` location as `/my/location/.forever/randomLetters.log`.
-2. `cat /my/location/.forever/randomLetters.log`. This is not realtime tracking.
+1. 1. Use `pm2 show ID` to show the `out log path` location, e.g. `/my/location/.pm2/rssServer-out-0.log`.
+2. `cat /my/location/.pm2/rssServer-out-0.log`. This is not realtime tracking.
 
 #### Stopping the Bot
-1. Use `forever list` to show the process index, shown as `[#]` to the left.
-2. `forever stop #`
-
-The bot spawns *two* nodejs processes - one for the RSS module and a child process for the Discord commands module. The forever module may perform different across different OS so *make sure that the child process is killed when you use `forever stop`*. If it isn't killed (which is a known problem on Alpine Linux) you can try using another module, or just manually kill the process. 
+1. `pm2 stop ID`
 
 #### Restarting
-Avoid using `forever restart`. The issue with child processes and forever (mentioned above) seems to be much more common with this command, particularly for Linux. Simply stop, then start the bot again.
+1. `pm2 restart ID`
+
+The bot spawns *two* nodejs processes - one for the RSS module and a child process for the Discord commands module. This module may perform different across different OS so *make sure that the child process is killed when you use `pm2 stop`*. If it isn't killed you can try using another module, or just manually kill the process. 
 
 ## Using systemd
 (credited to [Danpiel](https://github.com/synzen/Discord.RSS/issues/4))
