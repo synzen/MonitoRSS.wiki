@@ -23,17 +23,17 @@
 
 #### Realtime Tracking
 1. Use `pm2 list` to show the process ID.
-2. `pm2 logs ID -f` - you'll now be shown a short recent history of the bot logs, and any further
+2. `pm2 logs processID -f` - you'll now be shown a short recent history of the bot logs, and any further
 
 #### Complete History of Bot
-1. 1. Use `pm2 show ID` to show the `out log path` location, e.g. `/my/location/.pm2/rssServer-out-0.log`.
+1. 1. Use `pm2 show processID` to show the `out log path` location, e.g. `/my/location/.pm2/rssServer-out-0.log`.
 2. `cat /my/location/.pm2/rssServer-out-0.log`. This is not realtime tracking.
 
 #### Stopping the Bot
-1. `pm2 stop ID`
+1. `pm2 stop processID`.
 
 #### Restarting
-1. `pm2 restart ID`
+1. `pm2 restart processID`.
 
 The bot spawns *two* nodejs processes - one for the RSS module and a child process for the Discord commands module. This module may perform different across different OS so *make sure that the child process is killed when you use `pm2 stop`*. If it isn't killed you can try using another module, or just manually kill the process. 
 
