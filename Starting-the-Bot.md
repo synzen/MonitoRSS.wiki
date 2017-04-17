@@ -8,7 +8,7 @@
 6. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
 7. Start the bot by one of the following methods:
     * Directly with `node rssServer.js` (this will terminate once SSH is closed since it does not start as a background process)
-    * With [Process Manager 2 module (pm2)](https://www.npmjs.com/package/pm2) to automatically restart the bot if it crashes (see below)
+    * With [Process Manager 2 (pm2) module](https://www.npmjs.com/package/pm2) to automatically restart the bot if it crashes (see below)
     * With systemd (see the bottom)
     * Anything else you want that keeps it running in the background
 
