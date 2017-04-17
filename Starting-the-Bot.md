@@ -10,7 +10,7 @@
     * Directly with `node rssServer.js` (this will terminate once SSH is closed since it does not start as a background process)
     * With [Process Manager 2 (pm2) module](https://www.npmjs.com/package/pm2) to automatically restart the bot if it crashes (see below)
     * With systemd (see the bottom)
-    * Anything else you want that keeps it running in the background
+    * Whatever other process manager you want
 
 
 
