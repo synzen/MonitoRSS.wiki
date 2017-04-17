@@ -16,7 +16,7 @@
 
 ## Using PM2
 
-1. `npm install pm2 -g` in terminal.
+1. `npm install -g pm2` in terminal.
     * add `sudo` before npm if you have permission issues.
 2. `cd Discord.RSS` assuming your folder is named Discord.RSS
 3. `pm2 start rssServer.js`
