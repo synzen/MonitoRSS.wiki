@@ -71,3 +71,9 @@ Config|Type|Description|
 |`sendOldMessages`|Boolean|Send unseen messages that were not caught during bot downtime after it has restarted - this may result in message spam. Default is `false`.|
 |`defaultMaxAge`|Integer|The max aged feed in days that the bot will grab on startup if it unexpectedly stops. Default is 1.|
 |`defaultMessage`*|String|If no custom message is defined for a specific feed, this will be the message the feed will fallback to.|
+
+## Advanced
+
+Config|Type|Description|
+|----|----|----|
+|`batchSize`|Integer|Number of requests that must finish before proceeding to the next batch.|
