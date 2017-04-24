@@ -76,4 +76,4 @@ Config|Type|Description|
 
 Config|Type|Description|
 |----|----|----|
-|`batchSize`|Integer|Number of requests that must finish before proceeding to the next batch.|
+|`batchSize`|Integer|Number of requests that must finish before proceeding to the next batch per retrieval cycle.|
