@@ -6,8 +6,9 @@
     * "My Apps" -> "New App" -> Enter "App Name" and optionally add an app icon -> "Create App" -> "Create a Bot User"
 5. Copy "Client ID" from that page and [generate an invite link](https://discordapi.com/permissions.html) to invite the bot to your server.
 6. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
-7. Start the bot by one of the following methods:
-    * Directly with `node rssServer.js` (this will terminate once SSH is closed since it does not start as a background process)
+7. Start the bot with `node rssServer.js`. 
+
+Optionally use a module to keep the process running in the background:
     * With [Process Manager 2 (pm2) module](https://www.npmjs.com/package/pm2) to automatically restart the bot if it crashes (see below)
     * With systemd (see the bottom)
     * Whatever other process manager you want
