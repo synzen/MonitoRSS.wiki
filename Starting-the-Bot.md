@@ -9,9 +9,10 @@
 7. Start the bot with `node rssServer.js`. 
 
 Optionally use a module to keep the process running in the background:
-    * With [Process Manager 2 (pm2) module](https://www.npmjs.com/package/pm2) to automatically restart the bot if it crashes (see below)
-    * With systemd (see the bottom)
-    * Whatever other process manager you want
+
+   * [Process Manager 2 (pm2) module](https://www.npmjs.com/package/pm2) to automatically restart the bot if it crashes (see below)
+   * systemd (see the bottom)
+   * Whatever other process manager you want
 
 
 
