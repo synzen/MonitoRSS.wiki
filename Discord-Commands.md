@@ -25,7 +25,7 @@ For anyone with "Manage Channel" permission in the guild.
 |Command|Input Type|Description|
 |-------|-----------|----|
 |rsshelp||List all the commands.|
-|rssadd|Link|Add feeds for that specific channel.|
+|rssadd|Link|Add feeds for that specific channel. Can add multiple links separated by commas.|
 |rssremove|Menu|Remove feeds.|
 |rssmessage|Menu|Set the custom text message of the feed that will be sent.|
 |rssembed|Menu|Enable and set embed properties to be sent in addition to its regular message.|
