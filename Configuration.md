@@ -65,7 +65,7 @@ Backups will be created regardless of whether it is enabled or disabled.
 Config|Type|Description|
 |----|----|----|
 |`refreshTimeMinutes`|Number|Check for new feeds regularly at every interval specified in minutes. Default is `15`.|
-|`timezone`|String|This is for the {date} tag customization. By default the date will be in UTC if left blank. To add your own timezone, use a timezone from [this list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) under the TZ column.|
+|`timezone`|String|This is for the {date} tag customization. To add your own timezone, use a timezone from [this list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) under the TZ column. Default is UTC.|
 |`timeFormat`|String|Format how {date} is shown. See [details here](http://momentjs.com/docs/#/displaying/format/). Whatever is here, will be inside `.format(<timeFormat>)` Default is `ddd, D MMMM YYYY, h:mm A z`.
 |`maxFeeds`|Integer|The maximum amount of feeds each server is allowed to have. Default is `0` (unlimited).|
 |`sendOldMessages`|Boolean|Send unseen messages that were not caught during bot downtime after it has restarted - this may result in message spam. Default is `false`.|
@@ -77,4 +77,4 @@ Config|Type|Description|
 Config|Type|Description|
 |----|----|----|
 |`batchSize`|Integer|Number of requests that must finish before proceeding to the next batch per retrieval cycle. Defaults to 300.|
-|`restrictCookies`|Boolean|Restrict cookie use to only certain source profiles with `"allowCookies" : true`. Defaults to false.|
+|`restrictCookies`|Boolean|Restrict cookie use to only certain source profiles with `"allowCookies" : true`. Default is false.|
