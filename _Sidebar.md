@@ -20,7 +20,7 @@
     * [Global Subscription](https://github.com/synzen/Discord.RSS/wiki/Global-Subscriptions)
     * [Filtered Subscription](https://github.com/synzen/Discord.RSS/wiki/Filtered-Subscriptions)
 
-7. **[Presets](https://github.com/synzen/Discord.RSS/wiki/Presets)**
+7. **[Examples](https://github.com/synzen/Discord.RSS/wiki/Presets)**
     * [YouTube](https://github.com/synzen/Discord.RSS/wiki/YouTube-Preset)
     * [Twitter](https://github.com/synzen/Discord.RSS/wiki/Twitter-Preset)
 
