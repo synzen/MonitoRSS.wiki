@@ -31,7 +31,7 @@ Optionally use a module to keep the process running in the background:
 1. 1. Use `pm2 show processID` to show the `out log path` location, e.g. `/my/location/.pm2/rssServer-out-0.log`.
 2. `cat /my/location/.pm2/rssServer-out-0.log`. This is not realtime tracking.
 
-### Clearing History
+#### Clearing History
 1. `pm2 flush`
 
 #### Stopping the Bot
