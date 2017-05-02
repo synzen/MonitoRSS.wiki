@@ -7,6 +7,7 @@ A "guild" is, in common terms, a server. In essence the only things that must be
 2. **[Configuration](https://github.com/synzen/Discord.RSS/wiki/Configuration)**
     * [Guild Profiles](https://github.com/synzen/Discord.RSS/wiki/RSS-Guild-Profiles)
     * [Profile Management](https://github.com/synzen/Discord.RSS/wiki/Profile-Management)
+    * [Custom Schedules](https://github.com/synzen/Discord.RSS/wiki/Custom-Schedules)
 
 3. **[Discord Commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands)**
 
@@ -26,6 +27,7 @@ A "guild" is, in common terms, a server. In essence the only things that must be
     * [Twitter](https://github.com/synzen/Discord.RSS/wiki/Twitter-Preset)
 
 7. Other Information
+    * [Cookie Usage](https://github.com/synzen/Discord.RSS/wiki/Cookie-Usage)
     * [Author's Note](https://github.com/synzen/Discord.RSS/wiki/Author's-Note)
     * [RSS Process](https://github.com/synzen/Discord.RSS/wiki/RSS-Process)
     * [Integrate Into Existing Bot](https://github.com/synzen/Discord.RSS/wiki/Integrate-Into-Existing-Bot)
