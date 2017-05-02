@@ -15,7 +15,7 @@ Bot controllers are specified through the config via IDs. See config for details
 |setconfig|Config Name|Change the value of certain configs, effective immediately.|
 |(set/remove)override|Guild ID|Set a specific server's feed limit.|
 |showoverride||Show information about guilds with limit overrides.|
-|(allow/disallow)cookies|Guild ID|Allow a guild to add cookies as an argument to rssadd, and access to `rsscookie`.|
+|(allow/disallow)cookies|User ID|Allow a user to use cookies as an argument to rssadd, and access to `rsscookie`.|
 
 
 ## Guild Manager Commands
