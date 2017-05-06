@@ -76,5 +76,15 @@ Config|Type|Description|
 
 Config|Type|Description|
 |----|----|----|
+|`shards`|Integer|Number of shards to spawn.|
 |`batchSize`|Integer|Number of requests that must finish before proceeding to the next batch per retrieval cycle. Defaults to 300.|
 |`restrictCookies`|Boolean|Restrict cookie use to only certain source profiles with `"allowCookies" : true`. Default is false.|
+|`processorMethod`|String|Define the [processing method](#Processor-Method) of feeds. Default is `"single"`.|
+
+### Processor Method
+
+`"single"` - Default method to handle feeds in sequential batches. Best for small amount of feeds.
+
+`"isolated"` - Similar to single, except it will spawn a separate process for each batch. Best for large amount of feeds that often inhibits timely responses for commands from bot.
+
+`"parallel"` - Handle ALL batches at once, spawning a separate process for each batch. This is the quickest way to handle massive amount of feeds, but also very power hungry. *Only available if database type `mysql` is used.*
