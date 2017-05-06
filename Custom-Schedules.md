@@ -1,1 +1,15 @@
-to be filled
+A custom schedule is a way to put feeds with certain specified words in their links on a separate schedule from everything else. Every schedule is defined in ./schedules with whatever name you want. An example is:
+```js
+{
+    "refreshTimeMinutes": 10,
+    "keywords": [
+        "firstlink.com",
+        "feed43"
+    ]
+}
+```
+Keywords is an array of words that the links must include. Note that this is done with the function `.includes`. This would mean that if you put something like `"a"` into the keywords array, it will trigger all links that has the letter `a` in it.
+
+Any links assigned to a custom schedule (the assignment of links to custom schedules is logged on initialization, specifying what link is assigned to what schedule) will be excluded from the default schedule.
+
+This was created because [feed43](http://feed43.com/) is one particular source where it heavily regulates requests to its feeds, and will ban you if you try to request more than what it allows.
