@@ -6,7 +6,7 @@
     * "My Apps" -> "New App" -> Enter "App Name" and optionally add an app icon -> "Create App" -> "Create a Bot User"
 5. Copy "Client ID" from that page and [generate an invite link](https://discordapi.com/permissions.html) to invite the bot to your server.
 6. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
-7. Start the bot with `node rssServer.js`. 
+7. Start the bot with `node server.js`. 
 
 Optionally use a module to keep the process running in the background:
 
