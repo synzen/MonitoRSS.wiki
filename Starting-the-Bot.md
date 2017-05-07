@@ -1,7 +1,7 @@
 # Setup
 1. Install [Node.js](https://nodejs.org/en/).
 2. Clone bot files into a directory.
-3. Use `npm install` in the directory from terminal/command prompt/etc.
+3. Use `npm install` in the directory from terminal/command prompt/etc to install all dependencies/modules.
 4. Create and get a bot token from https://discordapp.com/developers/applications/me.
     * "My Apps" -> "New App" -> Enter "App Name" and optionally add an app icon -> "Create App" -> "Create a Bot User"
 5. Copy "Client ID" from that page and [generate an invite link](https://discordapi.com/permissions.html) to invite the bot to your server.
