@@ -6,7 +6,7 @@ Any configs with an asterisk `*` beside it indicates that it is *required*.
 
 `Integer` - A whole, positive number.
 
-`Boolean` - Either `true`/`false`, or `1`/`0`.
+`Boolean` - Either `true`/`false`, or `1`/`0` (no quotes).
 
 `String` - Text that must be enclosed with quotes. Example: `"my text"`
 
