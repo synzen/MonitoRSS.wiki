@@ -1,7 +1,7 @@
 The exact process how the RSS process is outlined in rss.js and initializeall.js, but here is a general outline:
 
 ## Startup
-Starting the bot for the first time (every time) will go through the initialization process. The database will be created if it doesn't already exist, either in the same directory as the main file for `sqlite3` or for `mysql` in its own directory. It will check for any changes in all of its guild profiles, and account for unseen feeds according to the configuration set in config.json.
+Starting the bot for the first time (every time) will go through the initialization process. The database will be created if it doesn't already exist, either in the same directory as the main file for `sqlite3` or for `mysql` in its own directory. It will check for any changes in all of its guild profiles, and account for unseen feeds according to the configuration set in config.json. It will also clean the database, and remove any table entries that are not in the any of the feeds' article list.
 
 Once the initialization process has finished, the commands module will then be started as a child process and Discord commands can then be used.
 
@@ -9,7 +9,7 @@ Once the initialization process has finished, the commands module will then be s
 A table will be created with the name `(randomNum)_(metaLink)`, and all the articles of that feed will be inserted into the table as "seen" since they are all old articles. The feed is also added into the guild's profile with `name`, `channel`, and `link`.
 
 ## Feed Grabbing
-On each cycle, it will request the feed, look at *every* article link in the feed, cross reference the feed's table in the database and see if the article exists in the feed's table. It first checks the article's identifier, which may be difference for each feed depending on what properties are available. If it has never seen the article, it will do a second check with the article's title. Finally, if the title does not exist in the database, it will be sent to Discord.
+On each cycle, it will request the feed, look at *every* article link in the feed, cross reference the feed's table in the database and see if the article exists in the feed's table. It first checks the article's identifier, which may be difference for each feed depending on what properties are available. If it has never seen the article, it will do a second check with the article's title. Then it will check if the article's `pubdate` exists and is newer than a day. If it is, it will be sent to Discord. If it does not exist, it will be sent to Discord.
 
 ## Feed Removal
 The feed's table entry will be deleted, and its source will be removed from its guild profile.
