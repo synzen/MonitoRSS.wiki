@@ -68,7 +68,7 @@ Config|Type|Description|
 |`timezone`|String|This is for the {date} tag customization. To add your own timezone, use a timezone from [this list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) under the TZ column. Default is UTC.|
 |`timeFormat`|String|Format how {date} is shown. See [details here](http://momentjs.com/docs/#/displaying/format/). Whatever is here, will be inside `.format(<timeFormat>)` Default is `ddd, D MMMM YYYY, h:mm A z`.
 |`maxFeeds`|Integer|The maximum amount of feeds each server is allowed to have. Default is `0` (unlimited).|
-|`failLimit`|Integer|The maximum amount of consecutive connection failures a link can have before it is ignored on subsequent cycles.|
+|`failLimit`|Integer|The maximum amount of consecutive connection failures a link can have before it is ignored on subsequent cycles. Default is `0` (Unlimited).|
 |`notifyFail`|Boolean|Notify when the `failLimit` has been reached for a link in all Discord channels that it is active in.|
 |`sendOldMessages`|Boolean|Send unseen messages that were not caught during bot downtime after it has restarted - this may result in message spam. Default is `false`.|
 |`defaultMaxAge`|Integer|The max aged feed in days that the bot will grab on startup if it unexpectedly stops. Default is 1.|
