@@ -1,4 +1,6 @@
-You may have experienced some feed links where they work fine in your browser, but the bot won't be able to connect to the feed link. This may be because the feed source requires authentication via cookies. Adding a cookie is possible by adding an argument to rssadd. An example would be `~rssadd somelink.com/rss [cookieKey=cookieValue]`. The cookie must be surrounded by brackets.
+You may have experienced some feed links where they work fine in your browser, but the bot won't be able to connect to the feed link. This may be because the feed source requires authentication via cookies - something that can be created within a browser when connecting to the feed link. By adding a cookie to your feed, the site will be able to authenticate it is a recognized connection and will allow you to retrieve its contents.
+
+Adding a cookie is possible by adding an argument to rssadd. An example would be `~rssadd somelink.com/rss [cookieKey=cookieValue]`. The cookie must be surrounded by brackets.
 
 Cookie access can be restricted by setting the config value `restrictCookies` to true. Then only user IDs found in ./cookieAccessors.json may be allowed access. cookieAccessors.json is in the following format.
 ```js
