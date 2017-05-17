@@ -39,6 +39,7 @@ Any configs with an asterisk `*` beside it indicates that it is *required*.
 |`sqlType`*|String|See [Database Selection](#database-selection)|
 |`databaseName`*|String|Name of database that will be created and used.|
 |`enableBackups`|Boolean|See [Backup System](#automatic-backup-system)|
+|`cleanDatabase`|Boolean|Clean the database of any articles that are not in the current feed lists for all feeds.|
 
 ### Database Selection
 It can be set to `sqlite3` or `mysql`. sqlite3 should be easier to work with since it doesn't require any credentials, and the database is created in the same directory as server.js. If you are working with a large number of feeds, `mysql` may be the more ideal choice as you may encounter a "database is busy/closed" error while using sqlite3 (see warning below).
@@ -65,13 +66,15 @@ Backups will be created regardless of whether it is enabled or disabled.
 Config|Type|Description|
 |----|----|----|
 |`refreshTimeMinutes`|Number|Check for new feeds regularly at every interval specified in minutes. Default is `15`.|
+|`checkTitles`|Boolean|Add title checking to articles to ensure no article with the same title is sent. Only enable this if necessary. Default is `false`.|
 |`timezone`|String|This is for the {date} tag customization. To add your own timezone, use a timezone from [this list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) under the TZ column. Default is UTC.|
 |`timeFormat`|String|Format how {date} is shown. See [details here](http://momentjs.com/docs/#/displaying/format/). Whatever is here, will be inside `.format(<timeFormat>)` Default is `ddd, D MMMM YYYY, h:mm A z`.
 |`maxFeeds`|Integer|The maximum amount of feeds each server is allowed to have. Default is `0` (unlimited).|
 |`failLimit`|Integer|The maximum amount of consecutive connection failures a link can have before it is ignored on subsequent cycles. Default is `0` (Unlimited).|
 |`notifyFail`|Boolean|Notify when the `failLimit` has been reached for a link in all Discord channels that it is active in.|
 |`sendOldMessages`|Boolean|Send unseen messages that were not caught during bot downtime after it has restarted - this may result in message spam. Default is `false`.|
-|`defaultMaxAge`|Integer|The max aged feed in days that the bot will grab on startup if it unexpectedly stops. Default is 1.|
+|`defaultMaxAge`|Integer|The max age (in days) that an article the bot will grab on initialization if `sendOldMessages` is `true`. Default is `1`.|
+|`cycleMaxAge`|Integer|Same as `defaultMaxAge` except instead of initialization, it applies to articles on every cycle. Usually not necessary unless feeds are incorrectly formatted that puts week/month old articles as "new". Default is `1`.|
 |`defaultMessage`*|String|If no custom message is defined for a specific feed, this will be the message the feed will fallback to.|
 
 ## Advanced
