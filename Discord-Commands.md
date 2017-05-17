@@ -36,6 +36,7 @@ For anyone with "Manage Channel" permission in the guild.
 |rsstest|Menu|Print out the properties for that specific RSS feed and its filter status on whether it passed (if filters exist), along with a randomly chosen feed of any age - in the defined message/embed format in config.json. This was to ease the pains of having to wait for an RSS feed to come just to see how it would look once you designed it in the config.|
 |rsscookies|Menu|Set a feed's cookies when requesting links. Only usable if user has access to set cookies (either through config `"restrictCookies": false` or by adding the user ID to ./cookieAccessor.json.|
 |rssrefresh|Menu|Make a connection attempt for a feed to be readded to its cycle after it had failed `config.feedSettings.failLimit` times.|
+|rssoptions|Menu|Opens a menu for miscellaneous RSS options. Currently only 1 option - enable/disable title checking for a specific feed.|
 |forceexit||If the bot is not responding to commands in a channel because it thinks there's an active menu, use this to forcibly mark a channel as inactive.|
 
 ## User Commands
