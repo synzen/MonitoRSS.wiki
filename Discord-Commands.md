@@ -16,6 +16,7 @@ Bot controllers are specified through the config via IDs. See config for details
 |(set/remove)override|Guild ID [enforce]|Set a specific server's feed limit. Add `enforce` as the last argument to forcibly remove feeds according to the new limit (from oldest to newest).|
 |(allow/disallow)cookies|User ID|Allow a user to use cookies as an argument to rssadd, and access to `rsscookie`.|
 |blacklist/unblacklist|Guild ID|Have the bot ignore any commands from a certain guild.|
+|forceremove|Link (Reason)|Remove all sources from all guilds with this link with an optional reason after the link. A notification will be sent to all channels, with the reason listed if available.|
 
 
 ## Guild Manager Commands
@@ -33,8 +34,9 @@ For anyone with "Manage Channel" permission in the guild.
 |rsstimezone|[Timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)|Add a timezone to be applied for `{date}` tags in all feeds for the guild. Only useful if customizing.|
 |rssroles|Menu|Set role subscriptions - either global subscriptions that will mention a role every time a new article from a feed is posted, or filtered subscriptions where the role will only be mentioned with its role-specific filters. The role filters are done *after* the feed filters defined from `rssfilters` if they exist.|
 |rsstest|Menu|Print out the properties for that specific RSS feed and its filter status on whether it passed (if filters exist), along with a randomly chosen feed of any age - in the defined message/embed format in config.json. This was to ease the pains of having to wait for an RSS feed to come just to see how it would look once you designed it in the config.|
-|rsscookies|Menu|Set a feed's cookie when requesting links. Only usable if user has access to set cookies (either through config `"restrictCookies": false` or by adding the user ID to ./cookieAccessor.json.|
+|rsscookies|Menu|Set a feed's cookies when requesting links. Only usable if user has access to set cookies (either through config `"restrictCookies": false` or by adding the user ID to ./cookieAccessor.json.|
 |rssrefresh|Menu|Make a connection attempt for a feed to be readded to its cycle after it had failed `config.feedSettings.failLimit` times.|
+|forceexit||If the bot is not responding to commands in a channel because it thinks there's an active menu, use this to forcibly mark a channel as inactive.|
 
 ## User Commands
 
