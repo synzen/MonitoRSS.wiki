@@ -10,7 +10,7 @@
 
 Optionally use a [process manager](#process-managers) to keep the process running in the background:
 
-   * [Process Manager 2 (pm2) module](https://www.npmjs.com/package/pm2) to automatically restart the bot if it crashes
+   * [Process Manager 2 (pm2) module](https://www.npmjs.com/package/pm2)
    * systemd
    * Whatever other process manager you want
 
