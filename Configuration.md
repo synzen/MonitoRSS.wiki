@@ -89,7 +89,7 @@ Config|Type|Description|
 
 ### Processor Method
 
-`"single"` - Default method to handle feeds in sequential batches. Best for small amount of feeds.
+`"single"` - Default method to handle feeds in sequential batches all in a single process. Best for small amount of feeds.
 
 `"isolated"` - Similar to single, except it will spawn a separate process for each batch. Best for large amount of feeds that often inhibits timely responses for commands from bot.
 
