@@ -31,6 +31,7 @@ Any configs with an asterisk `*` beside it indicates that it is *required*.
 |`defaultGame`|String|The game that the bot will show as playing on startup.|
 |`controllerIds`|Array[String]|User IDs who have access to Bot Controller commands.|
 |`menuColor`|String|The color of the Discord embed menu commands, between 0 and 16777215. Must be an [*integer* color](https://www.shodor.org/stella2java/rgbint.html). Default is `7833753`.|
+|`deleteMenus`|Boolean|Automatically delete all messages sent within a series of menus after the series has completed. *This requires the Manage Channel permission.*|
 
 ## Feed Management
 
