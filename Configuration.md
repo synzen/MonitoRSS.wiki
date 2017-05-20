@@ -26,7 +26,7 @@ Array[String] - A container enclosed by `[` and `]` with one or more strings ins
 |Config|Type|Description|
 |----|----|----|
 |`token`*|String|Bot token to login.|
-|`enableCommands`|Boolean|Start the command server process after initialization. Disable this to prevent conserve memory/prevent memory buildup when unnecessary.
+|`enableCommands`|Boolean|Start the command server process after initialization. Disable this to prevent conserve memory/prevent memory buildup when unnecessary. Default is `true`.|
 |`prefix`*|String|Prefix for [Discord commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands)|
 |`defaultGame`|String|The game that the bot will show as playing on startup.|
 |`controllerIds`|Array[String]|User IDs who have access to Bot Controller commands.|
