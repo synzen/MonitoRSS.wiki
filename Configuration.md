@@ -2,15 +2,15 @@ Any configs with an asterisk `*` beside it indicates that it is *required*.
 
 #### Definitions:
 
-`Number` - A positive number.
+Number - A positive number.
 
-`Integer` - A whole, positive number.
+Integer - A whole, positive number.
 
-`Boolean` - Either `true`/`false`, or `1`/`0` (no quotes).
+Boolean - Either `true`/`false`, or `1`/`0` (no quotes).
 
-`String` - Text that must be enclosed with quotes. Example: `"my text"`
+String - Text that must be enclosed with quotes. Example: `"my text"`
 
-`Array[String]` - A container enclosed by `[` and `]` with one or more strings inside, separated by commas. Example: `["mythinghere", "mysecondthinghere"]` or with a single item: `["myotherthing"]`
+Array[String] - A container enclosed by `[` and `]` with one or more strings inside, separated by commas. Example: `["mythinghere", "mysecondthinghere"]` or with a single item: `["myotherthing"]`
 
 ## Logging
 
