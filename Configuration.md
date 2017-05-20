@@ -39,8 +39,8 @@ Array[String] - A container enclosed by `[` and `]` with one or more strings ins
 |----|----|----|
 |`sqlType`*|String|See [Database Selection](#database-selection)|
 |`databaseName`*|String|Name of database that will be created and used.|
-|`enableBackups`|Boolean|See [Backup System](#automatic-backup-system)|
-|`cleanDatabase`|Boolean|Clean the database of any articles that are not in the current feed lists for all feeds.|
+|`enableBackups`|Boolean|See [Backup System](#automatic-backup-system). Default is `false`.|
+|`cleanDatabase`|Boolean|Clean the database of any articles that are not in the current feed lists for all feeds. Default is `false`.|
 
 ### Database Selection
 It can be set to `sqlite3` or `mysql`. sqlite3 should be easier to work with since it doesn't require any credentials, and the database is created in the same directory as server.js. If you are working with a large number of feeds, `mysql` may be the more ideal choice as you may encounter a "database is busy/closed" error while using sqlite3 (see warning below).
