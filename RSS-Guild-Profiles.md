@@ -35,8 +35,7 @@ An example with customization would be
 				"color": 8816239,
 				"message": "My embed message is here!"
 			}
-		},
-		"maxAge": 3
+		}
 	}
 ```
 
