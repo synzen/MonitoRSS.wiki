@@ -13,10 +13,10 @@ Bot controllers are specified through the config via IDs. See config for details
 |setgame|Any|Change the 'game' the bot is playing. Setting it to `null` will remove the game.|
 |stats||Show current total number of users and number of guilds that the bot is in.|
 |setconfig|Config Name|Change the value of certain configs, effective immediately.|
-|(set/remove)override|Guild ID [enforce]|Set a specific server's feed limit. Add `enforce` as the last argument to forcibly remove feeds according to the new limit (from oldest to newest).|
+|(set/remove)override|Guild ID (enforce)|Set a specific server's feed limit. Add `enforce` as the last argument to forcibly remove feeds according to the new limit (from oldest to newest).|
 |(allow/disallow)cookies|User ID|Allow a user to use cookies as an argument to rssadd, and access to `rsscookie`.|
 |blacklist/unblacklist|Guild ID|Have the bot ignore any commands from a certain guild.|
-|forceremove|Link (Reason)|Remove all sources from all guilds with this link with an optional reason after the link. A notification will be sent to all channels, with the reason listed if available.|
+|forceremove|Link (reason)|Remove all sources from all guilds with this link with an optional reason after the link. A notification will be sent to all channels, with the reason listed if available.|
 
 
 ## Guild Manager Commands
