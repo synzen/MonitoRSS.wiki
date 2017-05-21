@@ -11,6 +11,8 @@ Bot controllers are specified through the config via IDs. See config for details
 |Command|Input Type|Description|
 |-------|----------|-----------|
 |setgame|Any|Change the 'game' the bot is playing. Setting it to `null` will remove the game.|
+|setavatar|URL/file name|Change the bot's avatar.|
+|setusername|Any|_**USE WITH CAUTION!**_ Change the bot's username. Heavily rate limited at 2 requests/hour by Discord.|
 |stats||Show current total number of users and number of guilds that the bot is in.|
 |setconfig|Config Name|Change the value of certain configs, effective immediately.|
 |(set/remove)override|Guild ID (enforce)|Set a specific server's feed limit. Add `enforce` as the last argument to forcibly remove feeds according to the new limit (from oldest to newest).|
