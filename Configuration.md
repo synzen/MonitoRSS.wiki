@@ -83,7 +83,7 @@ Config|Type|Description|
 Config|Type|Description|
 |----|----|----|
 |`shards`|Integer|Number of shards to spawn.|
-|`batchSize`|Integer|Number of requests that must finish before proceeding to the next batch per retrieval cycle. Defaults to 400.|
+|`batchSize`|Integer|Number of requests that must finish before proceeding to the next batch per retrieval cycle. Default is `400`.|
 |`restrictCookies`|Boolean|Restrict cookie use to only certain source profiles with `"allowCookies": true`. Default is false.|
 |`processorMethod`|String|Define the [processing method](#Processor-Method) of feeds. Default is `"single"`.|
 
