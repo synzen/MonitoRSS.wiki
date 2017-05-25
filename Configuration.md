@@ -93,6 +93,6 @@ Config|Type|Description|
 
 `"isolated"` - Similar to single, except it will spawn a separate process for each batch. Best for large amount of feeds that often inhibits timely responses for commands from bot.
 
-`"parallel"` - Handle ALL batches at once, spawning a separate process for each batch. This is the quickest way to handle massive amount of feeds, but also very power hungry - a multi-core processor is practically necessary for high number of feeds. You'll know it won't work if you see mass connection failures with `showFeedErrs` config set to `true`. Through personal experimentation, it can reduce the fetch time by at least ~50%. *Only available if database type `mysql` is used.*
+`"parallel"` - Handle ALL batches at once, spawning a separate process for each batch. This is the quickest way to handle massive amount of feeds, but also very power hungry - a multi-core processor is practically necessary for high number of feeds. You'll know it won't work if you see mass connection failures with `showFeedErrs` config set to `true`. Through personal experimentation, it can reduce the fetch time by at least ~50% with >=2 batches of batch size 400. *Only available if database type `mysql` is used.*
 
 Parallel is not the best choice for smaller amount of feeds because it needs time to spawn separate processes, and it's not worth to spawn a separate process just to handle a low amount of feeds.
