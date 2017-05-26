@@ -16,7 +16,7 @@ Array[String] - A container enclosed by `[` and `]` with one or more strings ins
 |----|----|----|
 |`logDates`|Boolean|Show date on every `console.log`. Default is `false`.|
 |`discordChannelLog`|String|ID of the Discord channel where guild additions/removal notifications will be sent.|
-|`sendConnectErrs`|Boolean|Log connection failures on requests to feed URLs. Default is `false`.|
+|`sendLinkErrs`|Boolean|Log connection failures on requests to feed URLs. Default is `false`.|
 |`showUnfiltered`|Boolean|Log article links/titles that wasn't sent due to failing to pass specified filters. Default is `false`.|
 
 ## Bot Settings
