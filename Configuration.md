@@ -60,9 +60,6 @@ If `enableBackups`, backups will be automatic on every file change for guild pro
 
 If `enableRestores`, restoration will be automatic on detection of a corrupted guild profile. This only works if backups exist in ./backups. If disabled, only warnings will show when there is an invalid guild profile and will not grab any feeds for that particular guild.
 
-
-Backups will be created regardless of whether it is enabled or disabled.
-
 ## Feed Settings
 
 Config|Type|Description|
