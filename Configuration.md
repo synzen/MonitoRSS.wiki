@@ -72,7 +72,7 @@ Config|Type|Description|
 |`failLimit`|Number|The maximum amount of consecutive connection failures a link can have before it is ignored on subsequent cycles. Default is `0` (Unlimited).|
 |`notifyFail`|Boolean|Notify when the `failLimit` has been reached for a link in all Discord channels that it is active in. Default is `false`.|
 |`sendOldMessages`|Boolean|Send unseen messages that were not caught during bot downtime after it has restarted - this may result in message spam. Default is `false`.|
-|`defaultMaxAge`|Number|The max age (in days) that an article the bot will grab on initialization if `sendOldMessages` is `true`. Default is `1`.|
+|`defaultMaxAge`|Number|The max age (in days) that an article the bot will send to Discord during initialization if `sendOldMessages` is `true`. Default is `1`.|
 |`cycleMaxAge`|Number|Same as `defaultMaxAge` except instead of initialization, it applies to articles on every cycle. Usually not necessary to change unless feeds are incorrectly formatted that puts old articles as "new". Default is `1`.|
 |`defaultMessage`*|String|If no custom message is defined for a specific feed, this will be the message the feed will fallback to.|
 
