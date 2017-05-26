@@ -6,7 +6,7 @@ Number - A positive number.
 
 Integer - A whole, positive number.
 
-Boolean - Either `true`/`false`, or `1`/`0` (no quotes).
+Boolean - Either `true`/`false` (no quotes).
 
 String - Text that must be enclosed with quotes. Example: `"my text"`
 
@@ -39,8 +39,10 @@ Array[String] - A container enclosed by `[` and `]` with one or more strings ins
 |----|----|----|
 |`sqlType`*|String|See [Database Selection](#database-selection).|
 |`databaseName`*|String|Name of database that will be created and used.|
-|`enableBackups`|Boolean|See [Backup System](#automatic-backup-system). Default is `false`.|
+|`enableBackups`|Boolean|See [Backup System](#automatic-backup-system). Default is `true`.|
+|`enableRestores`|Boolean|See [Backup System](#automatic-backup-system). Default is `false`.|
 |`cleanDatabase`|Boolean|Clean the database of any articles that are not in the current feed lists for all feeds. Default is `false`.|
+|`entryMaxAge`|Number|Only applies if `cleanDatabase` is `true`. This is an additional check for any articles not in current feed list, where it must be older than `entryMaxAge` for it to be eligible for cleanup. Age refers to the date the article was inserted into the database.|
 
 ### Database Selection
 It can be set to `sqlite3` or `mysql`. sqlite3 should be easier to work with since it doesn't require any credentials, and the database is created in the same directory as server.js. If you are working with a large number of feeds, `mysql` may be the more ideal choice as you may encounter a "database is busy/closed" error while using sqlite3 (see warning below).
@@ -54,9 +56,11 @@ SQLite on the otherhand requires no setup. It will create the database in the sa
 **Warning!** When using SQLite and setting the refresh time too low while trying to add/remove feeds *will* cause an error that will stop the bot, printing `Error: SQLITE_MISUSE: Database is closed` or something similar. This is because a SQLite database cannot handle simultaneous, and you are trying interact with the database via commands while the RSS module is also trying to interact with the database on its cycle. Thus, *use higher refresh times or use MySQL* to prevent this from happening. There is no possible fix on my side because of the complexity that comes with the RSS module and the commands module being split in two different processes.
 
 ### Backup System
-The backup system will handle the creation of backups of guild profiles whenever a change is made, as well as the restoration their restoration if corruption occurs in the sources folder with the backups found in in sources/backups folder. Manually adding a backup file will also work, given that the file name is the guild's ID. If you manually edit your sources and for some reason do not check your the validity of your JSON configuration through something like JSONLint, do not enable this as it will overwrite your invalid file.
+The backup system will handle the creation of backups of guild profiles whenever a change is made, as well as their restoration if corruption occurs in the sources folder with the backups found in in sources/backups folder. Manually adding a backup file will also work, given that the file name is the guild's ID. If you manually edit your sources and for some reason do not check your the validity of your JSON configuration through something like JSONLint, do not enable this as it will overwrite your invalid file.
 
-If enabled, restoration will be automatic on detection of a corrupted guild profile.
+If `enableBackups`, backups will be automatic on every file change for guild profiles.
+
+If `enableRestores`, restoration will be automatic on detection of a corrupted guild profile. This only works if backups exist in ./backups.
 
 If disabled, only warnings will show that there is an invalid guild profile and will not grab any feeds for that particular guild.
 
