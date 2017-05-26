@@ -1,4 +1,4 @@
-Any configs with an asterisk `*` beside it indicates that it is *required*. There will be an automatic check on startup for any invalid/missing configs.
+Any configs with an asterisk `*` beside it indicates that it is *required*. There will be a automatic check on startup for any invalid/missing configs.
 
 #### Definitions:
 
