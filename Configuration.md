@@ -36,7 +36,7 @@ Array[String] - A container enclosed by `[` and `]` with one or more strings ins
 |Config|Type|Description|
 |----|----|----|
 |`sqlType`|String|See [Database Selection](#database-selection).|
-|`databaseName`*|String|Name of database that will be created and used.|
+|`databaseName`|String|Name of database that will be created and used. Default is `"rss"`.|
 |`enableBackups`|Boolean|See [Backup System](#automatic-backup-system). Default is `true`.|
 |`enableRestores`|Boolean|See [Backup System](#automatic-backup-system). Default is `false`.|
 |`cleanDatabase`|Boolean|Clean the database of any articles that are not in the current feed lists for all feeds. Default is `false`.|
