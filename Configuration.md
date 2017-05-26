@@ -4,11 +4,11 @@ Any configs with an asterisk `*` beside it indicates that it is *required* and t
 
 Number - A non-negative integer.
 
-Boolean - Either `true`/`false` (no quotes).
+Boolean - Either `true` or `false` (no quotes).
 
 String - Text that must be enclosed with quotes. Example: `"my text"`
 
-Array[String] - A container enclosed by `[` and `]` with one or more strings inside, separated by commas. Example: `["mythinghere", "mysecondthinghere"]` or with a single item: `["myotherthing"]`
+Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. Example: `["mythinghere", "mysecondthinghere"]` or with a single item: `["myotherthing"]`
 
 ## Logging
 
