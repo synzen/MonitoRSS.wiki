@@ -1,4 +1,4 @@
-Any configs with an asterisk `*` beside it indicates that it is *required*. There will be a automatic check on startup for any invalid/missing configs.
+Any configs with an asterisk `*` beside it indicates that it is *required* and cannot function without it. There will be a automatic check on startup for any invalid/missing configs.
 
 #### Definitions:
 
@@ -35,7 +35,7 @@ Array[String] - A container enclosed by `[` and `]` with one or more strings ins
 
 |Config|Type|Description|
 |----|----|----|
-|`sqlType`*|String|See [Database Selection](#database-selection).|
+|`sqlType`|String|See [Database Selection](#database-selection).|
 |`databaseName`*|String|Name of database that will be created and used.|
 |`enableBackups`|Boolean|See [Backup System](#automatic-backup-system). Default is `true`.|
 |`enableRestores`|Boolean|See [Backup System](#automatic-backup-system). Default is `false`.|
