@@ -1,5 +1,3 @@
-The exact process how the RSS process is outlined in rss.js and initializeall.js, but here is a general outline:
-
 ## Startup
 Starting the bot for the first time (every time) will go through the initialization process. The database will be created if it doesn't already exist, either in the same directory as the main file for `sqlite3` or for `mysql` in its own directory. It will check for any changes in all of its guild profiles, and account for unseen feeds according to the configuration set in config.json. It will also clean the database, and remove any table entries that are not in any of the feeds' article list.
 
