@@ -3,8 +3,8 @@
 1. **[Starting the Bot](https://github.com/synzen/Discord.RSS/wiki/Starting-the-Bot)**
 
 2. **[Configuration](https://github.com/synzen/Discord.RSS/wiki/Configuration)**
-    * [Guild Profiles](https://github.com/synzen/Discord.RSS/wiki/RSS-Guild-Profiles)
-    * [Data Management](https://github.com/synzen/Discord.RSS/wiki/Profile-Management)
+    * [Guild Profiles](https://github.com/synzen/Discord.RSS/wiki/Guild-Profiles)
+    * [Data Management](https://github.com/synzen/Discord.RSS/wiki/Data-Management)
     * [Custom Schedules](https://github.com/synzen/Discord.RSS/wiki/Custom-Schedules)
 
 3. **[Discord Commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands)**
