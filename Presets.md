@@ -1,1 +1,1 @@
-My personal settings for embeds! However, most feeds with just {description} or {summary} should suffice.
+Some examples of embeds. Most feeds with just {description} or {summary} should suffice however.
