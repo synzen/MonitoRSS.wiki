@@ -19,7 +19,7 @@ Optionally use a [process manager](#process-managers) to keep the process runnin
 No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 
 1. Define how many shards in `config.advanced.shards`.
-2. Instead of using server.js, use serverSharding.js.
+2. Instead of using server.js, use shards.js.
 
 # Process Managers
 
