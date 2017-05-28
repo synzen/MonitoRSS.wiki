@@ -22,9 +22,9 @@ A "guild" is, in common terms, a server. In essence the only things that must be
     * [Global Subscription](https://github.com/synzen/Discord.RSS/wiki/Global-Subscriptions)
     * [Filtered Subscription](https://github.com/synzen/Discord.RSS/wiki/Filtered-Subscriptions)
 
-7. **[Presets](https://github.com/synzen/Discord.RSS/wiki/Presets)**
-    * [YouTube](https://github.com/synzen/Discord.RSS/wiki/YouTube-Preset)
-    * [Twitter](https://github.com/synzen/Discord.RSS/wiki/Twitter-Preset)
+7. **[Examples](https://github.com/synzen/Discord.RSS/wiki/Examples)**
+    * [YouTube](https://github.com/synzen/Discord.RSS/wiki/YouTube-Example)
+    * [Twitter](https://github.com/synzen/Discord.RSS/wiki/Twitter-Example)
 
 7. Other Information
     * [Cookie Usage](https://github.com/synzen/Discord.RSS/wiki/Cookie-Usage)
