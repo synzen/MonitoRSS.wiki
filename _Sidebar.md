@@ -4,7 +4,7 @@
 
 2. **[Configuration](https://github.com/synzen/Discord.RSS/wiki/Configuration)**
     * [Guild Profiles](https://github.com/synzen/Discord.RSS/wiki/RSS-Guild-Profiles)
-    * [Profile Management](https://github.com/synzen/Discord.RSS/wiki/Profile-Management)
+    * [Data Management](https://github.com/synzen/Discord.RSS/wiki/Profile-Management)
     * [Custom Schedules](https://github.com/synzen/Discord.RSS/wiki/Custom-Schedules)
 
 3. **[Discord Commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands)**
