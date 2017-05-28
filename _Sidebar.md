@@ -22,7 +22,7 @@
 
 7. **[Examples](https://github.com/synzen/Discord.RSS/wiki/Examples)**
     * [YouTube](https://github.com/synzen/Discord.RSS/wiki/YouTube-Example)
-    * [Twitter](https://github.com/synzen/Discord.RSS/wiki/Twitter-Exaple)
+    * [Twitter](https://github.com/synzen/Discord.RSS/wiki/Twitter-Example)
 
 7. Other Information
     * [Cookie Usage](https://github.com/synzen/Discord.RSS/wiki/Cookie-Usage)
