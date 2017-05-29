@@ -33,7 +33,7 @@ No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 
 #### Realtime Tracking
 1. Use `pm2 list` to show the process ID.
-2. `pm2 logs processID -f` - you'll now be shown a short recent history of the bot logs, and any further
+2. `pm2 logs processID` - you'll now be shown a short recent history of the bot logs, and any further
 
 #### Complete History of Bot
 1. 1. Use `pm2 show processID` to show the `out log path` location, e.g. `/my/location/.pm2/server-out-0.log`.
