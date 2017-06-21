@@ -31,11 +31,11 @@ No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 2. `cd Discord.RSS` assuming your folder is named Discord.RSS
 3. `pm2 start server.js`
 
-#### Realtime Tracking
+#### Realtime Log Tracking
 1. Use `pm2 list` to show the process ID.
 2. `pm2 logs processID` - you'll now be shown a short recent history of the bot logs, and any further
 
-#### Complete History of Bot
+#### Complete History/Logs of Bot
 1. 1. Use `pm2 show processID` to show the `out log path` location, e.g. `/my/location/.pm2/server-out-0.log`.
 2. `cat /my/location/.pm2/server-out-0.log`. This is not realtime tracking.
 
