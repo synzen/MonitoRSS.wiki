@@ -1,6 +1,6 @@
 Any configs with an asterisk `*` beside it indicates that it is *required* and the bot cannot function without them. There will be a automatic check on startup for any invalid/missing configs.
 
-#### Definitions:
+#### Type Definitions:
 
 Number - A non-negative integer.
 
