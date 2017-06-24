@@ -2,7 +2,7 @@ Any configs with an asterisk `*` beside it indicates that it is *required* and t
 
 #### Type Definitions:
 
-Number - A non-negative integer.
+Number - A non-negative integer (no quotes).
 
 Boolean - Either `true` or `false` (no quotes).
 
