@@ -13,5 +13,3 @@ Cookie access can be restricted by setting the config value `restrictCookies` to
 Discord commands `allowcookies` and `disallowcookies` will do this automatically, with the second argument being the user ID. 
 
 **Note that cookies can expire. It is up to you to make sure you update your cookies, otherwise the feed connection will fail once they're expired.**
-
-Only 1 cookie is possible per feed at this time.
