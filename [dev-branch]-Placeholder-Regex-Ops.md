@@ -32,7 +32,7 @@ Regex cannot be specified via Discord commands - you will have to modify your gu
 
 ## Chained Regex
 
-More than one regexOp can be added for a placeholder by simply adding another object:
+More than one regexOp can be added for a placeholder by simply adding another regexOp object:
 ```javascript
 "regexOps": {
   "placeholder": [{
