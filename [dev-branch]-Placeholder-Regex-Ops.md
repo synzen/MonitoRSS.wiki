@@ -23,7 +23,7 @@ Regex cannot be specified via Discord commands - you will have to modify your gu
 
 `"search"` - The value should be your regex term.
 
-`"replacement"` - The value should be an object. There are two valid `"type"`s. One is `"regex"`, where `"content"` will hold your regex term, and `"matchNumber"` for the specific number of what the match is. The other type is `"string"` where `"content"` is simply a string. and `"matchNumber"` is not required.
+`"replacement"` - The value should be an object. There are two valid `"type"`s. One is `"regex"`, where `"content"` will hold your regex term, and `"matchNumber"` for the specific match. The other type is `"string"` where `"content"` is simply a string. and `"matchNumber"` is not required.
 
 `"flags"` - Javascript [regex flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Advanced_searching_with_flags).
 
