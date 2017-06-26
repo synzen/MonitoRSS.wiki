@@ -8,13 +8,13 @@ Regex cannot be specified via Discord commands - you will have to modify your gu
 ```javascript
 "regexOps": {
   "placeholder": [{
+    "flags": "gi",
     "search": "(?:\r\n|\r|\n)",
     "replacement": {
       "type": "regex",
       "content": "",
       "matchNumber": 0
     },
-    "flags": "gi"
   }]
 }
 ```
@@ -35,23 +35,22 @@ Regex cannot be specified via Discord commands - you will have to modify your gu
 More than one regexOp can be added for a placeholder by simply adding another regexOp object:
 ```javascript
 "regexOps": {
-  "placeholder": [{
-    "search": "(?:\r\n|\r|\n)",
-    "replacement": {
-      "type": "string",
-      "content": "(This sentence will replace all new lines)",
-      "matchNumber": 0
-    },
-    "flags": "gi"
-  }, {
-    "search": "^.*",
-    "replacement": {
-      "type": "string",
-      "content": "This sentence will replace everything in the description because of the ^.* search term! Nothing from the previous regex will remain.",
-      "matchNumber": 0
-    },
-    "flags": "gi"
-  }]
+    "placeholder": [{
+        "flags": "gi",
+        "search": "(?:\r\n|\r|\n)",
+        "replacement": {
+            "type": "string",
+            "content": "(This sentence will replace all new lines)",
+            "matchNumber": 0
+        }
+    },{
+        "flags": "gi",
+        "search": "^.*",
+        "replacement": {
+            "type": "string",
+            "content": "This sentence will replace everything in the description because of the ^.* search term! Nothing from the previous regex will remain.",
+        }
+    }]
 }
 ```
 
@@ -62,30 +61,34 @@ More than one regexOp can be added for a placeholder by simply adding another re
 You can temporarily disable all regexOps, add the `"disabled"` key:
 ```javascript
 "regexOps": {
-  "disabled": true,
-  "title": [{
-    "search": "(?:\r\n|\r|\n)",
-    "replacement": {
-      "type": "regex",
-      "content": "",
-      "matchNumber": 0
-    }],
-  "description": [{
-    "search": "(?:\r\n|\r|\n)",
-    "replacement": {
-      "type": "regex",
-      "content": "",
-      "matchNumber": 0
-  }, {
     "disabled": true,
-    "search": "(?:\r\n|\r|\n)",
-      "replacement": {
-        "type": "regex",
-        "content": "",
-        "matchNumber": 0
+    "flags": "gi",
+    "title": [{
+        "search": "(?:\r\n|\r|\n)",
+        "replacement": {
+            "type": "regex",
+            "content": "",
+            "matchNumber": 0
+        }
     }],
-    "flags": "gi"
-  }]
+    "description": [{
+        "flags": "gi",
+        "search": "(?:\r\n|\r|\n)",
+        "replacement": {
+            "type": "regex",
+            "content": "",
+            "matchNumber": 0
+        }
+    },{
+        "disabled": true,
+        "flags": "gi",
+        "search": "(?:\r\n|\r|\n)",
+        "replacement": {
+            "type": "regex",
+            "content": "",
+            "matchNumber": 0
+        }
+    }]
 }
 ```
 
