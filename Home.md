@@ -1,6 +1,4 @@
-A "guild" is, in common terms, a server. In essence the only things that must be set up are the configs indicated with an asterisk (*), then you can simply start adding feeds with rssadd. Everything else is optional for customization.
-
-### Table of Contents
+#### Table of Contents
 
 1. **[Starting the Bot](https://github.com/synzen/Discord.RSS/wiki/Starting-the-Bot)**
 
@@ -17,6 +15,7 @@ A "guild" is, in common terms, a server. In essence the only things that must be
     * [Custom Message](https://github.com/synzen/Discord.RSS/wiki/Custom-Message)
     * [Custom Embed](https://github.com/synzen/Discord.RSS/wiki/Custom-Embed)
     * [Timezone](https://github.com/synzen/Discord.RSS/wiki/Timezone)
+    * [Placeholder Regex Ops](https://github.com/synzen/Discord.RSS/wiki/Placeholder-Regex-Ops)
 
 6. **[Role Subscriptions](https://github.com/synzen/Discord.RSS/wiki/Role-Subscriptions)**
     * [Global Subscription](https://github.com/synzen/Discord.RSS/wiki/Global-Subscriptions)
