@@ -69,17 +69,26 @@ You can temporarily disable all regexOps, add the `"disabled"` key:
       "type": "regex",
       "content": "",
       "matchNumber": 0
-    },
+    }],
   "description": [{
     "search": "(?:\r\n|\r|\n)",
     "replacement": {
       "type": "regex",
       "content": "",
       "matchNumber": 0
-    },
+  }, {
+    "disabled": true,
+    "search": "(?:\r\n|\r|\n)",
+      "replacement": {
+        "type": "regex",
+        "content": "",
+        "matchNumber": 0
+    }],
     "flags": "gi"
   }]
 }
 ```
 
 To disable only one placeholder, replace `"disabled"` boolean value with an array of whatever placeholders you want disabled: `"disabled": ["description", "title"]` or `"disabled": ["title"]`
+
+You can also disable a specific regexOp by adding `"disabled": true` as well.
