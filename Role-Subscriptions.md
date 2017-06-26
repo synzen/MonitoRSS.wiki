@@ -8,3 +8,5 @@ For the role mentions to show up on messages, the placeholder `{subscriptions}` 
 
 
 **Roles that are subscribed must be able to be mentioned by everyone for those roles to be mentioned properly - this is handled in role settings.**
+
+Regular users can add themselves to these roles with [these commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands#user-commands).
