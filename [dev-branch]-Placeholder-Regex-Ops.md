@@ -56,3 +56,30 @@ More than one regexOp can be added for a placeholder:
 ```
 
 **The order matters!** They are executed from top to bottom.
+
+## Disabling
+
+You can temporarily disable all regexOps, add the `"disabled"` key:
+```javascript
+"regexOps": {
+  "disabled": true,
+  "title": [{
+    "search": "(?:\r\n|\r|\n)",
+    "replacement": {
+      "type": "regex",
+      "content": "",
+      "matchNumber": 0
+    },
+  "description": [{
+    "search": "(?:\r\n|\r|\n)",
+    "replacement": {
+      "type": "regex",
+      "content": "",
+      "matchNumber": 0
+    },
+    "flags": "gi"
+  }]
+}
+```
+
+To disable only one placeholder, replace `"disabled"` boolean value with an array of whatever placeholders you want disabled: `"disabled": ["description", "title"]` or `"disabled": ["title"]`
