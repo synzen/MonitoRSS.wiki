@@ -2,6 +2,11 @@
 
 Regular Expressions (regex) is an extremely powerful and versatile tool used to find, modify, and replace content. I have implemented the use of regex to further customize how you want your descriptions, summaries, and titles to look where you can specify your own parameters for each of the above placeholders for a specific feed. Suppose you want to grab a specific header image link that shows up in every article, but ignore everything else in the description. Regex can do this.
 
+## Recommendation
+
+Before applying any regexOps, I highly recommend you test your expressions and replacements first at https://regex101.com/. Brute-testing regex can be quite frustrating without trying it first.
+
+
 ## Usage/Syntax
 Regex cannot be specified via Discord commands - you will have to modify your guild JSON profile to do so. The object "regexOps" is added to a feed object, and the outline is this:
 
