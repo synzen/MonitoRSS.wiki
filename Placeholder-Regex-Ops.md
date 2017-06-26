@@ -3,7 +3,7 @@
 Regular Expressions (regex) is an extremely powerful and versatile tool used to find, modify, and replace content. I have implemented the use of regex to further customize how you want your descriptions, summaries, and titles to look where you can specify your own parameters for each of the above placeholders for a specific feed. Suppose you want to grab a specific header image link that shows up in every article, but ignore everything else in the description. Regex can do this.
 
 ## Usage/Syntax
-Regex cannot be specified via Discord commands - you will have to modify your guild profile to do so. If you're dealing with regex, I assume you'll know how to navigate the following data. The object "regexOps" is added to a feed, and the outline is this:
+Regex cannot be specified via Discord commands - you will have to modify your guild profile to do so. The object "regexOps" is added to a feed, and the outline is this:
 
 ```javascript
 "regexOps": {
@@ -38,7 +38,7 @@ More than one regexOp can be added for a placeholder:
   "placeholder": [{
     "search": "(?:\r\n|\r|\n)",
     "replacement": {
-      "type": "regex",
+      "type": "string",
       "content": "(This sentence will replace all new lines)",
       "matchNumber": 0
     },
