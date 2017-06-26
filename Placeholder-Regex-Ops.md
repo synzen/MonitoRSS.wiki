@@ -47,7 +47,7 @@ More than one regexOp can be added for a placeholder:
     "search": "^.*",
     "replacement": {
       "type": "string",
-      "content": "This sentence will replace everything in the description!",
+      "content": "This sentence will replace everything in the description because of the ^.* search term! Nothing from the previous regex will remain.",
       "matchNumber": 0
     },
     "flags": "gi"
