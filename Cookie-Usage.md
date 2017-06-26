@@ -8,7 +8,7 @@ Cookie access can be restricted by setting the config value `restrictCookies` to
     "ids": []
 }
 ```
-`"ids"` is an array of strings.
+`"ids"` is an array of user ID strings.
 
 Discord commands `allowcookies` and `disallowcookies` will do this automatically, with the second argument being the user ID. 
 
