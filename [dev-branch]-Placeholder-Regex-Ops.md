@@ -6,7 +6,7 @@ All regex is applied *after* the text is internally sanitized if need be. So bas
 
 ## Recommendation
 
-Before applying any regexOps, I highly recommend you test your expressions and replacements first at https://regex101.com/. Brute-testing regex can be quite frustrating without trying it first, especially if you don't know the match number.
+Before applying any regexOps, I highly recommend you test your expressions and simulate your replacements first at https://regex101.com/. Brute-testing regex can be quite frustrating without trying it first, especially if you don't know the match number.
 
 
 ## Usage/Syntax
