@@ -21,6 +21,6 @@ As a side note, the placeholders are not actually the feed article's direct prop
 ---
 
 
-A special placeholder, `{empty}`, can be used in a feed's custom message to make it blank, but *only* if an embed is used. If there is no embed, then the message will convert back to the default message.
+A special placeholder, `{empty}`, can be used in a feed's custom message to make it blank, but *only* if an embed is used. If there is no embed, then the message will revert back to the default message.
 
 ---
