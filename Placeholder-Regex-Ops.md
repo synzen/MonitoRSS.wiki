@@ -39,15 +39,15 @@ More than one regexOp can be added for a placeholder:
     "search": "(?:\r\n|\r|\n)",
     "replacement": {
       "type": "regex",
-      "content": "",
+      "content": "(This sentence will replace all new lines)",
       "matchNumber": 0
     },
     "flags": "gi"
   }, {
-    "search": "(?:\r\n|\r|\n)",
+    "search": "^.*",
     "replacement": {
-      "type": "regex",
-      "content": "",
+      "type": "string",
+      "content": "This sentence will replace everything in the description!",
       "matchNumber": 0
     },
     "flags": "gi"
