@@ -4,7 +4,7 @@ Regular Expressions (regex) is an extremely powerful and versatile tool used to 
 
 ## Recommendation
 
-Before applying any regexOps, I highly recommend you test your expressions and replacements first at https://regex101.com/. Brute-testing regex can be quite frustrating without trying it first.
+Before applying any regexOps, I highly recommend you test your expressions and replacements first at https://regex101.com/. Brute-testing regex can be quite frustrating without trying it first, especially if you don't know the match number.
 
 
 ## Usage/Syntax
@@ -26,9 +26,9 @@ Regex cannot be specified via Discord commands - you will have to modify your gu
 
 `"placeholder"` - Replace `placeholder` with either `summary`, `description`, or `title`.
 
-`"search"` - The value should be your regex term.
+`"search"` - The value should be your regex expression.
 
-`"replacement"` - The value should be an object. There are two valid `"type"`s. One is `"regex"`, where `"content"` will hold your regex term, and `"matchNumber"` for the specific match. The other type is `"string"` where `"content"` is simply a string. and `"matchNumber"` is not required.
+`"replacement"` - The value should be an object. There are two valid `"type"`s. One is `"regex"`, where `"content"` will hold your regex expression, and `"matchNumber"` for the specific match. The other type is `"string"` where `"content"` is simply a string. and `"matchNumber"` is not required.
 
 `"flags"` - Javascript [regex flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Advanced_searching_with_flags).
 
