@@ -2,6 +2,8 @@ You may have experienced some feed links where they work fine in your browser, b
 
 Adding cookies is possible by adding an argument to rssadd. An example would be `~rssadd somelink.com/rss [cookieKey=cookieValue]`. The cookie key and cookie value must have `=` between them. Multiple cookies can be added by separation with semicolons (`;`). All cookies must be surrounded by brackets.
 
+## Restricted Access
+
 Cookie access can be restricted by setting the config value `restrictCookies` to true. Then only user IDs found in ./cookieAccessors.json may be allowed access. cookieAccessors.json is in the following format.
 ```js
 {
