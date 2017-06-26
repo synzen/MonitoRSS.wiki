@@ -75,6 +75,7 @@ Config|Type|Description|
 |`defaultMaxAge`|Number|The max age (in days) that an article the bot will send to Discord during initialization if `sendOldMessages` is `true`. Default is `1`.|
 |`cycleMaxAge`|Number|Same as `defaultMaxAge` except instead of initialization, it applies to articles on every cycle. Usually not necessary to change unless feeds are incorrectly formatted that puts old articles as "new". Default is `1`.|
 |`defaultMessage`*|String|If no custom message is defined for a specific feed, this will be the message the feed will fallback to.|
+|`showRegexErrs`|Boolean|Log when a regex operation fails for a feed. Default is `true`.|
 
 ## Advanced
 
