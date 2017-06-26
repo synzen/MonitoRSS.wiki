@@ -1,0 +1,58 @@
+## Intro
+
+Regular Expressions (regex) is an extremely powerful and versatile tool used to find, modify, and replace content. I have implemented the use of regex to further customize how you want your descriptions, summaries, and titles to look where you can specify your own parameters for each of the above placeholders for a specific feed. Suppose you want to grab a specific header image link that shows up in every article, but ignore everything else in the description. Regex can do this.
+
+## Usage/Syntax
+Regex cannot be specified via Discord commands - you will have to modify your guild profile to do so. If you're dealing with regex, I assume you'll know how to navigate the following data. The object "regexOps" is added to a feed, and the outline is this:
+
+```javascript
+"regexOps": {
+  "placeholder": [{
+    "search": "(?:\r\n|\r|\n)",
+    "replacement": {
+      "type": "regex",
+      "content": "",
+      "matchNumber": 0
+    },
+    "flags": "gi"
+  }]
+}
+```
+
+`"placeholder"` - Replace `placeholder` with either `summary`, `description`, or `title`.
+
+`"search"` - The value should be your regex term.
+
+`"replacement"` - The value should be an object. There are two valid `"type"`s. One is `"regex"`, where `"content"` will hold your regex term, and `"matchNumber"` for the specific number of what the match is. The other type is `"string"` where `"content"` is simply a string. and `"matchNumber"` is not required.
+
+`"flags"` - Javascript [regex flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Advanced_searching_with_flags).
+
+
+**All the keys above are necessary** (besides `matchNumber` if `replacement.type` is `"string"`
+
+## Chained Regex
+
+More than one regexOp can be added for a placeholder:
+```javascript
+"regexOps": {
+  "placeholder": [{
+    "search": "(?:\r\n|\r|\n)",
+    "replacement": {
+      "type": "regex",
+      "content": "",
+      "matchNumber": 0
+    },
+    "flags": "gi"
+  }, {
+    "search": "(?:\r\n|\r|\n)",
+    "replacement": {
+      "type": "regex",
+      "content": "",
+      "matchNumber": 0
+    },
+    "flags": "gi"
+  }]
+}
+```
+
+**The order matters!** They are executed from top to bottom.
