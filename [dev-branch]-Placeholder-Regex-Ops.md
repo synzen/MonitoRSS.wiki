@@ -2,7 +2,7 @@
 
 Regular Expressions (regex) is an extremely powerful and versatile tool used to find, modify, and replace content. I have implemented the use of regex to further customize how you want your descriptions, summaries, and titles to look where you can specify your own parameters for each of the above placeholders for a specific feed. Suppose you want to grab a specific header image link that shows up in every article, but ignore everything else in the description. Regex can do this.
 
-All regex is applied *after* the text is internally sanitized.
+All regex is applied *after* the text is internally sanitized if need be. So basically, the content you see through a test message is what your regex will be working on.
 
 ## Recommendation
 
