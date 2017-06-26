@@ -40,7 +40,7 @@ More than one regexOp can be added for a placeholder by simply adding another re
         "search": "(?:\r\n|\r|\n)",
         "replacement": {
             "type": "string",
-            "content": "(This sentence will replace all new lines)",
+            "content": "\n(This will replace all new lines)",
             "matchNumber": 0
         }
     },{
