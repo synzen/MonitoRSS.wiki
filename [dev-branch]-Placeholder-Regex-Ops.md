@@ -30,7 +30,11 @@ Regex cannot be specified via Discord commands - you will have to modify your gu
 
 `"search"` - The value should be your regex expression.
 
-`"replacement"` - The value should be an object. There are two valid `"type"`s. One is `"regex"`, where `"content"` will hold your regex expression, and `"matchNumber"` for the specific match. The other type is `"string"` where `"content"` is simply a string. and `"matchNumber"` is not required.
+`"replacement"` - The value should be an object of the following keys:
+
+* `"type"` - Must be either `"string"` or `"regex"`.
+* `"content"` - For regex type, this will hold your regex expression. If string type, it will just hold your replacement string.
+* `"matchNumber"` - Only required for regex type. This is the match number from your regex expression.
 
 `"flags"` - Javascript [regex flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Advanced_searching_with_flags).
 
