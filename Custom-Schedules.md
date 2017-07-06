@@ -1,4 +1,4 @@
-A custom schedule is a way to put feeds with certain specified words in their links on a separate schedule from everything else. Every schedule is defined in ./schedules with whatever name you want. An example is:
+A custom schedule is a way to put feeds with certain specified words in their links on a separate schedule from everything else. Every schedule is defined in ./settings/schedules with whatever name you want. An example is:
 ```js
 {
     "refreshTimeMinutes": 10,
