@@ -30,7 +30,6 @@ An example with customization would be
 			"description": "stuff"
 		},
 		"embedMessage": {
-			"enabled": 1,
 			"properties": {
 				"color": 8816239,
 				"message": "My embed message is here!"
