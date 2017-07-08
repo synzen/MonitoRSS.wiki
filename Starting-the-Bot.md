@@ -58,13 +58,10 @@ No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 Description=Discord RSS bot
 
 [Service]
-# Path to Discord.Rss, change it to your needs
 WorkingDirectory=/opt/discord-rss/
-# Use full path to nodejs, can find it with: which node
 ExecStart=/usr/bin/node /opt/discord-rss/server.js
-Restart=always
-# Remove User if starting service as root
-User=discord-rss
+Type=simple
+Restart=on-failure
 StandardOutput=syslog
 StandardError=syslog
 SyslogIdentifier=discord-rss
