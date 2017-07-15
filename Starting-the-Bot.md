@@ -9,7 +9,7 @@
 6. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
 7. Start the bot with `node server.js` or `nodejs server.js`. 
 
-Optionally use a [process manager](#process-managers) to keep the process running in the background:
+Optionally use a [process manager](#process-managers) to keep the process running in the background (make sure you run it via step 7 *before* doing this to resolve any issues):
 
    * [Process Manager 2 (pm2) module](https://www.npmjs.com/package/pm2)
    * systemd
