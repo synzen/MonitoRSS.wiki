@@ -1,6 +1,6 @@
 # Setup
 1. Install [Node.js](https://nodejs.org/en/).
-   * ***IMPORTANT: Make sure the version installed is not an outdated one.***
+   * ***IMPORTANT: Make sure the version installed is not an outdated one. Do NOT neglect this step.***
 2. Clone bot files into a directory.
 3. Use `npm install` in the directory from terminal/command prompt/etc to install all dependencies/modules.
 4. Create and get a bot token from https://discordapp.com/developers/applications/me.
