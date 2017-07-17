@@ -39,7 +39,7 @@ Regex cannot be specified via Discord commands - you will have to modify your gu
 `"flags"` - Javascript [regex flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Advanced_searching_with_flags).
 
 
-**All the keys above are necessary** (besides `matchNumber` if `replacement.type` is `"string"`. The replacement content will replace *all* instances from the search.
+**All the keys above are necessary** (besides `matchNumber` if `replacement.type` is `"string"`). The replacement content will replace *all* instances from the search.
 
 ## Chained Regex
 
