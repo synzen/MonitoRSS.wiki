@@ -1,8 +1,8 @@
-## Message Setting:
+## Message Setting
 
 {empty}
 
-## Embed Settings:
+## Embed Settings
 
 **Color:** 3447003
 
