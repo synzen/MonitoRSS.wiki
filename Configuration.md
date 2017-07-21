@@ -39,7 +39,7 @@ Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. E
 |`databaseName`|String|Name of database that will be created and used. Default is `"rss"`.|
 |`enableBackups`|Boolean|See [Backup System](#automatic-backup-system). Default is `true`.|
 |`enableRestores`|Boolean|See [Backup System](#automatic-backup-system). Default is `false`.|
-|`cleanDatabase`|Boolean|Clean the database of any articles that are not in the current feed lists for all feeds. Default is `false`.|
+|`cleanDatabase`|Boolean|Clean the database of any articles that are not in the current feed lists for all feeds. This will increase performance when dealing with a massive number of feeds. Default is `false`.|
 |`entryMaxAge`|Number|Only applies if `cleanDatabase` is `true`. This is an additional check for any articles not in current feed list, where it must be older than `entryMaxAge` for it to be eligible for cleanup. Age refers to the date the article was inserted into the database.|
 
 ### Database Selection
