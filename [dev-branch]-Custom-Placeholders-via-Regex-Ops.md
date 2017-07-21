@@ -10,11 +10,14 @@ Before applying any regexOps, I highly recommend you test your expressions and s
 
 
 ## Usage/Syntax
-Regex cannot be specified via Discord commands - you will have to modify your guild JSON profile to do so. The object "regexOps" is added to a feed object, and the outline is this:
+Regex cannot be specified via Discord commands - you will have to modify your guild JSON profile to do so. Each regexOp is assigned a `name`, where you will then refer to it in the profile as {placeholder:myName}, where placeholder is either title, summmary, or description and myName is what you define. Ex: {title:SpecialName}.
+
+The object "regexOps" is added to a feed object, and the outline is this:
 
 ```javascript
 "regexOps": {
   "placeholder": [{
+    "name": "whatever",
     "flags": "gi",
     "search": "(?:\r\n|\r|\n)",
     "replacement": {
@@ -25,6 +28,7 @@ Regex cannot be specified via Discord commands - you will have to modify your gu
   }]
 }
 ```
+`"name"` - Reference to what the custom placeholder will be named. If there is no name, the regexOp in question will be ignored.
 
 `"placeholder"` - Replace `placeholder` with either `summary`, `description`, or `title`.
 
@@ -47,6 +51,7 @@ More than one regexOp can be added for a placeholder by simply adding another re
 ```javascript
 "regexOps": {
     "placeholder": [{
+        "name": "whatever",
         "flags": "gi",
         "search": "(?:\r\n|\r|\n)",
         "replacement": {
@@ -55,6 +60,7 @@ More than one regexOp can be added for a placeholder by simply adding another re
             "matchNumber": 0
         }
     },{
+        "name": "whatever",
         "flags": "gi",
         "search": "^.*",
         "replacement": {
@@ -65,7 +71,7 @@ More than one regexOp can be added for a placeholder by simply adding another re
 }
 ```
 
-**The order matters!** They are executed from top to bottom.
+**The order matters!** For each name, each regexOp is executed from top to bottom. 
 
 ## Disabling
 
@@ -75,6 +81,8 @@ You can temporarily disable all regexOps, add the `"disabled"` key:
     "disabled": true,
     "flags": "gi",
     "title": [{
+        "name": "whatever",
+        "flags": "gi",
         "search": "(?:\r\n|\r|\n)",
         "replacement": {
             "type": "regex",
@@ -83,6 +91,7 @@ You can temporarily disable all regexOps, add the `"disabled"` key:
         }
     }],
     "description": [{
+        "name": "whatever",
         "flags": "gi",
         "search": "(?:\r\n|\r|\n)",
         "replacement": {
@@ -92,6 +101,7 @@ You can temporarily disable all regexOps, add the `"disabled"` key:
         }
     },{
         "disabled": true,
+        "name": "whatever",
         "flags": "gi",
         "search": "(?:\r\n|\r|\n)",
         "replacement": {
