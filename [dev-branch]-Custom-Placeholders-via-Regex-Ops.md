@@ -28,7 +28,7 @@ The object "regexOps" is added to a feed object, and the outline is this:
   }]
 }
 ```
-`"name"` - Reference to what the custom placeholder will be named. If there is no name, the regexOp in question will be ignored.
+`"name"` - Reference to what the custom placeholder will be named. If there is no name, the regexOp in question will be ignored. In this case, it would be referred to as {placeholder:whatever}.
 
 `"placeholder"` - Replace `placeholder` with either `summary`, `description`, or `title`.
 
