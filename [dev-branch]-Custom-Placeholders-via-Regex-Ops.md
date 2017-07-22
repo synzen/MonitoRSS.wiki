@@ -24,7 +24,7 @@ The object "regexOps" is added to a feed object, and the outline is this:
       "type": "regex",
       "content": "",
       "matchNumber": 0
-    },
+    }
   }]
 }
 ```
