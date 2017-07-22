@@ -16,6 +16,7 @@ An embed can normally contain [many items](https://cdn.discordapp.com/attachment
 |Message|The main message of the embed.|
 |Footer Text|The small text at the bottom of the embed.|
 |Thumbnail URL|A picture to be shown on the right side of the embed.|
+|Image URL|A picture at the bottom of the embed.|
 |URL|The URL clicking on the Author Title will lead to.|
 |Author Avatar URL|The small icon to the left of the Author Title. This will only be shown if Author Title is set.|
 
