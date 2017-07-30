@@ -4,16 +4,16 @@ I repeat - categories are things set by the feed author, and not by you. Setting
 
 ```javascript
 "sources": {
-	"name": "there",
-	"link": "http://somewebsite.com/rss/",
-	"channel": "website-feeds",
+    "name": "there",
+    "link": "http://somewebsite.com/rss/",
+    "channel": "website-feeds",
     "message": "My Message here!",
-      "filters": {
+    "filters": {
         "Title": ["Title Filter Here!", "another one~"],
         "Description": ["Description Filter!"],
         "Summary": ["Summary Filter Here!"],
         "Author": ["Author Filter!"]
-      }
+    }
 }
 ```
 
