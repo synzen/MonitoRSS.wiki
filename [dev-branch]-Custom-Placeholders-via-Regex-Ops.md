@@ -14,7 +14,7 @@ Before applying any regexOps, I highly recommend you test your expressions and s
 ## Usage/Syntax
 Regex cannot be specified via Discord commands - you will have to modify your guild JSON profile to do so. Each regexOp is assigned a `name`, where you will then refer to it in the profile as {placeholder:myName}, where placeholder is either title, summmary, or description and myName is what you define. Ex: {title:SpecialName}.
 
-The object "regexOps" is added to a feed object, and the outline is this:
+The object "regexOps" is added to a _feed object_, and the outline is this:
 
 ```javascript
 "regexOps": {
