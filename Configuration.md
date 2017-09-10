@@ -68,6 +68,8 @@ Config|Type|Description|
 |`checkTitles`|Boolean|Add title checking to articles to ensure no article with the same title is sent. Only enable this if necessary. Default is `false`.|
 |`timezone`|String|This is for the {date} tag customization. To add your own timezone, use a timezone from [this list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) under the TZ column. Default is `"America/New_York"`.|
 |`timeFormat`|String|Format how {date} is shown. See [details here](http://momentjs.com/docs/#/displaying/format/). Whatever is here, will be inside `.format(<timeFormat>)` Default is `"ddd, D MMMM YYYY, h:mm A z"`.
+|`dateFallback`|Boolean|Use the current date and time if there was no published date found for an article.|
+|`timeFallback`|Boolean|Use the current date and time if there was no time found for an article (regardless of whether a date was found).|
 |`maxFeeds`|Number|The maximum amount of feeds each server is allowed to have. Default is `0` (unlimited).|
 |`failLimit`|Number|The maximum amount of consecutive connection failures a link can have before it is ignored on subsequent cycles. Default is `0` (Unlimited).|
 |`notifyFail`|Boolean|Notify when the `failLimit` has been reached for a link in all Discord channels that it is active in. Default is `false`.|
