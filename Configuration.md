@@ -10,6 +10,8 @@ String - Text that must be enclosed with quotes. Example: `"my text"`
 
 Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. Example: `["mythinghere", "mysecondthinghere"]` or with a single item: `["myotherthing"]`
 
+#### If you see any configurations listed here but not in the default config.json, that means it is only available on the dev branch.
+
 ## Logging
 
 |Config|Type|Description|
