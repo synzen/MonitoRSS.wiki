@@ -6,7 +6,7 @@ If *Input Type* is `Menu`, just typing the command is enough and it will prompt 
 
 ## Bot Controller Commands
 
-Bot controllers are specified through the config via IDs. See config for details
+Bot controllers are specified through the config via user IDs. See config for details.
 
 |Command|Input Type|Description|
 |-------|----------|-----------|
