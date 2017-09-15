@@ -6,6 +6,7 @@
     * [Guild Profiles](https://github.com/synzen/Discord.RSS/wiki/Guild-Profiles)
     * [Data Management](https://github.com/synzen/Discord.RSS/wiki/Data-Management)
     * [Custom Schedules](https://github.com/synzen/Discord.RSS/wiki/Custom-Schedules)
+    * [[dev branch] Custom Commands](https://github.com/synzen/Discord.RSS/wiki/Custom-Commands)
 
 3. **[Discord Commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands)**
 
