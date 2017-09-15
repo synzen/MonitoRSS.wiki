@@ -1,1 +1,3 @@
 Custom commands may be added via javascript code in ./settings/commands.js. It is a module export to the `message` listener for the client. No reboot is required while modifying commands.js, as all changes are live as soon as the bot can read them. There will be logs notifying when it has been updated, or when it has failed to update due to syntax errors or misc.
+
+**You must know what you're doing when modifying this.**
