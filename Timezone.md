@@ -3,8 +3,8 @@ For each guild profile a property "Timezone" can be set, as is shown below in th
 ```javascript
 "sources": {
 	"name": {
-		"link": "http://somewebsite.com/rss/",
-		"channel": "website-feeds",
+            "link": "http://somewebsite.com/rss/",
+            "channel": "website-feeds",
 	    "message": "{date}\nMy Message here!"
 	    "timezone": "UTC"
 	}
