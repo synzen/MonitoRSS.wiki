@@ -19,6 +19,10 @@ Putting placeholders will add the article's respective information into the text
 
 Sometimes `{imageX}` or `{<placeholder>:imageX}` may not exist for some articles. In that case, you may provide image fallbacks - images that will replace the nonexistent image. To define image fallbacks, it is in the format of `{image4||image3||image2||image1||http://whatever.com/myfallbackimg.jpg}`. Fallback images can be both placeholder imageX, regular imageX, or a direct image link. Note that *direct image links cannot be used as the main image (left most position)*.
 
+
+***
+
+
 As a side note, the placeholders are not actually the feed article's direct properties. They often contain HTML and other unsightly things unfit to be sent as human-readable feeds, thus the bot does some "translating" to clean up the content. I've done what I can with the translation to make the placeholders, particularly `{summary}` and `{description}`, reflect the actual source if you were to go the feed's link.
 
 
