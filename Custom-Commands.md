@@ -1,0 +1,1 @@
+Custom commands may be added via javascript code in ./settings/commands.js. It is a module export to the `message` listener for the client.
