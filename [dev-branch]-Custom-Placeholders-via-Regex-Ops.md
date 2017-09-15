@@ -17,17 +17,21 @@ Regex cannot be specified via Discord commands - you will have to modify your gu
 The object "regexOps" is added to a _feed object_, and the outline is this:
 
 ```javascript
-"regexOps": {
-  "placeholder": [{
-    "name": "whatever",
-    "flags": "gi",
-    "search": "(?:\r\n|\r|\n)",
-    "replacement": {
-      "type": "regex",
-      "content": "",
-      "matchNumber": 0
+"myFeedTableName": {
+    "link": "whatever.com",
+    "channel": "1234",
+    "regexOps": {
+      "placeholder": [{
+        "name": "whatever",
+        "flags": "gi",
+        "search": "(?:\r\n|\r|\n)",
+        "replacement": {
+          "type": "regex",
+          "content": "",
+          "matchNumber": 0
+        }
+      }]
     }
-  }]
 }
 ```
 `"name"` - Reference to what the custom placeholder will be named. If there is no name, the regexOp in question will be ignored. In this case, it would be referred to as {placeholder:whatever}.
