@@ -23,7 +23,7 @@ Bot controllers are specified through the config `controllerIds` via user IDs. S
 
 ## Guild Manager Commands
 
-For anyone with "Manage Channel" permission in the guild.
+For anyone with "Manage Channel" permission in the guild, or in a channel.
 
 |Command|Input Type|Description|
 |-------|-----------|----|
