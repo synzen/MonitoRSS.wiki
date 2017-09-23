@@ -6,7 +6,7 @@
     * [Guild Profiles](https://github.com/synzen/Discord.RSS/wiki/Guild-Profiles)
     * [Data Management](https://github.com/synzen/Discord.RSS/wiki/Data-Management)
     * [Custom Schedules](https://github.com/synzen/Discord.RSS/wiki/Custom-Schedules)
-    * [[dev branch] Extending Commands](https://github.com/synzen/Discord.RSS/wiki/Extending-Commands)
+    * [Extending Commands](https://github.com/synzen/Discord.RSS/wiki/Extending-Commands)
 
 3. **[Discord Commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands)**
 
@@ -16,7 +16,7 @@
     * [Custom Message](https://github.com/synzen/Discord.RSS/wiki/Custom-Message)
     * [Custom Embed](https://github.com/synzen/Discord.RSS/wiki/Custom-Embed)
     * [Timezone](https://github.com/synzen/Discord.RSS/wiki/Timezone)
-    * [[dev branch] Custom Placeholders via Regex Ops](https://github.com/synzen/Discord.RSS/wiki/%5Bdev-branch%5D-Custom-Placeholders-via-Regex-Ops)
+    * [Custom Placeholders via Regex Ops](https://github.com/synzen/Discord.RSS/wiki/%5Bdev-branch%5D-Custom-Placeholders-via-Regex-Ops)
 
 6. **[Role Subscriptions](https://github.com/synzen/Discord.RSS/wiki/Role-Subscriptions)**
     * [Global Subscription](https://github.com/synzen/Discord.RSS/wiki/Global-Subscriptions)
