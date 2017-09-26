@@ -22,11 +22,13 @@
     * [Global Subscription](https://github.com/synzen/Discord.RSS/wiki/Global-Subscriptions)
     * [Filtered Subscription](https://github.com/synzen/Discord.RSS/wiki/Filtered-Subscriptions)
 
-7. **[Examples](https://github.com/synzen/Discord.RSS/wiki/Examples)**
+7. **[(dev-branch) Webhook Integration](https://github.com/synzen/Discord.RSS/wiki/Webhook-Integration)**
+
+8. **[Examples](https://github.com/synzen/Discord.RSS/wiki/Examples)**
     * [YouTube](https://github.com/synzen/Discord.RSS/wiki/YouTube-Example)
     * [Twitter](https://github.com/synzen/Discord.RSS/wiki/Twitter-Example)
 
-7. Other Information
+9. Other Information
     * [Cookie Usage](https://github.com/synzen/Discord.RSS/wiki/Cookie-Usage)
     * [Author's Note](https://github.com/synzen/Discord.RSS/wiki/Author's-Note)
     * [RSS Process](https://github.com/synzen/Discord.RSS/wiki/RSS-Process)
