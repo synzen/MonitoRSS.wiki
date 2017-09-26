@@ -1,6 +1,6 @@
 #### Table of Contents
 
-1. **[Starting the Bot](https://github.com/synzen/Discord.RSS/wiki/Starting-the-Bot)**
+1. **[Setup](https://github.com/synzen/Discord.RSS/wiki/Starting-the-Bot)**
 
 2. **[Configuration](https://github.com/synzen/Discord.RSS/wiki/Configuration)**
     * [Guild Profiles](https://github.com/synzen/Discord.RSS/wiki/Guild-Profiles)
