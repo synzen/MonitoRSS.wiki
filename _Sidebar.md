@@ -22,7 +22,7 @@
     * [Global Subscription](https://github.com/synzen/Discord.RSS/wiki/Global-Subscriptions)
     * [Filtered Subscription](https://github.com/synzen/Discord.RSS/wiki/Filtered-Subscriptions)
 
-7. **[(dev-branch) Webhook Integration](https://github.com/synzen/Discord.RSS/wiki/Webhook-Integration)**
+7. **[[dev-branch] Webhook Integration](https://github.com/synzen/Discord.RSS/wiki/Webhook-Integration)**
 
 8. **[Examples](https://github.com/synzen/Discord.RSS/wiki/Examples)**
     * [YouTube](https://github.com/synzen/Discord.RSS/wiki/YouTube-Example)
