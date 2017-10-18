@@ -1,4 +1,7 @@
 # Setup
+
+If you're using FreeBSD, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/issues/26), provided by Ultima.
+
 1. Install [Node.js](https://nodejs.org/en/).
    * ***IMPORTANT: Check and make sure the version installed is not an outdated one. Do NOT neglect this step.***
 2. Clone bot files into a directory.
@@ -9,13 +12,8 @@
 6. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
 7. Start the bot with `node server.js` or `nodejs server.js`. 
 
-Optionally use a [process manager](#process-managers) to keep the process running in the background (make sure you run it via step 7 to resolve any issues *before* doing this):
 
-   * [Process Manager 2 (pm2) module](https://www.npmjs.com/package/pm2)
-   * systemd
-   * Whatever other process manager you want
-
-## Sharding
+### Sharding
 
 No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 
@@ -24,6 +22,11 @@ No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 
 # Process Managers
 
+Optionally use a [process manager](#process-managers) to keep the process running in the background (make sure you run it via step 7 to resolve any issues *before* doing this):
+
+   * [Process Manager 2 (pm2) module](https://www.npmjs.com/package/pm2)
+   * systemd
+   * Whatever other process manager you want
 
 ## PM2
 
