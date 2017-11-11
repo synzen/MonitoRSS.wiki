@@ -16,7 +16,7 @@
     * [Custom Message](https://github.com/synzen/Discord.RSS/wiki/Custom-Message)
     * [Custom Embed](https://github.com/synzen/Discord.RSS/wiki/Custom-Embed)
     * [Timezone](https://github.com/synzen/Discord.RSS/wiki/Timezone)
-    * [Custom Placeholders via Regex Ops](https://github.com/synzen/Discord.RSS/wiki/%5Bdev-branch%5D-Custom-Placeholders-via-Regex-Ops)
+    * [Custom Placeholders via Regex Ops](https://github.com/synzen/Discord.RSS/wiki/Custom-Placeholders-via-Regex-Ops)
 
 6. **[Role Subscriptions](https://github.com/synzen/Discord.RSS/wiki/Role-Subscriptions)**
     * [Global Subscription](https://github.com/synzen/Discord.RSS/wiki/Global-Subscriptions)
