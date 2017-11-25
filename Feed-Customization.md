@@ -10,7 +10,7 @@ I have implemented placeholders that can be used in custom feeds. I define place
 |{link}|Link to the article.|
 |{imageX}|X replaced with a number 1-9. Sometimes feed image(s) are available - they will be shown with rsstest.|
 |{date}|The published date of the article. Timezone can be [customized](https://github.com/synzen/Discord.RSS/wiki/Timezone), as well as its format in config.|
-|{<placeholder>:imageX|X replaced with a number 1-5. These are images found within title, summary, and/or the description of its article. Replace <placeholder> with title, summary, or description.|
+|{placeholder:imageX}|X replaced with a number 1-5. These are images found within title, summary, and/or the description of its article. Replace placeholder with title, summary, or description.|
 |{empty}|A special placeholder only for custom messages. See below.|
 
 Putting placeholders will add the article's respective information into the text. This can either be in the main message, or in the embed. 
