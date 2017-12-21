@@ -49,7 +49,7 @@ The object "regexOps" is added to a _feed object_, and the outline is this:
 `"flags"` - Javascript [regex flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Advanced_searching_with_flags).
 
 
-**All the keys above are necessary** (besides `matchNumber` if `replacement.type` is `"string"`). The replacement content will replace *all* instances from the search.
+**All the keys above are necessary** (except `matchNumber` if `replacement.type` is `"string"`). The replacement content will replace *all* instances from the search.
 
 ## Chained Regex
 
