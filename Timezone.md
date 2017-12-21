@@ -11,4 +11,4 @@ For each guild profile a property "Timezone" can be set, as is shown below in th
 }
 ```
 
-It will change the timezone of the `{date}` for that guild. This is only usable if the `{date}` tag is used in any customizations (I often found that people would use this despite not having *any* customizations despite clearly saying that it's useless if that is the case). If it does not find the tag anywhere, it will not allow the adjustment.
+It will change the timezone of the `{date}` for that guild. This is only usable if the `{date}` tag is used in any customizations (I often found that people would use this while not having *any* customizations despite clearly saying that it's useless in that case). If it does not find the tag anywhere, it will not allow the adjustment.
