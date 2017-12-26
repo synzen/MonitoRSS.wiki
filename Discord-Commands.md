@@ -37,7 +37,7 @@ For anyone with "Manage Channel" permission in the guild, or in a channel.
 |rssroles|Menu|Set role subscriptions - either global subscriptions that will mention a role every time a new article from a feed is posted, or filtered subscriptions where the role will only be mentioned with its role-specific filters. The role filters are done *after* the feed filters defined from `rssfilters` if they exist.|
 |rsstest|Menu|Print out the properties for that specific RSS feed and its filter status on whether it passed (if filters exist), along with a randomly chosen feed of any age - in the defined message/embed format in config.json. This was to ease the pains of having to wait for an RSS feed to come just to see how it would look once you designed it in the config.|
 |rsscookies|Menu|Set a feed's cookies when requesting links. Only usable if user has access to set cookies (either through config `"restrictCookies": false` or by adding the user ID to ./cookieAccessor.json.|
-|rsswebhook|Menu|Assign a webhook to send articles for a feed in a particular channel.|
+|rsswebhook|Menu|Assign a webhook to send articles instead of the bot for a feed in a particular channel.|
 |rssrefresh|Menu|Make a connection attempt for a feed to be readded to its cycle after it had failed `config.feedSettings.failLimit` times.|
 |rssoptions|Menu|Opens a menu for miscellaneous RSS options. Currently only 1 option - enable/disable title checking for a specific feed.|
 |forceexit||If the bot is not responding to commands in a channel because it thinks there's an active menu, use this to forcibly mark a channel as inactive.|
