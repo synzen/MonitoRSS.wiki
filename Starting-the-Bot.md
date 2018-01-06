@@ -8,7 +8,7 @@ If you're using FreeBSD, more specific instructions can be found [here](https://
 3. Use `npm install` in the directory from terminal/command prompt/etc to install all dependencies/modules.
 4. Create and get a bot token from https://discordapp.com/developers/applications/me.
     * "My Apps" -> "New App" -> Enter "App Name" and optionally add an app icon -> "Create App" -> "Create a Bot User"
-5. Click "Generate OAuth2 URL", check whatever permissions you want it to have and use the link as the invite link.
+5. Click "Generate OAuth2 URL", check the Bot scope, check whatever permissions you want it to have in the invite link and use the link as the invite link.
 6. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
 7. Start the bot with `node server.js` or `nodejs server.js`. 
 
