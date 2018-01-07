@@ -20,6 +20,10 @@ No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 1. Define how many shards in `config.advanced.shards`.
 2. Instead of using server.js, use shards.js.
 
+#### Security Notice
+
+Do not *ever* post your bot token anywhere where anyone else can see it. With the token, your bot app can be accessed by anyone and might cause your account to be banned on behalf of someone else's actions.
+
 # Process Managers
 
 Optionally use a process manager to keep the process running in the background (make sure you run it via Setup step 7 to resolve any issues *before* doing this):
