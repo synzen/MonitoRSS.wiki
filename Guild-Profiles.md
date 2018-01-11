@@ -40,4 +40,6 @@ An example with customization would be
 
 All customizable feed properties are manageable through Discord, except `maxAge`.
 
+A unique key `"enabled": false` can be added to disable the feed once the bot is rebooted.
+
 **If directly editing, [check the validity](http://jsonlint.com/) of your edits.**
