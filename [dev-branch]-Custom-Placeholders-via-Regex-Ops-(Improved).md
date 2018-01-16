@@ -12,7 +12,7 @@ Before applying any regexOps, I highly recommend you test your expressions and s
 
 
 ## Usage/Syntax
-Regex cannot be specified via Discord commands - you will have to modify your guild JSON profile to do so. Each regexOp is assigned a `name` key, where you will then refer to it in the profile as {placeholder:myName} where myName would be the value of the key. Placeholder is either title, summmary, or description. Ex: {title:SpecialName}.
+Regex cannot be specified via Discord commands - you will have to modify your guild JSON profile to do so. Each regexOp object has a `name` key, where you will then refer to it in Discord as {placeholder:myName} where myName would be the value of the key. Placeholder is either title, summmary, or description. Ex: {title:SpecialName}.
 
 The object "regexOps" is added to a _feed object_, and the outline is this:
 
