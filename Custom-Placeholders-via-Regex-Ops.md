@@ -1,4 +1,4 @@
-If you're updated past [this commit](https://github.com/synzen/Discord.RSS/commit/e45e56d8a7988fd1cd019ef44431e9dd88c79ccd) on dev branch, see https://github.com/synzen/Discord.RSS/wiki/%5Bdev-branch%5D-Custom-Placeholders-via-Regex-Ops-(Improved) for updated documentation.
+**If you're updated past [this commit](https://github.com/synzen/Discord.RSS/commit/e45e56d8a7988fd1cd019ef44431e9dd88c79ccd) on dev branch, see https://github.com/synzen/Discord.RSS/wiki/%5Bdev-branch%5D-Custom-Placeholders-via-Regex-Ops-(Improved) for updated documentation.**
 
 ## Intro
 
