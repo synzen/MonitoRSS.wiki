@@ -24,32 +24,35 @@ The object "regexOps" is added to a _feed object_, and the outline is this:
       "placeholder": [{
         "name": "whatever",
         "flags": "gi",
-        "search": "(?:\r\n|\r|\n)",
-        "replacement": {
-          "type": "regex",
-          "content": "",
-          "matchNumber": 0
-        }
+        "search": {
+            "regex": "(?:\r\n|\r|\n)",
+            "match": 0,
+            "group": 0
+        },
+        "replacement": ""
       }]
     }
 }
 ```
-`"placeholder"` - Replace `placeholder` with either `summary`, `description`, or `title`.
+*Required* `"placeholder"` - Replace `placeholder` with either `summary`, `description`, or `title`.
 
-`"name"` - Reference to what the custom placeholder will be named. If there is no name, the regexOp in question will be ignored. In this case, it would be referred to as {placeholder:whatever}.
+*Required* `"name"` - Reference to what the custom placeholder will be named. If there is no name, the regexOp in question will be ignored. In this case, it would be referred to as {placeholder:whatever}.
 
-`"search"` - The value should be your regex expression.
+*Required* `"search"` - The value should be an object of the following keys:
 
-`"replacement"` - The value should be an object of the following keys:
+* *Required* `"regex"` - Your regex expression.
 
-* `"type"` - Must be either `"string"` or `"regex"`.
-* `"content"` - For regex type, this will hold your regex expression. If string type, it will just hold your replacement string.
-* `"matchNumber"` - Only required for regex type. This is the match number from your regex expression.
+* *Optional* `"match"` - Match number (not string) from your regex expression. Defaults to `0`.
 
-`"flags"` - Javascript [regex flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Advanced_searching_with_flags).
+* *Optional* `"group"` - Group number (not string) of the selected match from your regex expression. Defaults to `0`.
 
+*  *Optional* `"flags"` - Javascript [regex flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Advanced_searching_with_flags). Defaults to `"gi"`
 
-**All the keys above are necessary** (except `matchNumber` if `replacement.type` is `"string"`). The replacement content will replace *all* instances from the search.
+*Optional* `"replacement"` - A replacement string value that will replace all instances of the search in the original string.
+
+**If you do not use `replacement`, then your custom placeholder will return your search results.**
+
+**If you DO use `replacement`, then your custom placeholder will return the original placeholder content with all instances of the search results replaced by your `replacement` string.**
 
 ## Chained Regex
 
@@ -58,21 +61,16 @@ More than one regexOp can be added for a placeholder by simply adding another re
 "regexOps": {
     "placeholder": [{
         "name": "whatever",
-        "flags": "gi",
-        "search": "(?:\r\n|\r|\n)",
-        "replacement": {
-            "type": "string",
-            "content": "\n(This will replace all new lines)",
-            "matchNumber": 0
-        }
+        "search": {
+            "regex": "(?:\r\n|\r|\n)"
+        },
+        "replacement": "\n(This will replace all new lines)"
     },{
         "name": "whatever",
-        "flags": "gi",
-        "search": "^.*",
-        "replacement": {
-            "type": "string",
-            "content": "This sentence will replace everything in the description because of the ^.* search term! Nothing from the previous regex will remain.",
-        }
+        "search": {
+            "regex": "^.*",
+        },
+        "replacement": "This sentence will replace everything in the description because of the ^.* search term! Nothing from the previous regex will remain."
     }]
 }
 ```
@@ -88,33 +86,25 @@ You can temporarily disable all regexOps, add the `"disabled"` key:
     "flags": "gi",
     "title": [{
         "name": "whatever",
-        "flags": "gi",
-        "search": "(?:\r\n|\r|\n)",
-        "replacement": {
-            "type": "regex",
-            "content": "",
-            "matchNumber": 0
-        }
+        "search": {
+            "regex": "(?:\r\n|\r|\n)",
+            "flags": "gi
+        },
+        "replacement": ""
     }],
     "description": [{
         "name": "whatever",
-        "flags": "gi",
-        "search": "(?:\r\n|\r|\n)",
-        "replacement": {
-            "type": "regex",
-            "content": "",
-            "matchNumber": 0
-        }
+        "search": {
+            "regex": "(?:\r\n|\r|\n)",
+        },
+        "replacement": ""
     },{
         "disabled": true,
         "name": "whatever",
-        "flags": "gi",
-        "search": "(?:\r\n|\r|\n)",
-        "replacement": {
-            "type": "regex",
-            "content": "",
-            "matchNumber": 0
-        }
+        "search": {
+            "regex": "(?:\r\n|\r|\n)",
+        },
+        "replacement": ""
     }]
 }
 ```
