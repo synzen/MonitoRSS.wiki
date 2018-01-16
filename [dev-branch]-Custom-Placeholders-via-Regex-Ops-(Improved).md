@@ -88,7 +88,7 @@ You can temporarily disable all regexOps, add the `"disabled"` key:
         "name": "whatever",
         "search": {
             "regex": "(?:\r\n|\r|\n)",
-            "flags": "gi
+            "flags": "gi"
         },
         "replacement": ""
     }],
