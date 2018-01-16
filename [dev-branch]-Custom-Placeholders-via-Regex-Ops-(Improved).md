@@ -23,8 +23,8 @@ The object "regexOps" is added to a _feed object_, and the outline is this:
     "regexOps": {
       "placeholder": [{
         "name": "whatever",
-        "flags": "gi",
         "search": {
+            "flags": "gi",
             "regex": "(?:\r\n|\r|\n)",
             "match": 0,
             "group": 0
@@ -83,10 +83,10 @@ You can temporarily disable all regexOps, add the `"disabled"` key:
 ```javascript
 "regexOps": {
     "disabled": true,
-    "flags": "gi",
     "title": [{
         "name": "whatever",
         "search": {
+            "flags": "gi",
             "regex": "(?:\r\n|\r|\n)",
             "flags": "gi"
         },
