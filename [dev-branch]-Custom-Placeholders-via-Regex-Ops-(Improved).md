@@ -34,7 +34,7 @@ The object "regexOps" is added to a _feed object_, and the outline is this:
     }
 }
 ```
-*Required* `"placeholder"` - Replace `placeholder` with either `summary`, `description`, or `title`.
+*Required* `"placeholder"` - Replace `placeholder` with either `author`, `summary`, `description` or `title`.
 
 *Required* `"name"` - Reference to what the custom placeholder will be named. If there is no name, the regexOp in question will be ignored. In this case, it would be referred to as {placeholder:whatever}.
 
