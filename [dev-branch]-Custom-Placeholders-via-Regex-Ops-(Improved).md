@@ -42,9 +42,9 @@ The object "regexOps" is added to a _feed object_, and the outline is this:
 
 * *Required* `"regex"` - Your regex expression.
 
-* *Optional* `"match"` - Match number (not string) from your regex expression. Defaults to `0`.
+* *Optional* `"match"` - Match number (not string) from your regex expression. Defaults to `0`. Note that the first match is **0** and not **1**.
 
-* *Optional* `"group"` - Group number (not string) of the selected match from your regex expression. Defaults to `0`.
+* *Optional* `"group"` - Group number (not string) of the selected match from your regex expression. Defaults to `0` (the full match).
 
 *  *Optional* `"flags"` - Javascript [regex flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Advanced_searching_with_flags). Defaults to `"gi"`
 
