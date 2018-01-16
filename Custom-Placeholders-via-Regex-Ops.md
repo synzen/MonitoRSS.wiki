@@ -1,3 +1,5 @@
+If you're updated past [this commit](https://github.com/synzen/Discord.RSS/commit/e45e56d8a7988fd1cd019ef44431e9dd88c79ccd) on dev branch, see https://github.com/synzen/Discord.RSS/wiki/%5Bdev-branch%5D-Custom-Placeholders-via-Regex-Ops-(Improved) for updated documentation.
+
 ## Intro
 
 Regular Expressions (regex) is an extremely powerful and versatile tool used to find, modify, and replace content. I have implemented the use of regex to further customize how you want your descriptions, summaries, and titles to look where you can specify your own parameters for each of the aforementioned placeholders for a specific feed.
