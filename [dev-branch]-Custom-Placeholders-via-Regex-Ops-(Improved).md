@@ -75,7 +75,7 @@ More than one regexOp can be added for a placeholder by simply adding another re
 }
 ```
 
-**The order matters!** For each name, each regexOp is executed from top to bottom. 
+**The order matters!** Named regexOps are executed from top to bottom. 
 
 ## Disabling
 
