@@ -109,6 +109,6 @@ You can temporarily disable all regexOps, add the `"disabled"` key:
 }
 ```
 
-To disable only multiple placeholders instead of disabling all regexOps, replace `"disabled"` boolean value with an array of whatever placeholders you want disabled: `"disabled": ["description", "title"]` or `"disabled": ["title"]`
+To disable multiple placeholders instead of disabling all regexOps, replace `"disabled"` boolean value with an array of whatever placeholders you want disabled: `"disabled": ["description", "title"]` or `"disabled": ["title"]`
 
 You can also disable a specific regexOp by adding `"disabled": true` as well.
