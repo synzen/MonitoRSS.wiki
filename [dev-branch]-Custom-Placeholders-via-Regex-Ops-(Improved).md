@@ -70,12 +70,12 @@ More than one regexOp can be added for a placeholder by simply adding another re
         "search": {
             "regex": "^.*",
         },
-        "replacement": "This sentence will replace everything in the description because of the ^.* search term! Nothing from the previous regex will remain."
+        "replacement": "This sentence will replace everything from the previous regexOp because of the ^.* search term (and because it has the same name)!"
     }]
 }
 ```
 
-**The order matters!** Named regexOps are executed from top to bottom. 
+**The order and name matters!** Named regexOps are executed from top to bottom. 
 
 ## Disabling
 
