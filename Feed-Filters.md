@@ -3,7 +3,7 @@ Filters can be added to control what feeds get sent to Discord. There are four c
 I repeat - categories are things set by the feed author, and not by you. Setting a filter to a category that does not exist/is not identified by rsstest will cause all articles of the feed to fail the filter.
 
 ```javascript
-"sources": {
+"myFeedTableName": {
     "name": "there",
     "link": "http://somewebsite.com/rss/",
     "channel": "website-feeds",
