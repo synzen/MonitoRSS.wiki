@@ -4,7 +4,6 @@ I repeat - categories are things set by the feed author, and not by you. Setting
 
 ```javascript
 "myFeedTableName": {
-    "name": "there",
     "link": "http://somewebsite.com/rss/",
     "channel": "website-feeds",
     "message": "My Message here!",
