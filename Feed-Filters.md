@@ -16,14 +16,51 @@ I repeat - categories are things set by the feed author, and not by you. Setting
 }
 ```
 
-The filters are essentially "OR" filters. This meaning that if *any* of the words defined in the filters are found in the feed in their respective categories, then it will pass the filter and be sent to Discord.
+The filters are essentially "OR" filters, and are *case insensitive*. This meaning that if *any* of the words defined in the filters are found in the feed in their respective categories, then it will pass the filter and be sent to Discord.
 
 ## Modifiers
 
 Add modifiers in front of words to change their behavior.
 
-`~` - Broad modifier where if the word is found *anywhere* in the property it will pass (including inside words). Example: `~here` will be triggered for the word `there`. To add a tilde to the beginning of the world without having it as a broad search, use `\~` to escape the tilde.
+`~` - Broad modifier where if the word is found *anywhere* in the property it will pass (including inside words). Use `\~` to escape the tilde.
 
 `!` - NOT modifier to negate what it normally does, and is essentially a blacklist. This will take priority over everything. Like the broad search, you may escape it by `\!` to interpret it as a normal exclamation mark.
 
 `!~` - The negation of the broad modifier.
+
+## Examples
+
+Example filter words and their respective example contents to be searched for the filters are found below. BLOCKED means the article won't be sent with that content for that filter.
+
+#### Filter: `test`
+
+"Testing here" - BLOCKED
+
+"Protest" - BLOCKED
+
+"Test Me" - PASSED
+
+#### Filter: `~test`
+
+"Testing here" - PASSED
+
+"Protest" - PASSED
+
+"Test Me" - PASSED
+
+
+#### Filter: `!test`
+
+"Testing here" - PASSED
+
+"Protest" - PASSED
+
+"Test Me" - BLOCKED
+
+#### Filter: `!~test`
+
+"Testing here" - BLOCKED
+
+"Protest" - BLOCKED
+
+"Test Me" - BLOCKED
