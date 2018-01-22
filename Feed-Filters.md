@@ -5,7 +5,7 @@ I repeat - categories are things set by the feed author, and not by you. Setting
 ```javascript
 "myFeedTableName": {
     "link": "http://somewebsite.com/rss/",
-    "channel": "website-feeds",
+    "channel": "12345",
     "message": "My Message here!",
     "filters": {
         "Title": ["Title Filter Here!", "another one~"],
