@@ -112,3 +112,7 @@ You can temporarily disable all regexOps, add the `"disabled"` key:
 To disable multiple placeholders instead of disabling all regexOps, replace `"disabled"` boolean value with an array of whatever placeholders you want disabled: `"disabled": ["description", "title"]` or `"disabled": ["title"]`
 
 You can also disable a specific regexOp by adding `"disabled": true` as well.
+
+## Errors
+
+Regex errors will by default be shown for articles that the regex can't find a match for. To disable visible errors, change `config.feedSettings.showRegexErrs` to false.
