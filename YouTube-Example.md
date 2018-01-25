@@ -20,6 +20,7 @@
 ```javascript
 "message": "{empty}",
 "embedMessage": {
+  "title": "A feed title that is used in rsslist",
   "enabled": 1,
   "properties": {
     "color": 3447003,
