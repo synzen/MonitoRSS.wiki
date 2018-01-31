@@ -1,3 +1,10 @@
+# Dev Branch Notice
+
+If you're using the latest updates to dev branch, parts of the wiki has not been updated to include the transition from SQL to MongoDB. In the meanwhile, please use the [last commit](https://github.com/synzen/Discord.RSS/tree/83103d16637575190513449b881003135f4216a7) on the dev branch before the transition.
+
+
+***
+
 Everytime a new feed is initialized, a table is created in the database. Manually changing the name of a feed will create a new table for that feed, leaving the old one unmanaged and undeleted unless you manually delete it (or change the name back and remove it through Discord). The names are there more for database management than anything.
 
 In general if you don't want trash lying around in your database don't remove manually remove feeds from `sources`. Instead, remove them from Discord with the command `rssremove` as explained in the section below. Deleting the channel or removing the bot from the guild will also make an attempt to purge any traces of the guild from the configs and the database.
