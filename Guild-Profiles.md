@@ -1,3 +1,10 @@
+# Dev Branch Notice
+
+If you're using the latest updates to dev branch, parts of the wiki has not been updated to include the transition from SQL to MongoDB. In the meanwhile, please use the [last commit](https://github.com/synzen/Discord.RSS/tree/83103d16637575190513449b881003135f4216a7) on the dev branch before the transition.
+
+
+***
+
 Everything is organized by guild ID and handled through the folder  `./sources`. Each JSON file is named with their guild ID, and contains that guild's RSS feeds and customizations. The basic information a guild profile must have is `id`, and `sources` where `sources` is the list of feeds along with their customizations.
 
 The bottom is an example of what would be in a guild source file, for example `./sources/guild_id_here.json`. The basic information for each source in a guild profile must be `name`, `channel`, and `link`. A more comprehensive example is provided in `./sources/guild_id_here.json` (this file will be ignored by the bot on intialization).
