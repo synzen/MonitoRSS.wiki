@@ -3,6 +3,8 @@
 If you're using the latest updates to dev branch, parts of the wiki has not been updated to include the transition from SQL to MongoDB. In the meanwhile, please use the [last commit](https://github.com/synzen/Discord.RSS/commit/83103d16637575190513449b881003135f4216a7) on the dev branch before the transition.
 
 
+***
+
 
 Any configs with an asterisk `*` beside it indicates that it is *required* and the bot cannot function without them. There will be a automatic check on startup for any invalid/missing configs.
 
