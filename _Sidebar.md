@@ -8,7 +8,7 @@
     * [Custom Schedules](https://github.com/synzen/Discord.RSS/wiki/Custom-Schedules)
     * [Extending Commands](https://github.com/synzen/Discord.RSS/wiki/Extending-Commands)
 
-3. **[Discord Commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands)**
+3. **[Discord Commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands-(SQL-version))**
 
 4. **[Feed Filters](https://github.com/synzen/Discord.RSS/wiki/Feed-Filters)**
 
