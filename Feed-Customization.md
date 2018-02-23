@@ -1,5 +1,7 @@
 I have implemented placeholders that can be used in custom feeds. I define placeholders as phrases in the feed's content that are replaced during feed translation from the source to your Discord, which varies from feed to feed and article to article. They are usable in custom messages/embeds wherever.
 
+Placeholders can be found with the rsstest command.
+
 ## Placeholders
 |Placeholder|Description|
 |-----|-----|
