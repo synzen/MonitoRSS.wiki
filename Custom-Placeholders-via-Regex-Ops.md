@@ -1,8 +1,8 @@
 ## Intro
 
-Regular Expressions (regex) is an extremely powerful and versatile tool used to find, modify, and replace content. I have implemented the use of regex to further customize how you want your descriptions, summaries, and titles to look where you can specify your own parameters for each of the aforementioned placeholders for a specific feed.
+Regular Expressions (regex) is an extremely powerful and versatile tool used to find, modify, and replace content. I have implemented the use of regex to further customize how you want your author, descriptions, summaries, and titles to look where you can specify your own parameters for each of the aforementioned placeholders for a specific feed.
 
-Suppose you want to grab a specific header image link that shows up in every article, but ignore everything else in the description. Or you want to remove/modify specific text. Or you want to remove some copyright text or whatever. Regex can do this.
+Suppose you want to remove/modify specific text. Or you want to remove some copyright text or whatever. Regex can do this.
 
 All regex is applied *after* the text is internally sanitized and filtered. So basically, the content you see through a test message (with [Filters Passed]: Yes) is what your regex will be working on.
 
@@ -34,21 +34,21 @@ The object "regexOps" is added to a _feed object_, and the outline is this:
     }
 }
 ```
-*Required* `"placeholder"` - Replace `placeholder` with either `author`, `summary`, `description` or `title`.
+* *Required* `"placeholder"` - Replace `placeholder` with either `author`, `summary`, `description` or `title`.
 
-*Required* `"name"` - Reference to what the custom placeholder will be named. If there is no name, the regexOp in question will be ignored. In this case, it would be referred to as {placeholder:whatever}.
+* *Required* `"name"` - Reference to what the custom placeholder will be named. If there is no name, the regexOp in question will be ignored. In this case, it would be referred to as {placeholder:whatever}.
 
-*Required* `"search"` - The value should be an object of the following keys:
+* *Required* `"search"` - The value should be an object of the following keys:
 
-* *Required* `"regex"` - Your regex expression.
+    * *Required* `"regex"` - Your regex expression.
 
-* *Optional* `"match"` - Match number (not string) from your regex expression. Defaults to `0`. Note that the first match is **0** and not **1**.
+    * *Optional* `"match"` - Match number (not string) from your regex expression. Defaults to `0`. Note that the first match is **0** and not **1**.
 
-* *Optional* `"group"` - Group number (not string) of the selected match from your regex expression. Defaults to `0` (the full match).
+    * *Optional* `"group"` - Group number (not string) of the selected match from your regex expression. Defaults to `0` (the full match).
 
-*  *Optional* `"flags"` - Javascript [regex flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Advanced_searching_with_flags). Defaults to `"gi"`
+    * *Optional* `"flags"` - Javascript [regex flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Advanced_searching_with_flags). Defaults to `"gi"`
 
-*Optional* `"replacement"` - A replacement string value that will replace all instances of the search in the original string.
+* *Optional* `"replacement"` - A replacement string value that will replace all instances of the search in the original string.
 
 **If you do not use `replacement`, then your custom placeholder will return your search results.**
 
