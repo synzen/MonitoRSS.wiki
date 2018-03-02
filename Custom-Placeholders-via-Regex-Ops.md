@@ -50,9 +50,9 @@ The object "regexOps" is added to a _feed object_, and the outline is this:
 
 * *Optional* `"replacement"` - A replacement string value that will replace all instances of the search in the original string.
 
-**If you do not use `replacement`, then your custom placeholder will return your search results.**
+**If you do not add the `replacement` key, then your custom placeholder will return your search results.**
 
-**If you DO use `replacement`, then your custom placeholder will return the original placeholder content with all instances of the search results replaced by your `replacement` string.**
+**If you DO add the `replacement` key, then your custom placeholder will return the original placeholder content with all instances of the search results replaced by your `replacement` string.**
 
 ## Chained Regex
 
