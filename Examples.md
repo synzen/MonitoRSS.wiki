@@ -1,1 +1,0 @@
-Some examples of embeds. Most feeds with just {description} or {summary} should suffice however.
