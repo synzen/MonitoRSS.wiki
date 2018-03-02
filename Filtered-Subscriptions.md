@@ -3,10 +3,9 @@
 ```js
 "sources": {
   "videostuff": {
-    "enabled": 1,
     "title": "My YouTube Channel",
     "link": "https://www.youtube.com/feeds/videos.xml?channel_id=someID",
-    "channel": "youtube-feed",
+    "channel": "12345",
     "filters": {
       "roleSubscriptions": {
         "roleID": {
