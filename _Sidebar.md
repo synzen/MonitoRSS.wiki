@@ -24,11 +24,11 @@
 
 7. **[Webhook Integration](https://github.com/synzen/Discord.RSS/wiki/Webhook-Integration)**
 
-8. **[Examples](https://github.com/synzen/Discord.RSS/wiki/Examples)**
+8. **Examples**
     * [YouTube](https://github.com/synzen/Discord.RSS/wiki/YouTube-Example)
     * [Twitter](https://github.com/synzen/Discord.RSS/wiki/Twitter-Example)
 
-9. Other Information
+9. **Other Information**
     * [FAQ](https://github.com/synzen/Discord.RSS/wiki/FAQ)
     * [Cookie Usage](https://github.com/synzen/Discord.RSS/wiki/Cookie-Usage)
     * [Author's Note](https://github.com/synzen/Discord.RSS/wiki/Author's-Note)
