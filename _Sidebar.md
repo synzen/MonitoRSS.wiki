@@ -29,6 +29,7 @@
     * [Twitter](https://github.com/synzen/Discord.RSS/wiki/Twitter-Example)
 
 9. Other Information
+    * [FAQ](https://github.com/synzen/Discord.RSS/wiki/FAQ)
     * [Cookie Usage](https://github.com/synzen/Discord.RSS/wiki/Cookie-Usage)
     * [Author's Note](https://github.com/synzen/Discord.RSS/wiki/Author's-Note)
     * [RSS Process](https://github.com/synzen/Discord.RSS/wiki/RSS-Process)
