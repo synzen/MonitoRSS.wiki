@@ -4,7 +4,7 @@ I have defined "global subscriptions" as roles that get mentioned on *every* art
 "sources": {
 	"namehere": {
 		"link": "http://somewebsite.com/rss/",
-		"channel": "website-feeds",
+		"channel": "12345",
 	    "message": "My Message here!",
 	    "roleSubscriptions": ["ID1", "ID2"]
 	}
