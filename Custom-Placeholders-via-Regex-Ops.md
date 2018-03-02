@@ -1,5 +1,3 @@
-## Intro
-
 Regular Expressions (regex) is an extremely powerful and versatile tool used to find, modify, and replace content. I have implemented the use of regex to further customize how you want your author, descriptions, summaries, and titles to look where you can specify your own parameters for each of the aforementioned placeholders for a specific feed.
 
 Suppose you want to remove/modify specific text. Or you want to remove some copyright text or whatever. Regex can do this.
