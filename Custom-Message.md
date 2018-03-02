@@ -2,7 +2,7 @@
 "sources": {
     "name": "there",
     "link": "http://somewebsite.com/rss/",
-    "channel": "website-feeds",
+    "channel": "12345",
     "message": "My Message here!"
 }
 ```
