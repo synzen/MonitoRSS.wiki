@@ -2,7 +2,7 @@
 
 1. **[Setup](https://github.com/synzen/Discord.RSS/wiki/Starting-the-Bot)**
 
-2. **[Configuration](https://github.com/synzen/Discord.RSS/wiki/Configuration)**
+2. **[Configuration](https://github.com/synzen/Discord.RSS/wiki/Configuration-(v2.2))**
     * [Guild Profiles](https://github.com/synzen/Discord.RSS/wiki/Guild-Profiles)
     * [Data Management](https://github.com/synzen/Discord.RSS/wiki/Data-Management)
     * [Custom Schedules](https://github.com/synzen/Discord.RSS/wiki/Custom-Schedules)
