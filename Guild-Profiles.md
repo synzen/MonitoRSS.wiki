@@ -13,14 +13,14 @@ The bottom is an example of what would be in a guild source file, for example `.
 "name": "My First Guild!",
 "id": "1234567890",
 "sources": {
-  "feed1Name": {
+  "feed1Id": {
       "link": "http://somewebsite.com/rss/",
-      "channel": "website-feeds"
+      "channel": "12345"
   }, 
-  "feed2Name": {
+  "feed2Id": {
       //feed #2 settings
   }, 
-  "feed3Name": {
+  "feed3Id": {
       //feed #3 settings
   }
 }
