@@ -31,7 +31,7 @@ An example with customization would be
 ```javascript
 	"feedName": {
 		"link": "http://somewebsite.com/rss/",
-		"channel": "website-feeds",
+		"channel": "12345",
 		"filters": {
 			"title": ["important", "key phrase"],
 			"description": "stuff"
