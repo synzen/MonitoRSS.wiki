@@ -17,3 +17,7 @@ Make sure the feed you're trying to add has the pubdate (published date) field f
 
 The feed author may be improperly formatting the feed, causing two same articles to have the different unique identifiers (commonly guid) and thus classified as different articles. You may work around this by enabling title checks via rssoptions.
 
+4. **Why is it sometimes crashing with `Unhandled "error" event` with code `ECONNRESET`?**
+
+This is the library discord.js's problem. I could not get a clear answer on why the error happens and if there are any downsides to handling it thus allowing the bot to continue running. Thus I decided it was best to just let it crash. Using a process manager should simply reboot it after crashing however, so there should be minimal issues.
+
