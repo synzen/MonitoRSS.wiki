@@ -11,16 +11,16 @@ An embed can normally contain [many items](https://cdn.discordapp.com/attachment
 
 |Property|Description|
 |-----|-----|
-|Color|Must be in [integer format](https://www.shodor.org/stella2java/rgbint.html).|
-|Author Title|The text at the top of the embed.|
-|Author URL|Clicking on the Author will lead to this URL.|
-|Author Avatar URL|The small icon to the left of the Author Title. This will only be shown if Author Title is set.|
-|Title|Subtitle of the embed under Author Title.|
-|Title URL|Clicking on the Title will lead to this URL.|
-|Message|The main message of the embed.|
-|Footer Text|The small text at the bottom of the embed.|
-|Thumbnail URL|A picture to be shown on the right side of the embed.|
-|Image URL|A picture at the bottom of the embed.|
+|Color|Sidebar color. Must be in [integer format](https://www.shodor.org/stella2java/rgbint.html).|
+|Author Title|Title at the top.|
+|Author Avatar URL|Avatar icon to the left of Author Title. This will only be shown if Author Title is set.|
+|Title|Title under Author Title.|
+|Image URL| Image on the bottom.|
+|Thumbnail Image URL|Image on the right side.|
+|Message|Main message.|
+|Footer Text|Bottom-most text.|
+|Footer Icon URL|Icon to the left of Footer Text.|
+|URL|Clicking on the Title/Thumbnail will lead to this URL.|
 
 
 **Adding an embed will override the embed that Discord normally sends with links (see first image)**
