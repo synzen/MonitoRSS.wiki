@@ -6,9 +6,9 @@
 
 If you're using FreeBSD, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/issues/26), provided by Ultima.
 
-1. Install [Node.js](https://nodejs.org/en/).
+1. Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community). Note that only 64-bit systems are supported by MongoDB.
+2. Install [Node.js](https://nodejs.org/en/).
    * ***IMPORTANT: Check and make sure the version installed is not an outdated one. Do NOT neglect this step.***
-2. Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community). Note that only 64-bit systems are supported by MongoDB.
 3. Clone bot files into a directory.
 4. Use `npm install` in the directory from terminal/command prompt/etc to install all dependencies/modules.
 5. Create and get a bot token from https://discordapp.com/developers/applications/me.
