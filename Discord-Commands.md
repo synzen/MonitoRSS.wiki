@@ -13,11 +13,10 @@ Bot controllers are specified through the config `controllerIds` via user IDs. S
 |setgame|Any|Change the 'game' the bot is playing. Setting it to `null` will remove the game.|
 |setavatar|URL/file name|Change the bot's avatar. Limited at 2 requests/10-15 min by Discord.|
 |setusername|Any|_**USE SPARINGLY!**_ Change the bot's username. Heavily limited at 2 requests/hour by Discord.|
-|stats||Show current total number of users and number of guilds that the bot is in.|
 |setconfig|Config Name|Change the value of certain configs, effective immediately.|
 |(set/remove)override|Guild ID (enforce)|Set a specific guild's feed limit. Add `enforce` as the last argument to forcibly remove feeds according to the new limit (from oldest to newest).|
-|(allow/disallow)cookies|User ID|Allow a user to use cookies as an argument to rssadd, and access to `rsscookies` command.|
 |blacklist/unblacklist|Guild ID|Have the bot ignore any commands from a certain guild and remove all feeds from the guild if any exists.|
+|restore||Restore a guild's profile from an attached JSON file (created by the Guild Manager command rssbackup).|
 |forceremove|Link (reason)|Remove all sources from all guilds with this link with an optional reason after the link. A notification will be sent to all channels, with the reason listed if available.|
 
 
@@ -28,6 +27,7 @@ For anyone with "Manage Channel" permission in the guild, or in a channel.
 |Command|Input Type|Description|
 |-------|-----------|----|
 |rsshelp||List all the commands.|
+|rssbackup||Backup the server's profile into an attached JSON file.|
 |rssadd|Link|Add feeds for that specific channel. Can add multiple links separated by `>`. Cookies are specified by enclosing them with brackets after the link and before the comma, each cookie separated by semicolons. `rssadd whatev.com [cookiekey=myvalue;something]`|
 |rssremove|Menu|Remove feeds.|
 |rssmessage|Menu|Set the custom text message of the feed that will be sent.|
@@ -40,6 +40,7 @@ For anyone with "Manage Channel" permission in the guild, or in a channel.
 |rsswebhook|Menu|Assign a webhook to send articles instead of the bot for a feed in a particular channel.|
 |rssrefresh|Menu|Make a connection attempt for a feed to be readded to its cycle after it had failed `config.feedSettings.failLimit` times.|
 |rssoptions|Menu|Opens a menu for miscellaneous RSS options. Currently only 1 option - enable/disable title checking for a specific feed.|
+|rssstats||Show performance information/general stats on the bot gathered during its lifetime.|
 |forceexit||If the bot is not responding to commands in a channel because it thinks there's an active menu, use this to forcibly mark a channel as inactive.|
 
 ## User Commands
