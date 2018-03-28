@@ -64,3 +64,13 @@ Example filter words and their respective example contents to be searched for th
 "Protest" - BLOCKED
 
 "Test Me" - BLOCKED
+
+#### Filters: `!test`, `~her`
+
+"Her Message" - PASSED
+
+"Her Test" - BLOCKED
+
+"Test Her" - BLOCKED
+
+"Test Me" - BLOCKED
