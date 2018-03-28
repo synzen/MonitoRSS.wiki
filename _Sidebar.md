@@ -1,4 +1,4 @@
-#### Table of Contents
+#### Table of Contents (v2.2)
 
 1. **[Setup](https://github.com/synzen/Discord.RSS/wiki/Starting-the-Bot)**
 
