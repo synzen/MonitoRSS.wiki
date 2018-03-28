@@ -1,16 +1,15 @@
-# Setup
-
 If you're using FreeBSD, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/issues/26), provided by Ultima.
 
 1. Install [Node.js](https://nodejs.org/en/).
    * ***IMPORTANT: Check and make sure the version installed is not an outdated one. Do NOT neglect this step.***
-2. Clone bot files into a directory.
-3. Use `npm install` in the directory from terminal/command prompt/etc to install all dependencies/modules.
-4. Create and get a bot token from https://discordapp.com/developers/applications/me.
+2. Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community). Note that only 64-bit systems are supported by MongoDB.
+3. Clone bot files into a directory.
+4. Use `npm install` in the directory from terminal/command prompt/etc to install all dependencies/modules.
+5. Create and get a bot token from https://discordapp.com/developers/applications/me.
     * "My Apps" -> "New App" -> Enter "App Name" and optionally add an app icon -> "Create App" -> "Create a Bot User"
-5. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
-6. Click "Generate OAuth2 URL" on the same page where you got your token, check the Bot scope and check whatever permissions you want it to have to generate the invite link, and invite the bot to your server.
-7. Start the bot with `node server.js` or `nodejs server.js`. 
+6. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
+7. Click "Generate OAuth2 URL" on the same page where you got your token, check the Bot scope and check whatever permissions you want it to have to generate the invite link, and invite the bot to your server.
+8. Start the bot with `node server.js` or `nodejs server.js`. 
 
 
 ### Sharding
