@@ -1,4 +1,8 @@
-Since MongoDB only supports 64-bit systems, a 64-bit OS is **required**. If this is not applicable to you, you may use an older version on the [sql-master](https://github.com/synzen/Discord.RSS/tree/sql-master) branch.
+***
+
+**Since MongoDB only supports 64-bit systems, a 64-bit OS is required. If this is not applicable to you, you may use an older version on the [sql-master](https://github.com/synzen/Discord.RSS/tree/sql-master) branch.**
+
+***
 
 If you're using FreeBSD, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/issues/26), provided by Ultima.
 
