@@ -14,7 +14,7 @@ Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. E
 
 |Config|Type|Description|
 |----|----|----|
-|`dates`|Boolean|Show date on every `console.log`. Default is `false`.|
+|`dates`|Boolean|Show date on every log. Default is `false`.|
 |`linkErrs`|Boolean|Log connection failures on requests to feed URLs. Default is `true`.|
 |`unfiltered`|Boolean|Log article links/titles that wasn't sent due to failing to pass specified filters. Default is `true`.|
 |`failedFeeds`|Boolean|Log article won't be fetched sent due to exceeding the fail limit. Default is `true`.|
