@@ -29,9 +29,9 @@ For anyone with "Manage Channel" permission in the guild, or in a channel.
 |rsshelp||List all the commands.|
 |rssbackup||Backup the server's profile into an attached JSON file.|
 |rssadd|<link>|Add feeds for that specific channel. Can add multiple links separated by `>`. Cookies are specified by enclosing them with brackets after the link and before the comma, each cookie separated by semicolons. `rssadd whatev.com [cookiekey=myvalue;something]`|
-|rssremove||Remove feeds.|
-|rssmessage||Set the custom text message of the feed that will be sent.|
-|rssembed|(fields)|Enable and set embed properties to be sent in addition to its regular message. Add fields as an argument to add/remove embed fields.|
+|rssremove||Opens a menu to remove feeds.|
+|rssmessage||Opens a menu to set the custom text message of the feed that will be sent.|
+|rssembed|(fields)|Opens a menu to set embed properties to be sent in addition to its regular message. Add fields as an argument to add/remove embed fields.|
 |rssfilters||Opens a menu to add or remove filters for specific categories for a feed.|
 |rssdate||Opens a menu for date/timezone customizations only applicable if `{date}` placeholders are used.|
 |rssroles||Opens a menu to set role subscriptions - either global subscriptions that will mention a role every time a new article from a feed is posted, or filtered subscriptions where the role will only be mentioned with its role-specific filters. The role filters are done *after* the feed filters defined from `rssfilters` if they exist.|
