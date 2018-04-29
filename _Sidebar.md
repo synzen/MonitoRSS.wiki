@@ -32,5 +32,5 @@
     * [FAQ](https://github.com/synzen/Discord.RSS/wiki/FAQ)
     * [Cookie Usage](https://github.com/synzen/Discord.RSS/wiki/Cookie-Usage-(v2.2))
     * [Author's Note](https://github.com/synzen/Discord.RSS/wiki/Author's-Note)
-    * [RSS Process](https://github.com/synzen/Discord.RSS/wiki/RSS-Process)
+    * [RSS Logic](https://github.com/synzen/Discord.RSS/wiki/RSS-Logic-(v2.2))
     * [Integrate Into Existing Bot](https://github.com/synzen/Discord.RSS/wiki/Integrate-Into-Existing-Bot)
