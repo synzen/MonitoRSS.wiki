@@ -4,7 +4,7 @@ For each guild profile a property "timezone" can be set, as is shown below in th
 "sources": {
 	"name": {
             "link": "http://somewebsite.com/rss/",
-            "channel": "website-feeds",
+            "channel": "12345",
 	    "message": "{date}\nMy Message here!"
 	    "timezone": "UTC"
 	}
