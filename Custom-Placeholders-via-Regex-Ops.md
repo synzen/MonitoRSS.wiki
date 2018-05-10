@@ -2,7 +2,7 @@ Regular Expressions (regex) is an extremely powerful and versatile tool used to 
 
 Suppose you want to remove/modify specific text. Or you want to remove some copyright text or whatever. Regex can do this.
 
-All regex is applied *after* the text is internally sanitized and filtered. So basically, the content you see through a test message (with [Filters Passed]: Yes) is what your regex will be working on.
+All regex is applied *after* the text is internally sanitized/filtered, and *before* it is truncated (if necessary). So basically, the content you see through a test message (with [Filters Passed]: Yes) is what your regex will be working on.
 
 ## Recommendation
 
