@@ -1,6 +1,6 @@
 ***
 
-**Since MongoDB only supports 64-bit systems, a 64-bit OS is required. If this is not applicable to you, you may use an older version of the bot on the [sql-master](https://github.com/synzen/Discord.RSS/tree/sql-master) branch.**
+**Since MongoDB only supports 64-bit systems, a 64-bit OS is required unless you can find a workaround. If your OS is not 64-bit, you may use an older but stable version of the bot on the [sql-master](https://github.com/synzen/Discord.RSS/tree/sql-master) branch.**
 
 ***
 
@@ -24,6 +24,18 @@ No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 
 1. Define how many shards in `config.advanced.shards`.
 2. Instead of using server.js, use shards.js.
+
+### Moving Over from [sql-master](https://github.com/synzen/Discord.RSS/tree/sql-master) Branch
+
+1. Make a manual diff for the changes in the dev branch's version of config.json. For the database, If the `uri` is `mongodb://localhost/rss` then your database name will be rss.
+
+2. Install MongoDB https://www.mongodb.com/download-center?jmp=nav#community (only 64-bit OSs are officially supported, however there may be 32-bit workarounds). More detailed instructions are here https://docs.mongodb.com/manual/administration/install-community/
+
+3. Start the DB server in terminal/command prompt manually by `mongod` as a background service, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`)
+
+4. Run filesToMongo.js to convert all file-based sources in the sources dir to your MongoDB ONCE. If errors occur, change the variable at the top of the script to do a reset.
+
+5. `npm install` to install the additional requirement `mongoose`
 
 #### Security Notice
 
