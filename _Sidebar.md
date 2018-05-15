@@ -1,6 +1,6 @@
 #### Table of Contents (v2.2)
 
-1. **[Setup](https://github.com/synzen/Discord.RSS/wiki/Starting-the-Bot-(v2.2))**
+1. **[Setup](https://github.com/synzen/Discord.RSS/wiki/Setup-(v2.2))**
 
 2. **[Configuration](https://github.com/synzen/Discord.RSS/wiki/Configuration-(v2.2))**
     * [Guild Profiles](https://github.com/synzen/Discord.RSS/wiki/Guild-Profiles-(v2.2))
