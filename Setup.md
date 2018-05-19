@@ -23,7 +23,7 @@ If you're using FreeBSD, more specific instructions can be found [here](https://
 No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 
 1. Define how many shards in `config.advanced.shards`.
-2. Instead of using server.js, use shards.js.
+2. Use shards.js instead of server.js.
 
 ### Moving Over from [sql-master](https://github.com/synzen/Discord.RSS/tree/sql-master) Branch
 
