@@ -72,7 +72,7 @@ Config|Type|Description|
 
 `"single"` - Default method to handle feeds in sequential batches all in a single process. Best for small amount of feeds.
 
-`"isolated"` - Similar to single, except it will spawn a separate process for each batch handling them in sequential order. Best for large amount of feeds that often inhibits timely responses for commands from bot.
+`"isolated"` - Similar to single, except it will spawn a separate process for each batch in sequential order. After a batch is done, the process is killed and another one is forked. Best for large amount of feeds that often inhibits timely responses for commands from bot.
 
 `"parallel"` - Handle multiple batches at once, spawning a separate process for each batch. A multi-core processor is practically necessary for high number of feeds using this method. You'll know it won't work if you see mass connection failures with `log.linkErrs` config set to `true`. Performance can increase **immensely** when handling an extremely large number of feeds using this.
 
