@@ -30,7 +30,7 @@ Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. E
 |`activityType`|String|Must be `"PLAYING"`, `"WATCHING"`, `"LISTENING"`, `"STREAMING"` or an empty string. Default is `""`.|
 |`activityName`|String|What will be displayed besides the activity type. Default is `""`.|
 |`controllerIds`|Array[String]|User IDs who have access to Bot Controller commands.|
-|`menuColor`|String|The color of the Discord embed menu commands, between 0 and 16777215. Must be an [*integer* color](https://www.shodor.org/stella2java/rgbint.html). Default is `7833753`.|
+|`menuColor`|String|Sidebar color of the Discord embed menu commands, between 0 and 16777215. Must be an [*integer* color](https://www.shodor.org/stella2java/rgbint.html). Default is `7833753`.|
 |`deleteMenus`|Boolean|Automatically delete all messages sent within a series of menus after the series has completed. *This requires the Manage Channel permission.* Default is `false`.|
 
 ## database
