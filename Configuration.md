@@ -26,8 +26,8 @@ Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. E
 |`token`*|String|Bot token to login.|
 |`enableCommands`|Boolean|Start the command server process after initialization. Disable this to prevent conserve memory/prevent memory buildup when unnecessary. Default is `true`.|
 |`prefix`*|String|Prefix for [Discord commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands)|
-|`status`|String|Must be `online`, `idle`, `dnd` or `invisible`. Default is `"online"`.|
-|`activityType`|String|Must be `PLAYING`, `WATCHING`, `LISTENING`, `STREAMING` or an empty string. Default is `""`.|
+|`status`|String|Must be `"online"`, `"idle"`, `"dnd"` or `"invisible"`. Default is `"online"`.|
+|`activityType`|String|Must be `"PLAYING"`, `"WATCHING"`, `"LISTENING"`, `"STREAMING"` or an empty string. Default is `""`.|
 |`activityName`|String|What will be displayed besides the activity type. Default is `""`|
 |`controllerIds`|Array[String]|User IDs who have access to Bot Controller commands.|
 |`menuColor`|String|The color of the Discord embed menu commands, between 0 and 16777215. Must be an [*integer* color](https://www.shodor.org/stella2java/rgbint.html). Default is `7833753`.|
