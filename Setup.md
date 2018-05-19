@@ -27,7 +27,7 @@ No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 
 ### Moving Over from [sql-master](https://github.com/synzen/Discord.RSS/tree/sql-master) Branch
 
-1. Make a manual diff for the changes in the dev branch's version of config.json. For the database, if `config.database.uri` is `mongodb://localhost/rss` then your database name will be rss.
+1. Make a manual diff for the changes in the dev branch's version of config.json. For the database, if `config.database.uri` is `mongodb://localhost/rss` then your database will be named "rss".
 
 2. Install MongoDB https://www.mongodb.com/download-center?jmp=nav#community (only 64-bit OSs are officially supported, however there may be 32-bit workarounds). More detailed instructions are here https://docs.mongodb.com/manual/administration/install-community/
 
