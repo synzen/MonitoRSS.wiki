@@ -31,6 +31,5 @@
 9. **Other Information**
     * [FAQ](https://github.com/synzen/Discord.RSS/wiki/FAQ)
     * [Cookie Usage](https://github.com/synzen/Discord.RSS/wiki/Cookie-Usage-(v2.2))
-    * [Author's Note](https://github.com/synzen/Discord.RSS/wiki/Author's-Note)
     * [RSS Logic](https://github.com/synzen/Discord.RSS/wiki/RSS-Logic-(v2.2))
     * [Use with Existing Bot](https://github.com/synzen/Discord.RSS/wiki/Use-with-Existing-Bot)
