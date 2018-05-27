@@ -118,4 +118,4 @@ You can also disable a specific regexOp by adding `"disabled": true` as well.
 
 Regex errors will by default be shown for articles that the regex can't find a match for. To disable visible errors, change `config.feedSettings.showRegexErrs` to false.
 
-If you get a scary looking message telling you you're running out of memory, add the `"g"` flag to the regex causing it.
+If you get a scary looking message saying the process ran out of memory, add the `"g"` flag to the regex causing it.
