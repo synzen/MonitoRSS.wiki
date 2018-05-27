@@ -48,9 +48,9 @@ The object "regexOps" is added to a _feed object_, and the outline is this:
 
 * *Optional* `"replacement"` - A replacement string value that will replace all instances of the search in the original string.
 
-**If you do not add the `replacement` key, then your custom placeholder will return your search results.**
+**If the `replacement` key is undefined (meaning the key does not exist), then your custom placeholder will return your search results.**
 
-**If you DO add the `replacement` key, then your custom placeholder will return the original placeholder content with all instances of the search results replaced by your `replacement` string.**
+**If the `replacement` is defined, then your custom placeholder will return the original placeholder content with all instances of the search results replaced by your `replacement` string.**
 
 ## Chained Regex
 
@@ -60,13 +60,15 @@ More than one regexOp can be added for a placeholder by simply adding another re
     "placeholder": [{
         "name": "whatever",
         "search": {
-            "regex": "(?:\r\n|\r|\n)"
+            "regex": "(?:\r\n|\r|\n)",
+            "flags": "g"
         },
         "replacement": "\n(This will replace all new lines)"
     },{
         "name": "whatever",
         "search": {
             "regex": "^.*",
+            "flags": "g"
         },
         "replacement": "This sentence will replace everything from the previous regexOp because of the ^.* search term (and because it has the same name)!"
     }]
@@ -84,7 +86,6 @@ You can temporarily disable all regexOps, add the `"disabled"` key:
     "title": [{
         "name": "whatever",
         "search": {
-            "flags": "gi",
             "regex": "(?:\r\n|\r|\n)",
             "flags": "gi"
         },
@@ -94,6 +95,7 @@ You can temporarily disable all regexOps, add the `"disabled"` key:
         "name": "whatever",
         "search": {
             "regex": "(?:\r\n|\r|\n)",
+            "flags": "g"
         },
         "replacement": ""
     },{
@@ -101,6 +103,7 @@ You can temporarily disable all regexOps, add the `"disabled"` key:
         "name": "whatever",
         "search": {
             "regex": "(?:\r\n|\r|\n)",
+            "flags": "g"
         },
         "replacement": ""
     }]
@@ -114,3 +117,5 @@ You can also disable a specific regexOp by adding `"disabled": true` as well.
 ## Errors
 
 Regex errors will by default be shown for articles that the regex can't find a match for. To disable visible errors, change `config.feedSettings.showRegexErrs` to false.
+
+If you get a scary looking message telling you you're running out of memory, add the `"g"` flag to the regex causing it.
