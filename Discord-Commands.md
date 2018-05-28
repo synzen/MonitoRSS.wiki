@@ -16,7 +16,7 @@ Bot controllers are specified through the config `controllerIds` via user IDs. S
 |setconfig|<config name>|Change the value of certain configs, effective immediately.|
 |(set/remove)override|<guild id> (enforce)|Set a specific guild's feed limit. Add `enforce` as the last argument to forcibly remove feeds according to the new limit (from oldest to newest).|
 |blacklist/unblacklist|<Guild ID>|Have the bot ignore any commands from a certain guild and remove all feeds from the guild if any exists.|
-|restore||Restore a guild's profile from an attached JSON file (created by the Guild Manager command rssbackup).|
+|restore|ID|Restore a guild's profile from an attached JSON file (created by the Guild Manager command rssbackup).|
 |forceremove|<link> (\<reason\>)|Remove all sources from all guilds with this link with an optional reason after the link. A notification will be sent to all channels, with the reason listed if available.|
 
 
