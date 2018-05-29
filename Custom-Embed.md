@@ -22,6 +22,7 @@ An embed can normally contain [many items](https://cdn.discordapp.com/attachment
 |Message|Main message.|
 |Footer Text|Bottom-most text.|
 |Footer Icon URL|Icon to the left of Footer Text.|
+|Timestamp|Date that is visually localized to every user.|
 
 
 To add embed fields, add `fields` after the command rssembed. For example, `~rssembed fields`. All placeholders are valid in fields as well.
