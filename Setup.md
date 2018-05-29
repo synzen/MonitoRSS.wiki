@@ -35,7 +35,7 @@ No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 
 4. Run filesToMongo.js to convert all file-based sources in the sources dir to your MongoDB. If errors occur, change the variable at the top of the script to do a reset.
 
-5. Overwrite files with dev branch files.
+5. Overwrite files with dev branch files (careful with config.json).
 
 6. `npm install` to install the additional requirement `mongoose`
 
