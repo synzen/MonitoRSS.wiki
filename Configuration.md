@@ -39,6 +39,7 @@ Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. E
 |----|----|----|
 |`uri`*|String|[MongoDB connection string](https://docs.mongodb.com/manual/reference/connection-string/).|
 |`connection`|Object|The [connection object](http://mongoosejs.com/docs/connections.html#options) options passed through Mongoose. This can be used for other types of authentication.|
+|`clean`|Boolean|Drop all unused collections after initialization, and drop all indexes from guild_backups collection.|
 |`articlesExpire`|Number|Number of days before articles are removed from the database. This affects how the bot decides what is new or not. Set to `0` to never expire. Default is `14`.|
 |`guildBackupsExpire`|Number|Number of days before guild backups are removed in the guild_backups collection. These backups are used whenever a a guild adds the bot again and restores its backup if it exists. Default is `7`.|
 
