@@ -29,7 +29,7 @@ No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 
 1. Make a manual diff for the changes in the dev branch's version of config.json. See [here](https://github.com/synzen/Discord.RSS/wiki/Configuration) for config explanations.
 
-2. Install MongoDB https://www.mongodb.com/download-center?jmp=nav#community (only 64-bit OSs are officially supported, however there may be 32-bit workarounds). More detailed instructions are here https://docs.mongodb.com/manual/administration/install-community/
+2. Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community) (only 64-bit OSs are officially supported, however there may be 32-bit workarounds). More detailed instructions are [here](https://docs.mongodb.com/manual/administration/install-community/)
 
 3. Start the DB server in terminal/command prompt manually by `mongod` as a background service, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`)
 
