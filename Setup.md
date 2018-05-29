@@ -33,9 +33,11 @@ No need to worry about sharding unless your bot has an upwards of 2500 guilds.
 
 3. Start the DB server in terminal/command prompt manually by `mongod` as a background service, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`)
 
-4. Run filesToMongo.js to convert all file-based sources in the sources dir to your MongoDB ONCE. If errors occur, change the variable at the top of the script to do a reset.
+4. Run filesToMongo.js to convert all file-based sources in the sources dir to your MongoDB. If errors occur, change the variable at the top of the script to do a reset.
 
-5. `npm install` to install the additional requirement `mongoose`
+5. Overwrite files with dev branch files.
+
+6. `npm install` to install the additional requirement `mongoose`
 
 #### Security Notice
 
