@@ -31,3 +31,7 @@ To add embed fields, add `fields` after the command rssembed. For example, `~rss
 **Adding an embed will override the embed that Discord normally sends with links (see first image)**
 
 Examples for how the embed is formatted in JSON can be found under Examples in the Table of Contents.
+
+## Fields
+
+to be documented
