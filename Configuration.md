@@ -39,9 +39,13 @@ Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. E
 |----|----|----|
 |`uri`*|String|[MongoDB connection string](https://docs.mongodb.com/manual/reference/connection-string/).|
 |`connection`|Object|The [connection options object](http://mongoosejs.com/docs/connections.html#options) options passed through Mongoose. This can be used for other types of authentication.|
-|`clean`|Boolean|Drop all indexes from guild_backups collection and drop all unused collections at the end of initialization.|
+|`clean`|Boolean|Drop all indexes from guild_backups collection and drop all unused collections at the end of initialization. See [here](https://github.com/synzen/Discord.RSS/wiki/Configuration#database-cleaning)|
 |`articlesExpire`|Number|Number of days before articles are removed from the database. This affects how the bot decides what is new or not. Set to `0` to never expire. Default is `14`.|
 |`guildBackupsExpire`|Number|Number of days before guild backups are removed in the guild_backups collection. These backups are used whenever a a guild adds the bot again and restores its backup if it exists. Default is `7`.|
+
+### Database Cleaning
+
+With database cleaning on, **all unused collections with numbers in them will be dropped.** If you have your own collections in this database, do not add numbers in them to exempt them from cleansing.
 
 ## feeds
 
