@@ -45,7 +45,7 @@ Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. E
 
 ### Database Cleaning
 
-With database cleaning on, **all unused collections with numbers in them will be dropped.** If you have your own collections in this database, do not add numbers in them to exempt them from cleansing.
+With database cleaning on, **all unused collections with numbers in them will be dropped.** If you have your own collections in this database, remove all numbers in their names to exempt them from cleansing.
 
 ## feeds
 
