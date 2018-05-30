@@ -6,7 +6,7 @@ Whatever you're trying to customize, if it is a non-URL/number field, you can us
 
 `*` - Add anything.
 
-`content` - Add `content` after the command.
+`content` - Add `role` after the command.
 
 `[content]` - Same as above, but optional.
 
