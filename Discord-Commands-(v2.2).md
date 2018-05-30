@@ -1,3 +1,11 @@
+# Dev Branch Notice
+
+If you're using the latest updates to dev branch, parts of the wiki has not been updated to include the transition from SQL to MongoDB. In the meanwhile, please use the [sql-master branch](https://github.com/synzen/Discord.RSS/tree/sql-master).
+
+
+***
+
+
 **Each command must start with the prefix defined in config.json.**
 
 Whatever you're trying to customize, if it is a non-URL/number field, you can use placeholders to add the feed's information. The user must have Manage Channels permission to use the commands.
