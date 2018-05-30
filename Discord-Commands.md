@@ -6,8 +6,6 @@ Whatever you're trying to customize, if it is a non-URL/number field, you can us
 
 `*` - Add anything.
 
-`(content1/content2)` - Use either `content1` or `content2`.
-
 `content` - Add `content` after the command.
 
 `[content]` - Same as above, but optional.
