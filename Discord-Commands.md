@@ -4,11 +4,13 @@ Whatever you're trying to customize, if it is a non-URL/number field, you can us
 
 #### Argument Definitions
 
-`*` - Add anything
+`*` - Add anything.
+
+`(content1/content2)` - Use either `content1` or `content2`.
 
 `content` - Add `content` after the command.
 
-`(content)` - Same as above, but optional.
+`[content]` - Same as above, but optional.
 
 `<content>` - Replace `content` with the information requested.
 
@@ -25,9 +27,9 @@ Bot controllers are specified through the config `controllerIds` via user IDs. S
 |setusername|*|_**USE SPARINGLY!**_ Change the bot's username. Heavily limited at 2 requests/hour by Discord.|
 |setconfig|<config name>|Change the value of certain configs, effective immediately.|
 |(set/remove)override|<guild id> (enforce)|Set a specific guild's feed limit. Add `enforce` as the last argument to forcibly remove feeds according to the new limit (from oldest to newest).|
-|blacklist/unblacklist|<Guild ID>|Have the bot ignore any commands from a certain guild and remove all feeds from the guild if any exists.|
+|blacklist/unblacklist|<guild id>|Have the bot ignore any commands from a certain guild and remove all feeds from the guild if any exists.|
 |restore|\<guild id\>|Restore a guild's profile from an attached JSON file (created by the Guild Manager command rssbackup).|
-|forceremove|<link> (\<reason\>)|Remove all sources from all guilds with this link with an optional reason after the link. A notification will be sent to all channels, with the reason listed if available.|
+|forceremove|<link> [\<reason\>]|Remove all sources from all guilds with this link with an optional reason after the link. A notification will be sent to all channels, with the reason listed if available.|
 
 
 ## Guild Manager Commands
@@ -41,7 +43,7 @@ For anyone with "Manage Channel" permission in the guild, or in a channel.
 |rssadd|<link>|Add feeds for that specific channel. Can add multiple links separated by `>`. Cookies are specified by enclosing them with brackets after the link and before `>`, each cookie separated by semicolons. `rssadd whatev.com [cookiekey=myvalue;something]`|
 |rssremove||Opens a menu to remove feeds.|
 |rssmessage||Opens a menu to set the custom text message of the feed that will be sent.|
-|rssembed|(fields)|Opens a menu to set embed properties to be sent in addition to its regular message. Add fields as an argument to add/remove embed fields.|
+|rssembed|[fields]|Opens a menu to set embed properties to be sent in addition to its regular message. Add fields as an argument to add/remove embed fields.|
 |rssfilters||Opens a menu to add or remove filters for specific categories for a feed.|
 |rssdate||Opens a menu for date/timezone customizations only applicable if `{date}` placeholders are used.|
 |rssroles||Opens a menu to set role subscriptions - either global subscriptions that will mention a role every time a new article from a feed is posted, or filtered subscriptions where the role will only be mentioned with its role-specific filters. The role filters are done *after* the feed filters defined from `rssfilters` if they exist.|
