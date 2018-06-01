@@ -9,11 +9,11 @@ If you're using FreeBSD, more specific instructions can be found [here](https://
 If you're using Docker, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/wiki/Docker).
 
 1. Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community). Note that only 64-bit systems are supported by MongoDB.
-2. Start the DB server in terminal/command prompt manually by `mongod` as a background service, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`).
+2. Start the DB server in terminal/command prompt manually by `mongod` in  console as a background service, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`).
 3. Install [Node.js](https://nodejs.org/en/).
    * ***IMPORTANT: Check and make sure the version installed is not an outdated one. Do NOT neglect this step.***
 4. Clone bot files into a directory.
-5. Use `npm install` in the directory from terminal/command prompt/etc to install all dependencies/modules.
+5. Use `npm install` in the directory from console to install all dependencies/modules.
 6. Create and get a bot token from https://discordapp.com/developers/applications/me.
     * "My Apps" -> "New App" -> Enter "App Name" and optionally add an app icon -> "Create App" -> "Create a Bot User"
 7. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
