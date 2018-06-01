@@ -73,10 +73,10 @@ Optionally use a process manager to keep the process running in the background (
 1. `pm2 flush`/`forever cleanlogs`
 
 #### Stopping the Bot
-1. `pm2 stop processID`/`forever stop processID`.
+1. `pm2 stop processID`/`forever stop processID`
 
 #### Restarting
-1. `pm2 restart processID`/`forever restart processID`.
+1. `pm2 restart processID`/`forever restart processID`
 
 ## systemd
 (credited to [Danpiel](https://github.com/synzen/Discord.RSS/issues/4))
