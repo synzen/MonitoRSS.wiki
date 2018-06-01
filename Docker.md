@@ -23,6 +23,7 @@
 [This will not work on Windows.](https://stackoverflow.com/questions/42756776/how-do-i-configure-mongo-to-run-in-docker-to-using-an-external-drive-on-windows)
 
 1. Install docker-compose
+2. Set `config.database.uri` to `"mongodb://mongo:27018/rss"` 
 2. `sudo docker-compose up --build`
 
 
