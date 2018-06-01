@@ -9,7 +9,7 @@ If you're using FreeBSD, more specific instructions can be found [here](https://
 If you're using Docker, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/wiki/Docker).
 
 1. Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community). Note that only 64-bit systems are supported by MongoDB.
-2. Start the DB server in terminal/command prompt manually by `mongod` in  console as a background service, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`).
+2. Start the DB server in by `mongod` in  console as a background service, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`).
 3. Install [Node.js](https://nodejs.org/en/).
    * ***IMPORTANT: Check and make sure the version installed is not an outdated one. Do NOT neglect this step.***
 4. Clone bot files into a directory.
