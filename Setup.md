@@ -9,7 +9,7 @@ If you're using FreeBSD, more specific instructions can be found [here](https://
 If you're using Docker, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/wiki/Docker).
 
 1. Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community). Note that only 64-bit systems are supported by MongoDB.
-2. Start the DB server in console by `mongod`, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`). Make sure it is constantly running in the background.
+2. Start the DB server in console by `mongod`, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`). It must be running in the background.
 3. Install [Node.js](https://nodejs.org/en/).
    * ***IMPORTANT: Check and make sure the version installed is not an outdated one. Do NOT neglect this step.***
 4. Clone bot files into a directory.
@@ -34,7 +34,7 @@ No need to worry about sharding unless your bot has 2500+ guilds.
 
 2. Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community) (only 64-bit OSs are officially supported, however there may be 32-bit workarounds). More detailed instructions are [here](https://docs.mongodb.com/manual/administration/install-community/).
 
-3. Start the DB server in terminal/command prompt manually by `mongod` as a background service, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`).
+3. Start the DB server in the background via `mongod` as a background service, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`).
 
 4. Run filesToMongo.js to convert all file-based sources in the sources dir to your MongoDB. If errors occur, change the variable at the top of the script to do a reset.
 
