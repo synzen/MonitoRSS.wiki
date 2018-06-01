@@ -28,7 +28,7 @@
 
 ### Usage
 
-Add `sudo` before every command if necessary, or give yourself permission.
+Add `sudo` before every command if necessary, or give yourself permission. (More for myself than anything)
 
 |What it Does|`docker`|`docker-compose`|
 |-|-|-|
