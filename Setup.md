@@ -6,6 +6,8 @@
 
 If you're using FreeBSD, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/issues/26), provided by Ultima.
 
+If you're using Docker, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/wiki/Docker).
+
 1. Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community). Note that only 64-bit systems are supported by MongoDB.
 2. Install [Node.js](https://nodejs.org/en/).
    * ***IMPORTANT: Check and make sure the version installed is not an outdated one. Do NOT neglect this step.***
