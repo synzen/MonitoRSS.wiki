@@ -67,7 +67,7 @@ Optionally use a process manager to keep the process running in the background (
 
 #### Complete History/Logs of Bot
 1. Use `pm2 show processID`/`forever list` to show the `out log path`/`logfile` location.
-2. `cat /my/location/.pm2/server-out-0.log`. This is not realtime tracking.
+2. `cat /my/location/<log name>.log`. This is not realtime tracking.
 
 #### Clearing History
 1. `pm2 flush`/`forever cleanlogs`
