@@ -30,7 +30,7 @@
 
 Add `sudo` before every command if necessary, or give yourself permission. (More for myself than anything)
 
-|What it Does|`docker`|`docker-compose`|
+|Function|`docker`|`docker-compose`|
 |-|-|-|
 |Build*|`docker build -t discord-rss .`|`docker-compose build`|
 |Build* & Run||`docker-compose up --build`|
