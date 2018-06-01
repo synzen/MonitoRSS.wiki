@@ -22,7 +22,7 @@ If you're using Docker, more specific instructions can be found [here](https://g
 
 ### Sharding
 
-No need to worry about sharding unless your bot has an upwards of 2500 guilds.
+No need to worry about sharding unless your bot has 2500+ guilds.
 
 1. Define how many shards in `config.advanced.shards`.
 2. Use shards.js instead of server.js.
