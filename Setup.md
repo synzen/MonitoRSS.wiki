@@ -18,6 +18,7 @@ If you're using Docker, more specific instructions can be found [here](https://g
     * "My Apps" -> "New App" -> Enter "App Name" and optionally add an app icon -> "Create App" -> "Create a Bot User"
 7. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
 8. Click "Generate OAuth2 URL" on the same page where you got your token, check the Bot scope and check whatever permissions you want it to have to generate the invite link, and invite the bot to your server.
+   * If you don't see the invite link, it means you didn't go through step 6.
 9. Start the bot with `node server.js` or `nodejs server.js`. 
 
 
