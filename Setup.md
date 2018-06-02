@@ -1,6 +1,6 @@
 ***
 
-**Since MongoDB only supports 64-bit systems, a 64-bit OS is required unless you can find a workaround. If your OS is not 64-bit, you may use an older but stable version of the bot on the [sql-master](https://github.com/synzen/Discord.RSS/tree/sql-master) branch.**
+**A 64-bit OS is required for MongoDB unless you can find a workaround. If your OS is not 64-bit, you may use an older but stable version of the bot on the [sql-master](https://github.com/synzen/Discord.RSS/tree/sql-master) branch.**
 
 ***
 
