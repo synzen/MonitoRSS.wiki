@@ -1,7 +1,5 @@
-# Dev Branch Notice
-
-If you're using the latest updates to dev branch, parts of the wiki has not been updated to include the transition from SQL to MongoDB. In the meanwhile, please use the [sql-master branch](https://github.com/synzen/Discord.RSS/tree/sql-master).
-
+***
+Dev Branch's Version: https://github.com/synzen/Discord.RSS/wiki/Setup
 ***
 
 If you're using FreeBSD, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/issues/26), provided by Ultima.
