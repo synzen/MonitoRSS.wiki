@@ -53,8 +53,8 @@ I am not responsible for what happens if someone gets a hold of the token that h
 
 Optionally use a process manager to keep the process running in the background (make sure you run it via Setup step 7 to resolve any issues *before* doing this):
 
-   * [forever](https://www.npmjs.com/package/forever)
    * [Process Manager 2 (pm2)](https://www.npmjs.com/package/pm2)
+   * [forever](https://www.npmjs.com/package/forever)
    * systemd
    * Whatever other process manager you want
 
