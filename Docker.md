@@ -23,7 +23,7 @@
 ### `docker-compose`
 
 1. Install docker-compose
-2. `sudo docker-compose up --build -d`
+2. `docker-compose up --build -d`
 
 
 ### Usage
