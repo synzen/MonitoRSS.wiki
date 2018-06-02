@@ -39,4 +39,5 @@ Add `sudo` before every command if necessary, or give yourself permission. (More
 
 
 \* Building is necessary if you've updated files
-\*\* mongoDB must be running in the background before running
+
+\*\* mongoDB must be running in the background
