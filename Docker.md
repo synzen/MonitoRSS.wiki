@@ -16,13 +16,13 @@ I suggest using `docker-compose` since it's much easier to deal with, but you ma
 5. Change the default `config.database.uri` from `mongodb://localhost/rss` to `mongodb://mongo/rss`
 6. `cd` to active directory, and use Docker to start by one of two ways:
 
-### `docker`
+#### `docker`
 
 1. `docker run -d -p 27017:27017 --name discord-rss-mongo -v ./data:/data/db mongo`
 2. `docker build -t discord-rss .`
 3. `docker run -d --name discord-rss --link discord-rss-mongo:mongo discord-rss`
 
-### `docker-compose`
+#### `docker-compose`
 
 1. `docker-compose up --build -d`
 
