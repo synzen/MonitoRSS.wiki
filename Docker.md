@@ -9,22 +9,19 @@
     * "My Apps" -> "New App" -> Enter "App Name" and optionally add an app icon -> "Create App" -> "Create a Bot User"
 3. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
 4. Click "Generate OAuth2 URL" on the same page where you got your token, check the Bot scope and check whatever permissions you want it to have to generate the invite link, and invite the bot to your server.
-5. Use Docker to start by one of two ways:
+5. Change the default `config.database.uri` from `mongodb://localhost/rss` to `mongodb://mongo/rss`
+6. `cd` to active directory, and use Docker to start by one of two ways:
 
 ### `docker`
 
-1. Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community). Note that only 64-bit systems are supported by MongoDB.
-2. Start the DB server in terminal/command prompt manually by `mongod` as a background service, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`).
-3. `docker build -t discord-rss`
-4. `docker run discord-rss`
+1. `docker run -d -p 27017:27017 --name mongo-rss -v ./data:/data/db mongo`
+2. `docker build -t discord-rss .`
+3. `docker run -d --name discord-rss --link mongo-rss:mongo discord-rss`
 
 ### `docker-compose`
 
-[This will not work on Windows.](https://stackoverflow.com/questions/42756776/how-do-i-configure-mongo-to-run-in-docker-to-using-an-external-drive-on-windows)
-
 1. Install docker-compose
-2. Set `config.database.uri` to `"mongodb://mongo:27018/rss"` 
-2. `sudo docker-compose up --build`
+2. `sudo docker-compose up --build -d`
 
 
 ### Usage
@@ -34,8 +31,8 @@ Add `sudo` before every command if necessary, or give yourself permission. (More
 |Function|`docker`|`docker-compose`|
 |-|-|-|
 |Build*|`docker build -t discord-rss .`|`docker-compose build`|
-|Build* & Run||`docker-compose up --build`|
-|Run|` docker run discord-rss`|`docker-compose up`
-|Run in Background|`docker run discord-rss -d`|`docker-compose up -d`|
+|Build* & Run||`docker-compose up --build -d`|
+|Run|`docker run --name discord-rss --link mongo-rss:mongo discord-rss`|`docker-compose up`
+
 
 \* Building is necessary if you've updated files
