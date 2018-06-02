@@ -4,7 +4,7 @@
 
 ***
 
-I suggest using `docker-compose` since it's much easier to deal with.
+I suggest using `docker-compose` since it's much easier to deal with, but you may have to install it separately from `docker`.
 
 ### Preparation
 
