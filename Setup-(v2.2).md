@@ -1,5 +1,5 @@
 ***
-Dev Branch's Version: https://github.com/synzen/Discord.RSS/wiki/Setup
+[Dev Branch's Version](https://github.com/synzen/Discord.RSS/wiki/Setup)
 ***
 
 If you're using FreeBSD, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/issues/26), provided by Ultima.
