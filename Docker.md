@@ -15,8 +15,8 @@
 
 1. Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community). Note that only 64-bit systems are supported by MongoDB.
 2. Start the DB server in terminal/command prompt manually by `mongod` as a background service, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`).
-3. `sudo docker build -t discord-rss`
-4. `sudo docker run discord-rss`
+3. `docker build -t discord-rss`
+4. `docker run discord-rss`
 
 ### `docker-compose`
 
