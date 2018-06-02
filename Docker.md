@@ -29,7 +29,7 @@ I suggest using `docker-compose` since it's much easier to deal with, but you ma
 
 ### Usage
 
-Add `sudo` before every command if necessary, or give yourself permission. (More for myself than anything)
+(This part is more for myself than anything) Add `sudo` before every command if necessary, or give yourself permission. 
 
 |Function|`docker`|`docker-compose`|
 |-|-|-|
