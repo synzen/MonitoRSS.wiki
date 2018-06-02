@@ -35,7 +35,7 @@ I suggest using `docker-compose` since it's much easier to deal with, but you ma
 |-|-|-|
 |Build*|`docker build -t discord-rss .`|`docker-compose build`|
 |Build* & Run\*\*||`docker-compose up --build -d`|
-|Run\*\*|`docker run --name discord-rss --link discord-rss-mongo:mongo discord-rss`|`docker-compose up`
+|Run\*\*|`docker run -d --name discord-rss --link discord-rss-mongo:mongo discord-rss`|`docker-compose up -d`
 |Follow Log|`docker logs discord-rss -f`|`docker-compose logs -f`|
 
 \* Building is necessary if you've updated files
