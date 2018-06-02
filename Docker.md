@@ -4,6 +4,8 @@
 
 ***
 
+I suggest using `docker-compose` since it's much easier to deal with.
+
 ### Preparation
 
 1. Clone bot files into a directory.
