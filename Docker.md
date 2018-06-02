@@ -34,8 +34,9 @@ Add `sudo` before every command if necessary, or give yourself permission. (More
 |Function|`docker`|`docker-compose`|
 |-|-|-|
 |Build*|`docker build -t discord-rss .`|`docker-compose build`|
-|Build* & Run||`docker-compose up --build -d`|
-|Run|`docker run --name discord-rss --link discord-rss-mongo:mongo discord-rss`|`docker-compose up`
+|Build* & Run\*\*||`docker-compose up --build -d`|
+|Run\*\*|`docker run --name discord-rss --link discord-rss-mongo:mongo discord-rss`|`docker-compose up`
 
 
 \* Building is necessary if you've updated files
+\*\* mongoDB must be running in the background before running
