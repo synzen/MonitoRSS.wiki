@@ -36,7 +36,7 @@ Add `sudo` before every command if necessary, or give yourself permission. (More
 |Build*|`docker build -t discord-rss .`|`docker-compose build`|
 |Build* & Run\*\*||`docker-compose up --build -d`|
 |Run\*\*|`docker run --name discord-rss --link discord-rss-mongo:mongo discord-rss`|`docker-compose up`
-|Log||docker-compose logs -f|
+|Log|`docker logs discord-rss -f`|`docker-compose logs -f`|
 
 \* Building is necessary if you've updated files
 
