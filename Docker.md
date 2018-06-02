@@ -18,9 +18,9 @@ I suggest using `docker-compose` since it's much easier to deal with, but you ma
 
 ### `docker`
 
-1. `docker run -d -p 27017:27017 --name mongo-rss -v ./data:/data/db mongo`
+1. `docker run -d -p 27017:27017 --name discord-rss-mongo -v ./data:/data/db mongo`
 2. `docker build -t discord-rss .`
-3. `docker run -d --name discord-rss --link mongo-rss:mongo discord-rss`
+3. `docker run -d --name discord-rss --link discord-rss-mongo:mongo discord-rss`
 
 ### `docker-compose`
 
@@ -35,7 +35,7 @@ Add `sudo` before every command if necessary, or give yourself permission. (More
 |-|-|-|
 |Build*|`docker build -t discord-rss .`|`docker-compose build`|
 |Build* & Run||`docker-compose up --build -d`|
-|Run|`docker run --name discord-rss --link mongo-rss:mongo discord-rss`|`docker-compose up`
+|Run|`docker run --name discord-rss --link discord-rss-mongo:mongo discord-rss`|`docker-compose up`
 
 
 \* Building is necessary if you've updated files
