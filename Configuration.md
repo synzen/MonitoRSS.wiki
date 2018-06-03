@@ -33,7 +33,7 @@ Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. E
 |`menuColor`|String|Sidebar color of the Discord embed menu commands, between 0 and 16777215. Must be an [*integer* color](https://www.shodor.org/stella2java/rgbint.html). Default is `7833753`.|
 |`deleteMenus`|Boolean|Automatically delete all messages sent within a series of menus after the series has completed. *This requires the Manage Channel permission.* Default is `false`.|
 
-### database
+## database
 
 |Config|Type|Description|
 |----|----|----|
@@ -43,7 +43,7 @@ Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. E
 |`articlesExpire`|Number|Number of days before articles are removed from the database. This affects how the bot decides what is new or not. Set to `0` to never expire. Default is `14`.|
 |`guildBackupsExpire`|Number|Number of days before guild backups are removed in the guild_backups collection. These backups are used whenever a a guild adds the bot again and restores its backup if it exists. Default is `7`.|
 
-### Database Cleaning
+#### Database Cleaning
 
 With database cleaning on, **all unused collections with numbers in them will be dropped.** If you have your own collections in this database, remove all numbers in their names to exempt them from cleansing.
 
