@@ -1,6 +1,12 @@
-Use the same token, or:
+## Simple Way
 
-## Non-sharded Instance
+Use the same token
+
+## Programmatically
+
+To set config values, provide an object as the first parameter of `DiscordRSS.Client()` with the same config object as the one in the repo. Everything will be set at default unless you specify otherwise in this object.
+
+### Non-sharded Instance
 
 ```js
 // If it's not defined
@@ -26,7 +32,7 @@ client.on('ready', () => {
 client.login('token')
 ```
 
-## Sharded Instance
+### Sharded Instance
 ```js
 // Sharding will be automatically done
 const DiscordRSS = require('module-name')
