@@ -18,7 +18,7 @@ I suggest using `docker-compose` since it's much easier to deal with, but you ma
 
 #### `docker`
 
-7. `docker run -d -p 27017:27017 --name discord-rss-mongodb -v ./data:/data/db mongo`
+7. `docker run -d --expose 27017 --name discord-rss-mongodb -v ./data:/data/db mongo`
 8. `docker build -t discord-rss .`
 9. `docker run -d --name discord-rss --link discord-rss-mongodb:mongo discord-rss`
 
