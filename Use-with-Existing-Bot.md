@@ -17,7 +17,7 @@ drss.login(client) // It'll start automatically when client is 'ready'
 client.login('token')
 ```
 
-``js
+```js
 // If it's already defined somewhere
 const Discord = require('discord.js')
 const DiscordRSS = require('module-name')
