@@ -12,7 +12,21 @@ drss.login("token")
 const Discord = require('discord.js')
 const DiscordRSS = require('module-name')
 const client = new Discord.Client()
-const drss = new DiscordRSS.Client(client)
+const drss = new DiscordRSS.Client()
+drss.login(client) // It'll start automatically when client is 'ready'
+client.login('token')
+```
 
-client.login('token');
+``js
+// If it's already defined somewhere
+const Discord = require('discord.js')
+const DiscordRSS = require('module-name')
+const client = new Discord.Client()
+
+client.on('ready' => {
+    const drss = new DiscordRSS.Client(client)
+    drss.login(client)
+})
+
+client.login('token')
 ```
