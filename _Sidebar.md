@@ -32,4 +32,4 @@
     * [FAQ](https://github.com/synzen/Discord.RSS/wiki/FAQ)
     * [Cookie Usage](https://github.com/synzen/Discord.RSS/wiki/Cookie-Usage-(v2.2))
     * [RSS Logic](https://github.com/synzen/Discord.RSS/wiki/RSS-Logic-(v2.2))
-    * [Use with Existing Bot](https://github.com/synzen/Discord.RSS/wiki/Use-with-Existing-Bot)
+    * [Use with Existing Bot](https://github.com/synzen/Discord.RSS/wiki/Use-with-Existing-Bot-(v2.2))
