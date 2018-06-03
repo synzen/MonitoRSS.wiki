@@ -18,9 +18,9 @@ I suggest using `docker-compose` since it's much easier to deal with, but you ma
 
 #### `docker`
 
-7. `docker run -d -p 27017:27017 --name discord-rss-mongo -v ./data:/data/db mongo`
+7. `docker run -d -p 27017:27017 --name discord-rss-mongodb -v ./data:/data/db mongo`
 8. `docker build -t discord-rss .`
-9. `docker run -d --name discord-rss --link discord-rss-mongo:mongo discord-rss`
+9. `docker run -d --name discord-rss --link discord-rss-mongodb:mongo discord-rss`
 
 #### `docker-compose`
 
@@ -35,7 +35,7 @@ I suggest using `docker-compose` since it's much easier to deal with, but you ma
 |-|-|-|
 |Build*|`docker build -t discord-rss .`|`docker-compose build`|
 |Build* & Run\*\*||`docker-compose up --build -d`|
-|Run\*\*|`docker run -d --name discord-rss --link discord-rss-mongo:mongo discord-rss`|`docker-compose up -d`
+|Run\*\*|`docker run -d --name discord-rss --link discord-rss-mongodb:mongo discord-rss`|`docker-compose up -d`
 |Follow Log|`docker logs discord-rss -f`|`docker-compose logs -f`|
 
 \* Building is necessary if you've updated files
