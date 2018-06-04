@@ -1,6 +1,6 @@
 # Simple Way
 
-Use the same token
+Use the same bot token
 
 # Programmatically
 
