@@ -4,8 +4,6 @@ Use the same bot token
 
 # Programmatically
 
-To set config values, provide an object as the first parameter of `DiscordRSS.Client()` with the same config object as the one in the repo. Everything will be set at default unless you specify otherwise in this object.
-
 For the most efficient use, follow the below formats.
 
 ### Non-sharded (<2500 guilds)
@@ -13,7 +11,7 @@ For the most efficient use, follow the below formats.
 ```js
 // If the client is not predefined
 const DiscordRSS = require('module-name')
-const drss = new DiscordRSS.Client()
+const drss = new DiscordRSS.Client({ bot: { prefix: '~' } }) // Override the default config values here
 drss.login('token')
 ```
 OR
