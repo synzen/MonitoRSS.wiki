@@ -30,6 +30,7 @@ client.login('token')
 
 ### Sharded
 
+#### ShardingManager
 ```js
 // If it's not predefined. Shards will automatically be created if necessary.
 const DiscordRSS = require('module-name')
@@ -49,7 +50,7 @@ You must log in `DiscordRSS.Client` with the `ShardingManager` after you define 
 
 If you use your token for `DiscordRSS.Client` instead, it will create and login its own `ShardingManager` instead of using your predefined one.
 
-
+#### Shard
 ```js
 // (myShardFile.js)
 // Use the code for the two cases of non-sharded above
