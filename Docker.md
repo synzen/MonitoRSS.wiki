@@ -19,13 +19,17 @@ Docker Image: https://hub.docker.com/r/synzen/discord.rss/
 
 #### `docker`
 
-6. `docker run -d --expose 27017 --name discord-rss-mongodb -v ./data:/data/db mongo`
-7. `docker build -t discord-rss .`
-8. `docker run -d --name discord-rss --link discord-rss-mongodb:mongo discord-rss`
+1. `docker pull synzen/discord.rss`
+2. `docker run -d --expose 27017 --name discord-rss-mongodb -v ./data:/data/db mongo`
+3. Set environment variable `DRSS_BOT_TOKEN` to your token
+4. `docker run -d --name discord-rss --link discord-rss-mongodb:mongo synzen/discord.rss`
 
 #### `docker-compose`
 
-6. `docker-compose up --build -d`
+1. Clone bot files
+2. Set your `config.bot.token`
+3. `cd` into it
+4. `docker-compose up --build -d`
 
 
 ### Usage
