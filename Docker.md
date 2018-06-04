@@ -18,13 +18,13 @@ I suggest using `docker-compose` since it's much easier to deal with, but you ma
 1. Clone bot files
 2. Set your `config.bot.token`
 3. `docker run -d --expose 27017 --name discord-rss-mongodb -v ./data:/data/db mongo`
-4. `docker run built -t discord-rss`
+4. `docker run build -t discord-rss`
 5. `docker run -d --name discord-rss --link discord-rss-mongodb:mongo discord-rss`
 
 #### `docker-compose`
 
 1. Clone bot files
-2. Set your `config.bot.token`
+2. Set your `config.bot.token` in config.json
 3. `cd` into it
 4. `docker-compose up --build -d`
 
