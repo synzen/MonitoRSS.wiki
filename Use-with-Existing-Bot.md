@@ -41,11 +41,11 @@ OR
 // If it's already defined (manager.js)
 const Discord = require('discord.js')
 const DiscordRSS = require('module-name')
-const manager = new Discord.ShardingManager('./shard.js')
+const manager = new Discord.ShardingManager('./myShardFile.js')
 const drss = new DiscordRSS.Client(manager) // MUST be initialized with the manager!
 ```
 ```js
-// (shard.js)
+// (myShardFile.js)
 const Discord = require('discord.js')
 const DiscordRSS = require('module-name')
 const client = new Discord.Client()
