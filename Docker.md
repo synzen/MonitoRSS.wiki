@@ -8,15 +8,6 @@ I suggest using `docker-compose` since it's much easier to deal with, but you ma
 
 Docker Image: https://hub.docker.com/r/synzen/discord.rss/
 
-### Preparation
-
-1. Clone bot files into a directory.
-2. Create and get a bot token from https://discordapp.com/developers/applications/me.
-    * "My Apps" -> "New App" -> Enter "App Name" and optionally add an app icon -> "Create App" -> "Create a Bot User"
-3. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
-4. Click "Generate OAuth2 URL" on the same page where you got your token, check the Bot scope and check whatever permissions you want it to have to generate the invite link, and invite the bot to your server.
-5. `cd` to active directory, and use Docker to start by one of two ways:
-
 #### `docker`
 
 1. `docker pull synzen/discord.rss`
