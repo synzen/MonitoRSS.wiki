@@ -6,7 +6,7 @@ Use the same token
 
 To set config values, provide an object as the first parameter of `DiscordRSS.Client()` with the same config object as the one in the repo. Everything will be set at default unless you specify otherwise in this object.
 
-### Most efficient
+For the most efficient use, follow the below formats.
 
 #### Non-sharded (regular way)
 
