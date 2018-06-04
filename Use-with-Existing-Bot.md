@@ -11,7 +11,7 @@ For the most efficient use, follow the below formats.
 ```js
 // If the client is not predefined
 const DiscordRSS = require('module-name')
-const drss = new DiscordRSS.Client({ bot: { prefix: '~' } }) // Override the default config values here
+const drss = new DiscordRSS.Client({bot:{prefix:'~'}}) // Override default config values here
 drss.login('token')
 ```
 OR
