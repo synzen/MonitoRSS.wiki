@@ -31,7 +31,7 @@ client.login('token')
 #### Sharded
 
 ```js
-// If it's not defined
+// If it's not defined. Shards will automatically be created if necessary.
 const DiscordRSS = require('module-name')
 const drss = new DiscordRSS.Client()
 drss.login('token')
@@ -45,7 +45,7 @@ const manager = new Discord.ShardingManager('./shard.js')
 const drss = new DiscordRSS.Client(manager)
 ```
 ```js
-// shard.js
+// (shard.js)
 const Discord = require('discord.js')
 const DiscordRSS = require('module-name')
 const client = new Discord.Client()
