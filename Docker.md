@@ -8,12 +8,20 @@ I suggest using `docker-compose` since it's much easier to deal with, but you ma
 
 Docker Image: https://hub.docker.com/r/synzen/discord.rss/
 
-#### `docker`
+#### `docker` (from image)
 
 1. `docker pull synzen/discord.rss`
 2. `docker run -d --expose 27017 --name discord-rss-mongodb -v ./data:/data/db mongo`
 3. Set environment variable `DRSS_BOT_TOKEN` to your token
 4. `docker run -d --name discord-rss --link discord-rss-mongodb:mongo synzen/discord.rss`
+
+#### `docker` (locally)
+
+1. Clone bot files
+2. Set your `config.bot.token`
+3. `docker run -d --expose 27017 --name discord-rss-mongodb -v ./data:/data/db mongo`
+4. `docker run built -t discord-rss`
+5. `docker run -d --name discord-rss --link discord-rss-mongodb:mongo discord-rss`
 
 #### `docker-compose`
 
