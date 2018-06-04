@@ -28,7 +28,7 @@ drss.login(client) // Can be done before or after the client is 'ready'
 client.login('token')
 ```
 
-### Sharded
+### Sharded (>2500 guilds)
 
 #### ShardingManager
 ```js
