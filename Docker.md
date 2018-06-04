@@ -15,18 +15,17 @@ Docker Image: https://hub.docker.com/r/synzen/discord.rss/
     * "My Apps" -> "New App" -> Enter "App Name" and optionally add an app icon -> "Create App" -> "Create a Bot User"
 3. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
 4. Click "Generate OAuth2 URL" on the same page where you got your token, check the Bot scope and check whatever permissions you want it to have to generate the invite link, and invite the bot to your server.
-5. Change the default `config.database.uri` from `mongodb://localhost/rss` to `mongodb://mongo/rss`
-6. `cd` to active directory, and use Docker to start by one of two ways:
+5. `cd` to active directory, and use Docker to start by one of two ways:
 
 #### `docker`
 
-7. `docker run -d --expose 27017 --name discord-rss-mongodb -v ./data:/data/db mongo`
-8. `docker build -t discord-rss .`
-9. `docker run -d --name discord-rss --link discord-rss-mongodb:mongo discord-rss`
+6. `docker run -d --expose 27017 --name discord-rss-mongodb -v ./data:/data/db mongo`
+7. `docker build -t discord-rss .`
+8. `docker run -d --name discord-rss --link discord-rss-mongodb:mongo discord-rss`
 
 #### `docker-compose`
 
-7. `docker-compose up --build -d`
+6. `docker-compose up --build -d`
 
 
 ### Usage
