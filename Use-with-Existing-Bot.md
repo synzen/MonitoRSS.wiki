@@ -42,7 +42,7 @@ OR
 const Discord = require('discord.js')
 const DiscordRSS = require('module-name')
 const manager = new Discord.ShardingManager('./shard.js')
-const drss = new DiscordRSS.Client(manager)
+const drss = new DiscordRSS.Client(manager) // MUST be initialized with the manager!
 ```
 ```js
 // (shard.js)
@@ -50,6 +50,6 @@ const Discord = require('discord.js')
 const DiscordRSS = require('module-name')
 const client = new Discord.Client()
 const drss = new DiscordRSS.Client() 
-drss.login(client) // drss MUST login with the client!
+drss.login(client) // MUST login with the client!
 client.login('token')
 ```
