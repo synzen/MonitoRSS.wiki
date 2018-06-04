@@ -8,7 +8,7 @@ To set config values, provide an object as the first parameter of `DiscordRSS.Cl
 
 For the most efficient use, follow the below formats.
 
-### Non-sharded (regular way)
+### Non-sharded (<2500 servers/guilds)
 
 ```js
 // If the client is not predefined
