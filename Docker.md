@@ -21,7 +21,7 @@ I suggest using `docker-compose` since it's much easier to deal with, but you ma
 4. `docker run build -t discord-rss`
 5. `docker run -d --name discord-rss --link discord-rss-mongodb:mongo discord-rss`
 
-#### `docker-compose`
+#### `docker-compose` (locally)
 
 1. Clone bot files
 2. Set your `config.bot.token` in config.json
