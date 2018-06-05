@@ -51,7 +51,7 @@ If you use your token for `DiscordRSS.Client` instead, it will create and login 
 #### Shard
 ```js
 // (myShardFile.js)
-// Use the code for the two cases of non-sharded above
+// Use the code for the two cases of Regular (<2500 guilds) above
 ```
 If you use your token for `DiscordRSS.Client` instead, it will create and login its own client instead of using your predefined one.
 
