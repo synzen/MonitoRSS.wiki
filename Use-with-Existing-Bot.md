@@ -6,7 +6,7 @@ Use the same bot token
 
 For the most efficient use, follow the below formats.
 
-### Non-sharded (<2500 guilds)
+### Regular (<2500 guilds)
 
 ```js
 // If the client is not predefined
@@ -26,7 +26,7 @@ drss.login(client) // Can be done before or after the client is 'ready'
 client.login('token')
 ```
 
-### Sharded (>2500 guilds)
+### Sharding (>2500 guilds)
 
 #### ShardingManager
 ```js
