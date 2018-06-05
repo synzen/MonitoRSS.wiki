@@ -42,6 +42,7 @@ const Discord = require('discord.js')
 const DiscordRSS = require('module-name')
 const manager = new Discord.ShardingManager('./myShardFile.js')
 const drss = new DiscordRSS.Client(manager)
+drss.login(manager)
 ```
 
 **You must log in `DiscordRSS.Client` with the `ShardingManager` if it's predefined!** Its role is vital to the proper functioning of the shards! 
