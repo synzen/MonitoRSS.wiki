@@ -44,7 +44,7 @@ const manager = new Discord.ShardingManager('./myShardFile.js')
 const drss = new DiscordRSS.Client(manager)
 ```
 
-You must log in `DiscordRSS.Client` with the `ShardingManager` after you define it! Its role is vital to the proper functioning of the shards! 
+**You must log in `DiscordRSS.Client` with the `ShardingManager` if it's predefined!** Its role is vital to the proper functioning of the shards! 
 
 If you use your token for `DiscordRSS.Client` instead, it will create and login its own `ShardingManager` instead of using your predefined one.
 
@@ -55,4 +55,4 @@ If you use your token for `DiscordRSS.Client` instead, it will create and login 
 ```
 If you use your token for `DiscordRSS.Client` instead, it will create and login its own client instead of using your predefined one.
 
-If you do not log in the `DiscordRSS.Client` for your shard file, the bot will not do anything.
+**You must log in `DiscordRSS.Client` with the client if it's predefined!** Otherwise nothing will happen!
