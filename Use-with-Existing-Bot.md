@@ -56,4 +56,4 @@ If you use your token for `DiscordRSS.Client` instead, it will create and login 
 ```
 If you use your token for `DiscordRSS.Client` instead, it will create and login its own client instead of using your predefined one.
 
-**If it is predefined, you must log in `DiscordRSS.Client` with the client!** Otherwise nothing will happen!
+**If it's predefined, you must log in `DiscordRSS.Client` with the client!** Otherwise nothing will happen!
