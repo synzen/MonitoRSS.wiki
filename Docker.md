@@ -25,8 +25,7 @@ I suggest using `docker-compose` since it's much easier to deal with, but you ma
 
 1. Clone bot files
 2. Set your `config.bot.token` in config.json
-3. `cd` into it
-4. `docker-compose up --build -d`
+3. `docker-compose up --build -d`
 
 
 ### Usage
