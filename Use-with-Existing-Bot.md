@@ -45,7 +45,7 @@ const drss = new DiscordRSS.Client(manager)
 drss.login(manager)
 ```
 
-**You must log in `DiscordRSS.Client` with the `ShardingManager` if it's predefined!** Its role is vital to the proper functioning of the shards! 
+**If it's predefined, you must log in `DiscordRSS.Client` with the `ShardingManager`!** Its role is vital to the proper functioning of the shards! 
 
 If you use your token for `DiscordRSS.Client` instead, it will create and login its own `ShardingManager` instead of using your predefined one.
 
@@ -56,4 +56,4 @@ If you use your token for `DiscordRSS.Client` instead, it will create and login 
 ```
 If you use your token for `DiscordRSS.Client` instead, it will create and login its own client instead of using your predefined one.
 
-**You must log in `DiscordRSS.Client` with the client if it's predefined!** Otherwise nothing will happen!
+**If it is predefined, you must log in `DiscordRSS.Client` with the client!** Otherwise nothing will happen!
