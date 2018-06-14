@@ -1,6 +1,6 @@
 # Simple Way
 
-Use the same bot token
+[Setup](https://github.com/synzen/Discord.RSS/wiki/Setup) and use the same bot token
 
 # Programmatically
 
