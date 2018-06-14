@@ -44,7 +44,7 @@ OR
 // If the ShardingManager is predefined (manager.js)
 const Discord = require('discord.js')
 const DiscordRSS = require('module-name')
-const manager = new Discord.ShardingManager('./myShardFile.js', { respawn: false }) // Respawn must be false!
+const manager = new Discord.ShardingManager('./myShardFile.js', {respawn: false}) // Respawn must be false!
 const drss = new DiscordRSS.Client(manager)
 drss.login(manager)
 ```
