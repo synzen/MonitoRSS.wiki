@@ -8,7 +8,7 @@ Use the same bot token
 npm install discord.rss
 ```
 
-For the most efficient use, follow the below formats.
+For the most efficient use, follow the below formats for cases when the client is or isn't defined.
 
 ### Regular (<2500 guilds)
 
