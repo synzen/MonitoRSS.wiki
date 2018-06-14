@@ -4,6 +4,10 @@ Use the same bot token
 
 # Programmatically
 
+```
+npm install discord.rss
+```
+
 For the most efficient use, follow the below formats.
 
 ### Regular (<2500 guilds)
