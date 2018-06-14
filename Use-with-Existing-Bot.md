@@ -14,7 +14,7 @@ For the most efficient use, follow the below formats.
 
 ```js
 // If the client is not predefined
-const DiscordRSS = require('module-name')
+const DiscordRSS = require('discord.rss')
 const drss = new DiscordRSS.Client({bot:{prefix:'~'}}) // Override default config values here
 drss.login('token')
 ```
@@ -23,7 +23,7 @@ OR
 ```js
 // If the client is predefined
 const Discord = require('discord.js')
-const DiscordRSS = require('module-name')
+const DiscordRSS = require('discord.rss')
 const client = new Discord.Client()
 const drss = new DiscordRSS.Client()
 drss.login(client) // Can be done before or after the client is 'ready'
@@ -35,7 +35,7 @@ client.login('token')
 #### ShardingManager
 ```js
 // If it's not predefined. Shards will automatically be created if necessary.
-const DiscordRSS = require('module-name')
+const DiscordRSS = require('discord.rss')
 const drss = new DiscordRSS.Client()
 drss.login('token')
 ```
@@ -43,7 +43,7 @@ OR
 ```js
 // If the ShardingManager is predefined (manager.js)
 const Discord = require('discord.js')
-const DiscordRSS = require('module-name')
+const DiscordRSS = require('discord.rss')
 const manager = new Discord.ShardingManager('./myShardFile.js', {respawn: false}) // Respawn must be false!
 const drss = new DiscordRSS.Client(manager)
 drss.login(manager)
