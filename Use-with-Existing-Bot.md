@@ -8,8 +8,7 @@
 npm install discord.rss
 ```
 
-For the most efficient use, follow the below formats for cases when the client is or isn't defined.
-
+For the most efficient use, follow the below formats for whether the client is defined or not.
 ### Regular (<2500 guilds)
 
 ```js
