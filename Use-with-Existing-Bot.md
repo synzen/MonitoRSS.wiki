@@ -13,8 +13,9 @@ For the most efficient use, follow the below formats for whether the client is d
 
 ```js
 // If the client is not predefined
+const override = {bot:{prefix:'~'}, database: {uri: './sources'}} // Replace database.uri with a mongodb uri to use mongoDB for full features.
 const DiscordRSS = require('discord.rss')
-const drss = new DiscordRSS.Client({bot:{prefix:'~'}}) // Override default config values here
+const drss = new DiscordRSS.Client(override) // Optional config overrides
 drss.login('token')
 ```
 OR
