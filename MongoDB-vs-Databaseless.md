@@ -14,7 +14,7 @@ Used by setting a [MongoDB URI](https://docs.mongodb.com/manual/reference/connec
 
 ### Databaseless
 
-Used by setting a folder path in `config.database.uri`.
+Used by setting a folder path in `config.database.uri`. Both relative and absolute paths are accepted.
 
    * Guild profiles stored as JSON files in the folder path specified in `config.database.uri`
    * Blacklists not supported
