@@ -61,3 +61,30 @@ If you use your token for `DiscordRSS.Client` instead, it will create and login 
 If you use your token for `DiscordRSS.Client` instead, it will create and login its own client instead of using your predefined one.
 
 **If it's predefined, you must log in `DiscordRSS.Client` with the client!** Otherwise nothing will happen!
+
+## DiscordRSS.Client Parameters
+
+#### First Parameter
+
+The configuration object is passed in as the first parameter of `DiscordRSS.Client`, following the exact same format as config.json in the main directory. An additional config can be passed in that is not listed in config.json:
+
+|Config|Type|Description|
+|----|----|----|
+|`suppressLogLevels`|Array[String]|Log levels that should be hidden. valid levels are `"error"`, `"success"`, `"warning"` and `"info"`.|
+
+#### Second Parameter
+
+[Custom schedules](https://github.com/synzen/Discord.RSS/wiki/Custom-Schedules) is passed in here as an array of objects in the format of 
+
+```js
+[
+    {
+        refreshTimeMinutes: 60,
+        keywords: ["feed43"]
+    },
+    {
+        refreshTimeMinutes: 30,
+        keywords: ["other", "words"]
+    }
+]
+```
