@@ -37,7 +37,7 @@ Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. E
 
 |Config|Type|Description|
 |----|----|----|
-|`uri`*|String|[MongoDB connection string](https://docs.mongodb.com/manual/reference/connection-string/) *or* a directory for a databaseless configuration (both relative and absolute paths work).|
+|`uri`*|String|[MongoDB connection string](https://docs.mongodb.com/manual/reference/connection-string/) *or* a directory for a databaseless configuration (both relative and absolute paths work). See [here](https://github.com/synzen/Discord.RSS/wiki/MongoDB-vs-Databaseless) for differences.|
 |`connection`|Object|The [connection options object](http://mongoosejs.com/docs/connections.html#options) options passed through Mongoose. This can be used for other types of authentication. Irrelevant for databaseless.|
 |`clean`|Boolean|Drops all unused feed collections at the end of initialization. See the database cleaning section [below](https://github.com/synzen/Discord.RSS/wiki/Configuration#database-cleaning). Irrelevant for databaseless. Default is `false`.|
 |`articlesExpire`|Number|Number of days before articles are removed from the database. This affects how the bot decides what is new or not. Set to `0` to never expire. Irrelevant for databaseless. Default is `14`.|
