@@ -16,7 +16,7 @@ If you're using Docker, more specific instructions can be found [here](https://g
    * **MongoDB** - Recommended (*only 64-bit systems are supported*)
        * Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community).
        * Start the DB server in console by `mongod`, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`). It must be constantly running in the background.
-   * **Databaseless** (if mongoDB is not possible)
+   * **Databaseless** (if MongoDB is not possible)
        * Set the [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration#database) value of `database.uri` to a folder path where server profiles will be stored.
 8. Start the bot with `node server.js` or `nodejs server.js`. 
 
