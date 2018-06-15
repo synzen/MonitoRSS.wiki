@@ -10,8 +10,7 @@ If you're using Docker, more specific instructions can be found [here](https://g
 4. Create and get a bot token from https://discordapp.com/developers/applications/me.
     * "My Apps" -> "New App" -> Enter "App Name" and optionally add an app icon -> "Create App" -> "Create a Bot User"
 5. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
-6. Click "Generate OAuth2 URL" on the same page where you got your token, check the Bot scope and check whatever permissions you want it to have to generate the invite link, and invite the bot to your server.
-   * If you don't see the invite link, it means you do the previous step.
+6. Click "Generate OAuth2 URL" on the same page where you got your token, check the Bot scope and whatever permissions you want it to have to generate the invite link, and invite the bot to your server.
 7. Configure whether the bot should use a MongoDB database. See [here](https://github.com/synzen/Discord.RSS/wiki/MongoDB-vs-Databaseless) for the difference.
    * **MongoDB** - Recommended (*only 64-bit systems are supported*)
        * Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community).
