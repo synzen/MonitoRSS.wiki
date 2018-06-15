@@ -16,9 +16,9 @@ Used by setting a [MongoDB URI](https://docs.mongodb.com/manual/reference/connec
 
 ### Databaseless
 
-Used by setting a folder path in `config.database.uri`, or if you're using Docker, the env variable `DRSS_DATABASE_URI`.. Both relative and absolute paths are accepted.
+Used by setting a folder path in `config.database.uri`, or if you're using Docker, the env variable `DRSS_DATABASE_URI`. Both relative and absolute paths are accepted.
 
-   * Guild profiles stored as JSON files in the folder path specified in `config.database.uri` or `DRSS_DATABASE_URI`
+   * Guild profiles stored as JSON files in the folder path specified in the database uri
    * Blacklists not supported
    * Articles missed during bot downtime are not delivered
    * Begins to destabilize once there are thousands of guild profile JSON files
