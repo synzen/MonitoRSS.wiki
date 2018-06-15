@@ -1,9 +1,3 @@
-***
-
-**A 64-bit OS is *required* for MongoDB unless you can find a workaround. If your OS is not 64-bit, you may use an older but stable version of the bot on the [sql-master](https://github.com/synzen/Discord.RSS/tree/sql-master) branch.**
-
-***
-
 If you're using FreeBSD, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/issues/26), provided by Ultima.
 
 If you're using Docker, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/wiki/Docker).
@@ -17,19 +11,15 @@ If you're using Docker, more specific instructions can be found [here](https://g
     * "My Apps" -> "New App" -> Enter "App Name" and optionally add an app icon -> "Create App" -> "Create a Bot User"
 5. Put your bot token and change whatever else you need to in [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration).
 6. Click "Generate OAuth2 URL" on the same page where you got your token, check the Bot scope and check whatever permissions you want it to have to generate the invite link, and invite the bot to your server.
-   * If you don't see the invite link, it means you didn't go through step 6.
-7. Configure the bot to be databaseless or use mongoDB (see below).
+   * If you don't see the invite link, it means you do the previous step.
+7. Configure the bot to be databaseless or use mongoDB.
+   * **mongoDB** - Recommended (*only 64-bit systems are supported*)
+       * Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community).
+       * Start the DB server in console by `mongod`, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`). It must be constantly running in the background.
+   * **Databaseless** (if mongoDB is not possible)
+       * Set the [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration#database) value of `database.uri` to a folder path where server profiles will be stored.
 8. Start the bot with `node server.js` or `nodejs server.js`. 
 
-
-#### mongoDB - Recommended
-
-1. Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community). Note that only 64-bit systems are supported by MongoDB.
-2. Start the DB server in console by `mongod`, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`). It must be constantly running in the background.
-
-#### databaseless
-
-1. Set the [config](https://github.com/synzen/Discord.RSS/wiki/Configuration) value of `database.uri` to a folder path where server profiles will be stored.
 
 ### Sharding
 
