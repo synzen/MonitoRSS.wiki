@@ -1,5 +1,7 @@
 I suggest using `docker-compose` since it's much easier to deal with, but you may have to install it separately from `docker`. You should, of course, already [have docker installed](https://www.docker.com/community-edition#/download).
 
+See [here](https://github.com/synzen/Discord.RSS/wiki/MongoDB-vs-Databaseless) for the difference between MongoDB and Databaseless.
+
 ### `docker` (from [image](https://hub.docker.com/r/synzen/discord.rss/))
 
 #### MongoDB
