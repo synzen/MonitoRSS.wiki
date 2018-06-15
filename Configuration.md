@@ -74,7 +74,7 @@ Config|Type|Description|
 |`shards`|Number|Number of shards to spawn.|
 |`batchSize`|Number|Number of requests that must finish before proceeding to the next batch per retrieval cycle. Default is `400`.|
 |`processorMethod`|String|Define the [processing method](#processor-method) of feeds. Default is `"single"`.|
-|`parallel`|Number|Define the maximum number of parallel processors that will be forked during a cycle.|
+|`parallel`|Number|Define the maximum number of parallel processors that will be forked during a cycle. Only applicable if `processorMethod` is `"parallel"`.|
 ### Processor Method
 
 `"single"` - Default method to handle feeds in sequential batches all in a single process. Best for small amount of feeds.
