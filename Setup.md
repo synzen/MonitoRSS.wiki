@@ -13,7 +13,7 @@ If you're using Docker, more specific instructions can be found [here](https://g
 6. Click "Generate OAuth2 URL" on the same page where you got your token, check the Bot scope and check whatever permissions you want it to have to generate the invite link, and invite the bot to your server.
    * If you don't see the invite link, it means you do the previous step.
 7. Configure the bot to be databaseless or use mongoDB.
-   * **mongoDB** - Recommended (*only 64-bit systems are supported*)
+   * **MongoDB** - Recommended (*only 64-bit systems are supported*)
        * Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community).
        * Start the DB server in console by `mongod`, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`). It must be constantly running in the background.
    * **Databaseless** (if mongoDB is not possible)
