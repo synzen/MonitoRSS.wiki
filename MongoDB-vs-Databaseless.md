@@ -2,7 +2,7 @@ MongoDB is the database used to store guild profiles, guild profile backups, old
 
 Databaseless is when no database is used - allowing the bot to be deployed quicker with no database dependency, but at the expense of some features.
 
-The differences are summarized below.
+The differences are summarized below - otherwise, they are identical.
 
 ### MongoDB
 
