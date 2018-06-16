@@ -79,10 +79,12 @@ The configuration object is passed in as the first parameter of `DiscordRSS.Clie
 ```js
 [
     {
+        name: "feed43",
         refreshTimeMinutes: 60,
         keywords: ["feed43"]
     },
     {
+        name: "some other schedule name",
         refreshTimeMinutes: 30,
         keywords: ["other", "words"]
     }
