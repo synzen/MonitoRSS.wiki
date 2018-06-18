@@ -53,7 +53,7 @@ Simply add another object to the array like so:
                 }
             },
             {
-                "priority": 2
+                "priority": 2,
                 "filters" : {
                     "Author" : [
                         "~ImportantPersonsName"
