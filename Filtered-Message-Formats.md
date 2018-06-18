@@ -64,7 +64,7 @@ Simply add another object to the array like so:
         ]
 ```
 
-#### Priorities
+#### Resolving Multiple Filter Matches with Priorities
 
 Note that the second filtered format may conflict with the first one, resulting in the filters for both filtered formats passing. To resolve this, you should set a `priority` number greater or equal to 0. In this case, since the first format has a higher priority, the first format will be selected.
 
