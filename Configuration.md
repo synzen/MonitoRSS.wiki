@@ -64,6 +64,11 @@ Config|Type|Description|
 |`cycleMaxAge`|Number|Same as `defaultMaxAge` except instead of initialization, it applies to articles on every cycle. Usually not necessary to change unless feeds are incorrectly formatted that puts old articles as "new". Default is `1`.|
 |`defaultMessage`*|String|If no custom message is defined for a specific feed, this will be the message the feed will fallback to.|
 |`showRegexErrs`|Boolean|Log when a regex operation fails for a feed. Default is `true`.|
+|`imgPreviews`|Boolean|Toggle automatic Discord image link embedded previews for image links found inside placeholders such as {description}. Default is `true`.|
+|`imgLinksExistence`|Boolean|Remove image links found inside placeholders such as {description}. If disabled, all image src links in such placeholders will be removed. Default is `true`.|
+|`checkDates`|Boolean|Date checking ensures that articles that are 1 day(s) old or has invalid/no pubdates are't sent. Default is `true`.|
+|`formatTables`|Boolean|If table formatting is enabled, they should be enclosed in code blocks to ensure uniform spacing. Default is `false`.|
+|`toggleRoleMentions`|Boolean|Turns on role mentionability for any subscribed roles to a feed when articles are about to send, then immediately turns their mentionability off after the article has been sent. Only applies if roles are below the bot's highest role. Default is `false`.|
 
 ## advanced
 
