@@ -17,7 +17,7 @@ Custom comparisons can be used to compare other article properties that are not 
         "message" : "📰  |  **{title}**\n\n{description}\n\n{subscriptions}"
         "customComparisons" : [
             "description"
-        ], 
+        ]
     }
 }, 
 ```
