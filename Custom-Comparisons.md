@@ -14,7 +14,7 @@ Custom comparisons can be used to compare other article properties that are not 
         "title" : "some title", 
         "link" : "https://somefeed.com/feed.xml", 
         "channel" : "12345", 
-        "message" : "📰  |  **{title}**\n\n{description}\n\n{subscriptions}"
+        "message" : "📰  |  **{title}**\n\n{description}\n\n{subscriptions}",
         "customComparisons" : [
             "description"
         ]
