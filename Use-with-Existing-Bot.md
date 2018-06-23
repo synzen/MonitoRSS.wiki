@@ -4,8 +4,10 @@
 
 # Programmatically
 
+First install directly from dev branch via `npm install author/repo#branch`
 ```
-npm install discord.rss
+// 
+npm install synzen/discord.rss#dev
 ```
 
 For the most efficient use, follow the below formats for whether the client is defined or not.
