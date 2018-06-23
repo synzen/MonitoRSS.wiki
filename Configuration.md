@@ -32,6 +32,7 @@ Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. E
 |`controllerIds`|Array[String]|User IDs who have access to Bot Controller commands.|
 |`menuColor`|String|Sidebar color of the Discord embed menu commands, between 0 and 16777215. Must be an [*integer* color](https://www.shodor.org/stella2java/rgbint.html). Default is `7833753`.|
 |`deleteMenus`|Boolean|Automatically delete all messages sent within a series of menus after the series has completed. *This requires the Manage Channel permission.* Default is `false`.|
+|`commandAliases`|Object|An object key is what the command alias should be, and the value should be what the command is. For example: `"add": "rssadd"`.|
 
 ## database
 
