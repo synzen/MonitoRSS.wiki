@@ -31,7 +31,7 @@ Used by setting a folder path in `config.database.uri`, or if you're using Docke
       * `config.feeds.defaultMaxAge`
       * `config.feeds.cycleMaxAge`
 
-**Note that memory use will increase the more articles there are since past articles are stored in memory for reference to decide whether future articles are new or old.**
+**Note that memory use will increase while more and more articles are sent since they are stored in memory for reference to decide whether future articles are new or old.**
 
 ## What should I use?
 
