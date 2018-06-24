@@ -31,6 +31,8 @@ Used by setting a folder path in `config.database.uri`, or if you're using Docke
       * `config.feeds.defaultMaxAge`
       * `config.feeds.cycleMaxAge`
 
+**Note that memory use will increase the more articles there are since past articles are stored in memory for reference to decide whether future articles are new or old.**
+
 ## What should I use?
 
 MongoDB as originally intended. However, because MongoDB does not officially support for 64-bit OS, databaseless may be your only choice if your system is not 64-bit.
