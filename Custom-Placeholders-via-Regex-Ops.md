@@ -1,4 +1,4 @@
-Regular Expressions (regex) is an extremely powerful and versatile tool used to find, modify, and replace content. I have implemented the use of regex to further customize how you want your author, descriptions, summaries, and titles to look where you can specify your own parameters for each of the aforementioned placeholders for a specific feed.
+Regular Expressions (regex) is an extremely powerful and versatile tool used to find, modify, and replace content. I have implemented the use of regex to further customize how you want your content to look where you can specify your own parameters for each of the aforementioned placeholders for a specific feed.
 
 Suppose you want to remove/modify specific text. Or you want to remove some copyright text or whatever. Regex can do this.
 
@@ -10,7 +10,7 @@ Before applying any regexOps, I highly recommend you test your expressions and s
 
 
 ## Usage/Syntax
-Regex cannot be specified via Discord commands - you will have to modify your guild JSON profile to do so. Each regexOp object has a `name` key, where you will then refer to it in Discord as {placeholder:myName} where myName would be the value of the key. Placeholder is either title, author, summmary or description. Ex: {title:SpecialName}.
+Regex cannot be specified via Discord commands - you will have to modify your guild JSON profile to do so. Each regexOp object has a `name` key, where you will then refer to it in Discord as {placeholder:myName} where myName would be the value of the key. The placeholder can be any valid placeholder defined in rsstest for a feed. Ex: {title:SpecialName}.
 
 The object "regexOps" is added to a _feed object_, and the outline is this:
 
