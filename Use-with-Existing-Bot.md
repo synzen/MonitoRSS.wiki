@@ -4,8 +4,9 @@
 
 # Programmatically
 
-Install directly from dev branch via the format `npm install author/repo#branch`:
+Install with just `discord.rss` or directly from dev branch for the latest updates via the format `npm install author/repo#branch`:
 ```
+npm install discord.rss
 npm install synzen/discord.rss#dev
 ```
 
