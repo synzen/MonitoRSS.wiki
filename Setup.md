@@ -33,11 +33,3 @@ No need to worry about sharding unless your bot has 2500+ guilds.
 Do not *ever* post your bot token (or files containing your bot token) anywhere where anyone else can see or access it. With the token, your bot app can be accessed by anyone and might cause your account to be banned on behalf of someone else's actions. 
 
 I am not responsible for what happens if someone gets a hold of the token that happens to be the same one you use to run this bot.
-
-## Upgrading from v2.2
-
-See [here](https://github.com/synzen/Discord.RSS/wiki/Upgrading-from-v2.2)
-
-## Process Managers
-
-See [here](https://github.com/synzen/Discord.RSS/wiki/Process-Managers)
