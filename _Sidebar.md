@@ -30,3 +30,4 @@
 9. **Other Information**
     * [FAQ](https://github.com/synzen/Discord.RSS/wiki/FAQ)
     * [Use with Existing Bot](https://github.com/synzen/Discord.RSS/wiki/Use-with-Existing-Bot-(v2.2))
+    * [MongoDB vs Databaseless](https://github.com/synzen/Discord.RSS/wiki/MongoDB-vs-Databaseless)
