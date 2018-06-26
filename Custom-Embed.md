@@ -34,4 +34,4 @@ Examples for how the embed is formatted in JSON can be found under Examples in t
 
 ## Fields
 
-to be documented
+![](https://i.imgur.com/6oC5W7h.png)
