@@ -1,5 +1,5 @@
 ***
-**THIS PAGE IS OUTDATED.
+**THIS PAGE IS OUTDATED.**
 ***
 
 Everytime a new feed is initialized, a table is created in the database. Manually changing the name of a feed will create a new table for that feed, leaving the old one unmanaged and undeleted unless you manually delete it (or change the name back and remove it through Discord). The names are there more for database management than anything.
