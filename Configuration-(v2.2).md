@@ -1,5 +1,5 @@
 ***
-**THIS IS OUTDATED**
+**THIS IS OUTDATED. SEE [HERE](https://github.com/synzen/Discord.RSS/wiki/Configuration) INSTEAD.**
 ***
 
 
