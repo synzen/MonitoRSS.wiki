@@ -1,6 +1,5 @@
 ***
-[Dev Branch's Version](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands)
-
+**THIS PAGE IS OUTDATED. SEE [HERE](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands) INSTEAD.**
 ***
 
 
