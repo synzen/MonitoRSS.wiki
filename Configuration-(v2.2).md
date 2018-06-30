@@ -1,5 +1,5 @@
 ***
-[Dev Branch's Version](https://github.com/synzen/Discord.RSS/wiki/Configuration)
+**THIS IS OUTDATED**
 ***
 
 
