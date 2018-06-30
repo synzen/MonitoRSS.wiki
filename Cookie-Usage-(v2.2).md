@@ -1,3 +1,7 @@
+***
+**THIS PAGE IS OUTDATED.**
+***
+
 You may have experienced some feed links where they work fine in your browser, but the bot won't be able to connect to the feed link. This may be because the feed source requires authentication via cookies - something that can be created within a browser when connecting to the feed link. By adding a cookie to your feed, the site will be able to authenticate it is a recognized connection and will allow you to retrieve its contents.
 
 Adding cookies is possible by adding an argument to rssadd. An example would be `~rssadd somelink.com/rss [cookieKey=cookieValue]`. The cookie key and cookie value must have `=` between them. Multiple cookies can be added by separation with semicolons (`;`). All cookies must be surrounded by brackets.
