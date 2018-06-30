@@ -1,9 +1,7 @@
-# Dev Branch Notice
-
-If you're using the latest updates to dev branch, parts of the wiki has not been updated to include the transition from SQL to MongoDB.
-
-
 ***
+**THIS PAGE IS OUTDATED.**
+***
+
 
 Everything is organized by guild ID and handled through the folder  `./sources`. Each JSON file is named with their guild ID, and contains that guild's RSS feeds and customizations. The basic information a guild profile must have is `id`, and `sources` where `sources` is the list of feeds along with their customizations.
 
