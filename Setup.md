@@ -1,6 +1,8 @@
 If you're using FreeBSD, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/issues/26), provided by Ultima.
 
-If you're using Docker, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/wiki/Docker).
+If you're using Docker, see [here](https://github.com/synzen/Discord.RSS/wiki/Docker).
+
+If you're using Heroku, see [here](https://github.com/synzen/Discord.RSS/issues/45).
 
 
 1. Install [Node.js](https://nodejs.org/en/).
