@@ -31,7 +31,7 @@ Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. E
 |`prefix`*|String|Prefix for [Discord commands](https://github.com/synzen/Discord.RSS/wiki/Discord-Commands)|
 |`status`|String|Must be `"online"`, `"idle"`, `"dnd"` or `"invisible"`. Default is `"online"`.|
 |`activityType`|String|Must be `"PLAYING"`, `"WATCHING"`, `"LISTENING"`, `"STREAMING"` or an empty string. Default is `""`.|
-|`activityName`|String|What will be displayed next to the activity type. Default is `""`.|
+|`activityName`|String|Displayed next to the activity type. Default is `""`.|
 |`controllerIds`|Array[String]|User IDs who have access to Bot Controller commands.|
 |`menuColor`|String|Sidebar color of the Discord embed menu commands, between 0 and 16777215. Must be an [*integer* color](https://www.shodor.org/stella2java/rgbint.html). Default is `7833753`.|
 |`deleteMenus`|Boolean|Automatically delete all messages sent within a series of menus after the series has completed. *This requires the Manage Channel permission.* Default is `false`.|
