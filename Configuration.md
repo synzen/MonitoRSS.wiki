@@ -13,6 +13,8 @@ String - Text that must be enclosed with quotes. Example: `"my text"`
 
 Array[String] - Multiple strings enclosed by `[` and `]`, separated by commas. Example: `["mythinghere", "mysecondthinghere"]` or with a single item: `["myotherthing"]`
 
+Object - A [JSON](https://www.w3schools.com/js/js_json_syntax.asp) object.
+
 ## log
 
 |Config|Type|Description|
