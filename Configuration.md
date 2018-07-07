@@ -1,5 +1,7 @@
 Any configs with an asterisk `*` beside it indicates that it is *required* and the bot cannot function without them. There will be a automatic check on startup for any invalid/missing configs.
 
+These can all be changed in the config.json file, or if you're using the bot programmatically via npm see [here](https://github.com/synzen/Discord.RSS/wiki/Use-with-Existing-Bot).
+
 #### Type Definitions:
 
 Number - A non-negative integer (no quotes).
