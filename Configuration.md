@@ -1,6 +1,7 @@
-Any configs with an asterisk `*` beside it indicates that it is *required* and the bot cannot function without them. There will be a automatic check on startup for any invalid/missing configs.
+Configs are set in the config.json file, or if you're using the bot programmatically via npm, pass in the config object to override defaults as the first parameter to the constructor (see [here](https://github.com/synzen/Discord.RSS/wiki/Use-with-Existing-Bot) for more info on programmatically).
 
-These can all be changed in the config.json file, or if you're using the bot programmatically via npm see [here](https://github.com/synzen/Discord.RSS/wiki/Use-with-Existing-Bot).
+
+Any configs with an asterisk `*` beside it indicates that it is *required* and the bot cannot function without them. There will be a automatic check on startup for any invalid/missing configs.
 
 #### Type Definitions:
 
