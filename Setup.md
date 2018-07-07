@@ -1,3 +1,9 @@
+***
+
+**Do not follow these instructions if you're using this bot programmatically with `npm`. Follow [these](https://github.com/synzen/Discord.RSS/wiki/Use-with-Existing-Bot) instructions instead.**
+
+***
+
 If you're using FreeBSD, more specific instructions can be found [here](https://github.com/synzen/Discord.RSS/issues/26), provided by Ultima.
 
 If you're using Heroku, see [here](https://github.com/synzen/Discord.RSS/issues/45), provided by Macley-Kun.
