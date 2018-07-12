@@ -98,4 +98,4 @@ Config|Type|Description|
 
 `"parallel"` - Handle multiple batches at once, spawning a separate process for each batch. A multi-core processor is practically necessary for high number of feeds using this method. You'll know it won't work if you see mass connection failures with `log.linkErrs` config set to `true`. Performance can increase **immensely** when handling an extremely large number of feeds using this.
 
-Parallel is not the best choice for smaller amount of feeds because it needs time to spawn separate processes, and it's not worth to spawn a separate process just to handle a low amount of feeds.
+Parallel is not the best choice for smaller amount of feeds because it needs time to spawn separate processes, and it's not worth to spawn a separate process just to handle a small number of feeds.
