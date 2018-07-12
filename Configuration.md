@@ -78,7 +78,11 @@ Config|Type|Description|
 
 ## advanced
 
+***
+
 **Only change these if you *know* what you're doing. The defaults already provide the best performance in most cases.**
+
+***
 
 Config|Type|Description|
 |----|----|----|
