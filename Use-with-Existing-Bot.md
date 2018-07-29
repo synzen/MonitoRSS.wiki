@@ -4,11 +4,11 @@
 
 # Programmatically
 
-Install with just `discord.rss` or directly from dev branch for the latest updates via the format `npm install author/repo#branch`:
+Install with just `discord.rss`:
 ```
 npm install discord.rss
 ```
-or
+or directly from dev branch for the latest updates via the format `npm install author/repo#branch`:
 ```
 npm install synzen/discord.rss#dev
 ```
