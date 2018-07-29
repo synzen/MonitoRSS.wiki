@@ -1,12 +1,15 @@
 # Simple Way
 
-[Setup](https://github.com/synzen/Discord.RSS/wiki/Setup) and use the same bot token
+[Setup](https://github.com/synzen/Discord.RSS/wiki/Setup) and use the same bot token.
 
 # Programmatically
 
 Install with just `discord.rss` or directly from dev branch for the latest updates via the format `npm install author/repo#branch`:
 ```
 npm install discord.rss
+```
+or
+```
 npm install synzen/discord.rss#dev
 ```
 
