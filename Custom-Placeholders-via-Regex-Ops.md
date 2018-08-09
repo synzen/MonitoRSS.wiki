@@ -15,7 +15,7 @@ Regex cannot be specified via Discord commands - you will have to modify your gu
 The object "regexOps" is added to a _feed object_, and the outline is this:
 
 ```javascript
-"myFeedTableName": {
+"myFeedIdentifier": {
     "link": "whatever.com",
     "channel": "1234",
     "regexOps": {
