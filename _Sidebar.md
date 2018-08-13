@@ -14,6 +14,7 @@
 5. **[Feed Customization](https://github.com/synzen/Discord.RSS/wiki/Feed-Customization)**
     * [Custom Message](https://github.com/synzen/Discord.RSS/wiki/Custom-Message)
     * [Custom Embed](https://github.com/synzen/Discord.RSS/wiki/Custom-Embed)
+    * [Filtered Message Formats](https://github.com/synzen/Discord.RSS/wiki/Filtered-Message-Formats)
     * [Dates and Timezone](https://github.com/synzen/Discord.RSS/wiki/Dates-and-Timezone)
     * [Custom Placeholders via Regex Ops](https://github.com/synzen/Discord.RSS/wiki/Custom-Placeholders-via-Regex-Ops)
 
