@@ -25,9 +25,6 @@ An embed can normally contain [many items](https://cdn.discordapp.com/attachment
 |Timestamp|Date that is visually localized to every user.|
 
 
-To add embed fields, add `fields` after the command rssembed. For example, `~rssembed fields`. All placeholders are valid in fields as well.
-
-
 **Adding an embed will override the embed that Discord normally sends with links (see first image)**
 
 Examples for how the embed is formatted in JSON can be found under Examples in the Table of Contents.
@@ -35,3 +32,5 @@ Examples for how the embed is formatted in JSON can be found under Examples in t
 ## Fields
 
 ![](https://i.imgur.com/6oC5W7h.png)
+
+To add embed fields, add `fields` after the command rssembed. For example, `~rssembed fields`. All placeholders are valid in fields as well.
