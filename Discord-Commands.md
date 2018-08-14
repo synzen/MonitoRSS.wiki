@@ -50,6 +50,7 @@ For anyone with "Manage Channel" permission in the guild, or in a channel.
 |rssrefresh||Opens a menu to make a connection attempt for a feed to be readded to its cycle after it had failed `config.feedSettings.failLimit` times.|
 |rsssplit||Open a menu to customize message splitting settings for messages that exceed the character limit.|
 |rssclone|\<properties\>|Clone a feed's settings to other feed(s). Use command without arguments to see available properties.|
+|rssmove||Move a feed to another channel.|
 |rssoptions||Opens a menu for miscellaneous RSS options. Currently only 1 option - enable/disable title checking for a specific feed.|
 |rssstats||Show performance information/general stats on the bot gathered during its lifetime.|
 |forceexit||If the bot is not responding to commands in a channel because it thinks there's an active menu, use this to forcibly mark a channel as inactive.|
