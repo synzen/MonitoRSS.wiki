@@ -1,6 +1,6 @@
 ```javascript
-"sources": {
-    "name": "there",
+"feed_identifier": {
+    "title": "some title",
     "link": "http://somewebsite.com/rss/",
     "channel": "12345",
     "message": "My Message here!"
