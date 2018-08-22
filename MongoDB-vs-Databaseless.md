@@ -35,4 +35,4 @@ Used by setting a folder path in [`config.database.uri`](https://github.com/synz
 
 ## What should I use?
 
-MongoDB as originally intended. However, because MongoDB does not officially support for 64-bit OS, databaseless may be your only choice if your system is not 64-bit.
+MongoDB as originally intended. However, because MongoDB only officially supports 64-bit OS, databaseless may be your only choice if your system is not 64-bit.
