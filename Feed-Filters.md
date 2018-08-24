@@ -65,6 +65,14 @@ Example filter words and their respective example contents to be searched for th
 
 "Test Me" - BLOCKED
 
+#### Filter: `test` `another`
+
+"Testing here" - BLOCKED
+
+"Protest Another" - PASSED
+
+"Test Me" - PASSED
+
 #### Filters: `!test`, `~her`
 
 "Her Message" - PASSED
