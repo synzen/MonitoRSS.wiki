@@ -34,7 +34,7 @@ Object - A [JSON](https://www.w3schools.com/js/js_json_syntax.asp) object.
 |`status`|String|Must be `"online"`, `"idle"`, `"dnd"` or `"invisible"`. Default is `"online"`.|
 |`activityType`|String|Must be `"PLAYING"`, `"WATCHING"`, `"LISTENING"`, `"STREAMING"` or an empty string. Default is `""`. Rate limited by Discord.|
 |`activityName`|String|Displayed next to the activity type. Default is `""`. Rate limited by Discord.|
-|`streamActivity`|String|Stream URL for `"STREAMING"` activityType. only YouTube and Twitch links will be accepted by Discord. Rate limited by Discord.|
+|`streamActivity`|String|Stream URL for `"STREAMING"` activityType. only YouTube and Twitch links will be accepted by Discord. Default is `""`. Rate limited by Discord.|
 |`controllerIds`|Array[String]|User IDs who have access to Bot Controller commands. Default is `[]`.|
 |`menuColor`|String|Sidebar color of the Discord embed menu commands, between 0 and 16777215. Must be an [*integer* color](https://www.shodor.org/stella2java/rgbint.html). Default is `7833753`.|
 |`deleteMenus`|Boolean|Automatically delete all messages sent within a series of menus after the series has completed. *This requires the Manage Channel permission.* Default is `false`.|
