@@ -23,7 +23,6 @@ Bot controllers are specified through the config `controllerIds` via user IDs. S
 |setgame|*|Change the 'game' the bot is playing. Setting it to `null` will remove the game. Rate limited by Discord.|
 |setavatar|<url/file name>|Change the bot's avatar. Rate limited at 2 requests/10-15 min by Discord.|
 |setusername|*|_**USE SPARINGLY!**_ Change the bot's username. Heavily rate limited at 2 requests/hour by Discord.|
-|(set/remove)override|<guild id> (enforce)|Set a specific guild's feed limit. Add `enforce` as the last argument to forcibly remove feeds according to the new limit (from oldest to newest).|
 |blacklist/unblacklist|<guild id>|Have the bot ignore any commands from a certain guild and remove all feeds from the guild if any exists.|
 |restore|\<guild id\>|Restore a guild's profile from an attached JSON file (created by the Guild Manager command rssbackup).|
 |forceremove|<link> [\<reason\>]|Remove all sources from all guilds with this link with an optional reason after the link. A notification will be sent to all channels, with the reason listed if available.|
