@@ -25,7 +25,8 @@ Bot controllers are specified through the config `controllerIds` via user IDs. S
 |setusername|*|_**USE SPARINGLY!**_ Change the bot's username. Heavily rate limited at 2 requests/hour by Discord.|
 |blacklist/unblacklist|<guild id>|Have the bot ignore any commands from a certain guild and remove all feeds from the guild if any exists.|
 |restore|\<guild id\>|Restore a guild's profile from an attached JSON file (created by the Guild Manager command rssbackup).|
-|forceremove|<link> [\<reason\>]|Remove all sources from all guilds with this link with an optional reason after the link. A notification will be sent to all channels, with the reason listed if available.|
+|listguilds||Attach a file listing all the guilds the bot is in, sorted by number of members.|
+|showtrace|`true` or `false`|Show full error stack traces.|
 
 
 ## Guild Manager Commands
@@ -51,7 +52,12 @@ For anyone with "Manage Channel" permission in the guild, or in a channel.
 |rssclone|\<properties\>|Clone a feed's settings to other feed(s). Use command without arguments to see available properties.|
 |rssmove||Move a feed to another channel.|
 |rssoptions||Opens a menu for miscellaneous RSS options. Currently only 1 option - enable/disable title checking for a specific feed.|
+|rssdump||Opens a menu to send a text file showing the available raw placeholders of a feed for use.|
+|rssprefix|<prefix>|Specify a server-specific prefix to use for commands.|
+|rssalert|(add or remove) \<user id/mention\>|Specify users that should be notified when a feed has failed.|
 |rssstats||Show performance information/general stats on the bot gathered during its lifetime.|
+|rssversion||Show the current version of the bot|
+|rssinvite||Show the invite links for the bot|
 |forceexit||If the bot is not responding to commands in a channel because it thinks there's an active menu, use this to forcibly mark a channel as inactive.|
 
 ## User Commands
