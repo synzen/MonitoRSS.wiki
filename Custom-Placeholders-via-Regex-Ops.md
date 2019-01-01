@@ -47,6 +47,7 @@ The object "regexOps" is added to a _feed object_, and the outline is this:
     * *Optional* `"flags"` - Javascript [regex flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions#Advanced_searching_with_flags). Defaults to `"gi"`
 
 * *Optional* `"replacement"` - A replacement string value that will replace all instances of the search in the original string.
+* *Optional* `"replacementDirect"` - Directly input your own regex into the second argument of `.search` function for a replacement. This will override the `replacement` key.
 
 **If the `replacement` key is undefined (meaning the key does not exist), then your custom placeholder will return your search results.**
 
