@@ -90,14 +90,12 @@ Config|Type|Description|
 |----|----|----|
 |`shards`|Number|Number of shards to spawn.|
 |`batchSize`|Number|Number of requests that must finish before proceeding to the next batch per retrieval cycle. Default is `400`.|
-|`processorMethod`|String|Define the [processing method](#processor-method) of feeds. Default is `"single"`.|
-|`parallel`|Number|Define the maximum number of parallel processors that will be forked during a cycle. Only applicable if `processorMethod` is `"parallel"`.|
+|`processorMethod`|String|Define the [processing method](#processor-method) of feeds. Default is `"concurrent"`.|
+|`parallel`|Number|Define the maximum number of parallel processors that will be forked during a cycle. Only applicable if `processorMethod` is `"parallel-isolated"`.|
 ### Processor Method
 
-`"single"` - Default method to handle feeds in sequential batches all in a single process. Best for small amount of feeds.
+`"concurrent"` - Default method to handle feeds in sequential batches all in a single process. Best for small amount of feeds.
 
-`"isolated"` - Similar to single, except it will spawn a separate process for each batch in sequential order. After a batch is done, the process is killed and another one is forked. Best for large amount of feeds that often inhibits timely responses for commands from bot.
-
-`"parallel"` - Handle multiple batches at once, spawning a separate process for each batch. A multi-core processor is practically necessary for high number of feeds using this method. You'll know it won't work if you see mass connection failures with `log.linkErrs` config set to `true`. Performance can increase **immensely** when handling an extremely large number of feeds using this.
+`"parallel-isolated"` - Handle multiple batches at once, spawning a separate process for each batch. A multi-core processor is practically necessary for high number of feeds using this method. You'll know it won't work if you see mass connection failures with `log.linkErrs` config set to `true`. Performance can increase **immensely** when handling an extremely large number of feeds using this.
 
 Parallel is not the best choice for smaller amount of feeds because it needs time to spawn separate processes, and it's not worth to spawn a separate process just to handle a small number of feeds.
