@@ -38,6 +38,7 @@ Object - A [JSON](https://www.w3schools.com/js/js_json_syntax.asp) object.
 |`controllerIds`|Array[String]|User IDs who have access to Bot Controller commands. Default is `[]`.|
 |`menuColor`|String|Sidebar color of the Discord embed menu commands, between 0 and 16777215. Must be an [*integer* color](https://www.shodor.org/stella2java/rgbint.html). Default is `7833753`.|
 |`deleteMenus`|Boolean|Automatically delete all messages sent within a series of menus after the series has completed. *This requires the Manage Channel permission.* Default is `false`.|
+|`exitOnSocketIssues`|Boolean|Force the bot to stop if it encounters websocket issues. Default is `true`.|
 |`commandAliases`|Object|Keys should be the aliases and values should be what command the aliases are for. For example: `{ "add": "rssadd", "remove": "rssremove" }`.|
 
 ## database
@@ -66,8 +67,7 @@ Config|Type|Description|
 |`timeFallback`|Boolean|Use the current date and time if there was no time found for an article (regardless of whether a date was found). Default is `false`.|
 |`failLimit`|Number|The maximum amount of consecutive connection failures a link can have before it is ignored on subsequent cycles. Default is `0` (Unlimited).|
 |`notifyFail`|Boolean|Notify when the `failLimit` has been reached for a link in all Discord channels that it is active in. Default is `false`.|
-|`sendOldMessages`|Boolean|Send unseen messages that were not caught during bot downtime after it has restarted - this may result in message spam. Default is `false`.|
-|`defaultMaxAge`|Number|The max age (in days) that an article the bot will send to Discord during initialization if `sendOldMessages` is `true`. Default is `1`.|
+|`sendOldOnFirstCycle`|Boolean|Send unseen messages on the first feed cycle that were not caught during bot downtime after it has restarted. This may result in message spam after a long downtime. Default is `true`.|
 |`cycleMaxAge`|Number|Same as `defaultMaxAge` except instead of initialization, it applies to articles on every cycle. Usually not necessary to change unless feeds are incorrectly formatted that puts old articles as "new". Default is `1`.|
 |`defaultMessage`*|String|If no custom message is defined for a specific feed, this will be the message the feed will fallback to.|
 |`showRegexErrs`|Boolean|Log when a regex operation fails for a feed. Default is `true`.|
@@ -76,6 +76,7 @@ Config|Type|Description|
 |`checkDates`|Boolean|Date checking ensures that articles that are 1 day(s) old or has invalid/no pubdates are't sent. Default is `true`.|
 |`formatTables`|Boolean|If table formatting is enabled, they should be enclosed in code blocks to ensure uniform spacing. Default is `false`.|
 |`toggleRoleMentions`|Boolean|Turns on role mentionability for any subscribed roles to a feed when articles are about to send, then immediately turns their mentionability off after the article has been sent. Only applies if roles are below the bot's highest role. Default is `false`.|
+|`decode`|Object|Specify what encoding a particular feed has to decode it (for feeds with messed up characters). The feed URLs are the keys, and the encoding is the value.|
 
 ## advanced
 
