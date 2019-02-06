@@ -4,7 +4,7 @@
 A valid feed is a link containing a page with code:
 ![](http://i.imgur.com/aZLxhai.png)
 
-Google for online feed validators to check if it is a valid RSS feed.
+You must find a valid RSS feed link to add. You may then Google for online feed validators to check if it is a valid RSS feed.
 
 
 2. **Why are no articles coming in for my feed?**
