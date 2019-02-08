@@ -1,4 +1,4 @@
-Optionally use a process manager to keep the process running in the background (make sure you run it via Setup step 7 to resolve any issues *before* doing this):
+Optionally use a process manager to keep the process running in the background (make sure you manually run it after setting up to resolve any issues *before* doing this):
 
    * [Process Manager 2 (pm2)](https://www.npmjs.com/package/pm2)
    * [forever](https://www.npmjs.com/package/forever)
