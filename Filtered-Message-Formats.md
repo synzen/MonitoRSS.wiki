@@ -11,7 +11,7 @@ With filtered formats, you're able to set specific message/embed formats to spec
         "filteredFormats" : [
             {
                 "filters" : {
-                    "Author" : [
+                    "author" : [
                         "SomeImportantPersonsName"
                     ]
                 }, 
