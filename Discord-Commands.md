@@ -26,7 +26,7 @@ Bot controllers are specified through the config `controllerIds` via user IDs. S
 |blacklist/unblacklist|<guild id>|Have the bot ignore any commands from a certain guild and remove all feeds from the guild if any exists.|
 |restore|\<guild id\>|Restore a guild's profile from an attached JSON file (created by the Guild Manager command rssbackup).|
 |listguilds||Attach a file listing all the guilds the bot is in, sorted by number of members.|
-|showtrace|`true` or `false`|Show full error stack traces.|
+|showtrace|`1` or `0`|Show full error stack traces.|
 
 
 ## Guild Manager Commands
