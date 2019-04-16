@@ -36,7 +36,7 @@ For anyone with "Manage Channel" permission in the guild, or in a channel.
 |Command|Arguments|Description|
 |-------|-----------|----|
 |rsshelp||List all the commands.|
-|rssbackup||Backup the server's profile into an attached JSON file.|
+|rssbackup||Backup the server's profile into an attached JSON file. To restore it, you must be a controller and use the `restore` controller command.|
 |rssadd|<link>|Add feeds for that specific channel. Can add multiple links separated by `>`. Cookies are specified by enclosing them with brackets after the link and before `>`, each cookie separated by semicolons. `rssadd whatev.com [cookiekey=myvalue;something]`|
 |rssremove||Opens a menu to remove feeds.|
 |rssmessage||Opens a menu to set the custom text message of the feed that will be sent.|
