@@ -44,11 +44,9 @@ Simply add another object to the array like so:
                     ]
                 }, 
                 "message" : "Begone casuals! A very important person has replied!",
-                "embedMessage": {
-                    "properties": {
-                        "title": "Alert!"
-                    } 
-                }
+                "embeds": [{
+                    "title": "Alert!"
+                }]
             },
             {
                 "priority": 2,
