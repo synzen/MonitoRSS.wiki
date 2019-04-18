@@ -17,9 +17,8 @@ With filtered formats, you're able to set specific message/embed formats to spec
                 }, 
                 "message" : "Begone casuals! A very important person has replied!",
                 "embeds": [{
-                        "title": "Alert!"
-                    } 
-                ]
+                    "title": "Alert!"
+                }]
             }
         ]
     }
