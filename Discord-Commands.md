@@ -43,7 +43,7 @@ For anyone with "Manage Channel" permission in the guild, or in a channel.
 |rssembed|[fields]|Opens a menu to set embed properties to be sent in addition to its regular message. Add fields as an argument to add/remove embed fields.|
 |rssfilters||Opens a menu to add or remove filters for specific categories for a feed.|
 |rssdate||Opens a menu for date/timezone customizations only applicable if `{date}` placeholders are used.|
-|rssroles||Opens a menu to set role subscriptions - either global subscriptions that will mention a role every time a new article from a feed is posted, or filtered subscriptions where the role will only be mentioned with its role-specific filters. The role filters are done *after* the feed filters defined from `rssfilters` if they exist.|
+|rssmention||Opens a menu to set role subscriptions - either global subscriptions that will mention a role every time a new article from a feed is posted, or filtered subscriptions where the role will only be mentioned with its role-specific filters. The role filters are done *after* the feed filters defined from `rssfilters` if they exist.|
 |rsstest||Opens a menu to print out the properties for a specific RSS feed and its filter status on whether it passed (if filters exist), along with a randomly chosen feed of any age - in the defined message/embed format in config.json. This was to ease the pains of having to wait for an RSS feed to come just to see how it would look once you designed it in the config.|
 |rsscookies||Opens a menu to set a feed's cookies when requesting links.|
 |rsswebhook||Assign a webhook to send articles instead of the bot for a feed in a particular channel.|
