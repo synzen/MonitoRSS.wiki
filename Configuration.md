@@ -90,12 +90,6 @@ Config|Type|Description|
 |----|----|----|
 |`shards`|Number|Number of shards to spawn.|
 |`batchSize`|Number|Number of requests that must finish before proceeding to the next batch per retrieval cycle. Default is `400`.|
-|`processorMethod`|String|Define the [processing method](#processor-method) of feeds. Default is `"concurrent"`.|
-|`parallel`|Number|Define the maximum number of parallel processors that will be forked during a cycle. Only applicable if `processorMethod` is `"parallel-isolated"`.|
-### Processor Method
-
-`"concurrent"` - Default method to handle feeds in sequential batches all in a single process. Best for small amount of feeds.
-
-`"parallel-isolated"` - Handle multiple batches at once, spawning a separate process for each batch. A multi-core processor is practically necessary for high number of feeds using this method. You'll know it won't work if you see mass connection failures with `log.linkErrs` config set to `true`. Performance can increase **immensely** when handling an extremely large number of feeds using this.
-
-Parallel is not the best choice for smaller amount of feeds because it needs time to spawn separate processes, and it's not worth to spawn a separate process just to handle a small number of feeds.
+|`forkBatches`|Boolean|Whether batches should be handled in a separate process to decrease load on the main process.` Default is `false`.|
+|`parallelBatches`|Number|Define the number of parallel processors that will be forked during a cycle. Only applicable if `forkBatches` is `true`. Default is `1`.|
+|`parallelShards`|Number|Define the number of parallel shards that will run batches of links at any given time during a cycle. Only applicable if sharding is used. Default is `1`.|
