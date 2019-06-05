@@ -37,7 +37,7 @@ Object - A [JSON](https://www.w3schools.com/js/js_json_syntax.asp) object.
 |`streamActivity`|String|Stream URL for `"STREAMING"` activityType. only YouTube and Twitch links will be accepted by Discord. Default is `""`. Rate limited by Discord.|
 |`controllerIds`|Array[String]|User IDs who have access to Bot Controller commands. Default is `[]`.|
 |`menuColor`|String|Sidebar color of the Discord embed menu commands, between 0 and 16777215. Must be an [*integer* color](https://www.shodor.org/stella2java/rgbint.html). Default is `7833753`.|
-|`deleteMenus`|Boolean|Automatically delete all messages sent within a series of menus after the series has completed. *This requires the Manage Channel permission.* Default is `false`.|
+|`deleteMenus`|Boolean|Automatically delete all messages sent within a series of menus after the series has completed. *This requires the Manage Channel permission.* Default is `true`.|
 |`exitOnSocketIssues`|Boolean|Force the bot to stop if it encounters websocket issues. Default is `true`.|
 |`commandAliases`|Object|Keys should be the aliases and values should be what command the aliases are for. For example: `{ "add": "rssadd", "remove": "rssremove" }`.|
 
