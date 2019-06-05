@@ -49,14 +49,14 @@ OR
 // If the ShardingManager is predefined (manager.js)
 const Discord = require('discord.js')
 const DiscordRSS = require('discord.rss')
-const manager = new Discord.ShardingManager('./myShardFile.js', {respawn: false}) // Respawn must be false!
+const manager = new Discord.ClientManager('./myShardFile.js', {respawn: false}) // Respawn must be false!
 const drss = new DiscordRSS.Client(manager)
 drss.login(manager)
 ```
 
-**If it's predefined, you must log in `DiscordRSS.Client` with the `ShardingManager`!** Its role is vital to the proper functioning of the shards! 
+**If it's predefined, you must log in `DiscordRSS.Client` with the `ClientManager`!** Its role is vital to the proper functioning of the shards! 
 
-If you use your token for `DiscordRSS.Client` instead, it will create and login its own `ShardingManager` instead of using your predefined one.
+If you use your token for `DiscordRSS.Client` instead, it will create and login its own `ClientManager` instead of using your predefined one.
 
 #### Shard
 ```js
