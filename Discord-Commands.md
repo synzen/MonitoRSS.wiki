@@ -45,9 +45,8 @@ For anyone with "Manage Channel" permission in the guild, or in a channel.
 |rssdate||Opens a menu for date/timezone customizations only applicable if `{date}` placeholders are used.|
 |rssmention||Opens a menu to set role subscriptions - either global subscriptions that will mention a role every time a new article from a feed is posted, or filtered subscriptions where the role will only be mentioned with its role-specific filters. The role filters are done *after* the feed filters defined from `rssfilters` if they exist.|
 |rsstest||Opens a menu to print out the properties for a specific RSS feed and its filter status on whether it passed (if filters exist), along with a randomly chosen feed of any age - in the defined message/embed format in config.json. This was to ease the pains of having to wait for an RSS feed to come just to see how it would look once you designed it in the config.|
-|rsscookies||Opens a menu to set a feed's cookies when requesting links.|
 |rsswebhook||Assign a webhook to send articles instead of the bot for a feed in a particular channel.|
-|rssrefresh||Opens a menu to make a connection attempt for a feed to be readded to its cycle after it had failed `config.feedSettings.failLimit` times.|
+|rssrefresh||Make a connection attempts for a feeds to be readded to their respective cycles if they reached the connection failure limit (`config.feedSettings.failLimit`)|
 |rsssplit||Open a menu to customize message splitting settings for messages that exceed the character limit.|
 |rssclone|\<properties\>|Clone a feed's settings to other feed(s). Use command without arguments to see available properties.|
 |rssmove||Move a feed to another channel.|
