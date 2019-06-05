@@ -20,8 +20,6 @@
     * [Custom Placeholders via Regex Ops](https://github.com/synzen/Discord.RSS/wiki/Custom-Placeholders-via-Regex-Ops)
 
 6. **[Role Subscriptions](https://github.com/synzen/Discord.RSS/wiki/Role-Subscriptions)**
-    * [Global Subscription](https://github.com/synzen/Discord.RSS/wiki/Global-Subscriptions)
-    * [Filtered Subscription](https://github.com/synzen/Discord.RSS/wiki/Filtered-Subscriptions)
 
 7. **[Webhook Integration](https://github.com/synzen/Discord.RSS/wiki/Webhook-Integration)**
 
