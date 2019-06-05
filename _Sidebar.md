@@ -1,8 +1,9 @@
 #### Table of Contents
 
 1. **[Setup](https://github.com/synzen/Discord.RSS/wiki/Setup)**
-    * [Upgrading from v2.2](https://github.com/synzen/Discord.RSS/wiki/Upgrading-from-v2.2)
     * [Process Managers](https://github.com/synzen/Discord.RSS/wiki/Process-Managers)
+    * [Web Interface](https://github.com/synzen/Discord.RSS/wiki/Running-the-Web-Interface)
+    * [Upgrading from v2.2](https://github.com/synzen/Discord.RSS/wiki/Upgrading-from-v2.2)
 2. **[Configuration](https://github.com/synzen/Discord.RSS/wiki/Configuration)**
     * [Custom Schedules](https://github.com/synzen/Discord.RSS/wiki/Custom-Schedules)
     * [Extending Commands](https://github.com/synzen/Discord.RSS/wiki/Extending-Commands)
