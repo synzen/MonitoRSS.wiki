@@ -19,7 +19,7 @@
     * [Dates and Timezone](https://github.com/synzen/Discord.RSS/wiki/Dates-and-Timezone)
     * [Custom Placeholders via Regex Ops](https://github.com/synzen/Discord.RSS/wiki/Custom-Placeholders-via-Regex-Ops)
 
-6. **[Role Subscriptions](https://github.com/synzen/Discord.RSS/wiki/Role-Subscriptions)**
+6. **[Subscriptions](https://github.com/synzen/Discord.RSS/wiki/Subscriptions)**
 
 7. **[Webhook Integration](https://github.com/synzen/Discord.RSS/wiki/Webhook-Integration)**
 
