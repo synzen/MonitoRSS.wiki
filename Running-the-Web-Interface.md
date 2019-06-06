@@ -1,4 +1,4 @@
-These are general instructions on how to get the web UI up and running. Steps may vary depending on what other tools you may want to use.
+These are general instructions on how to get the web UI up and running. Steps may vary depending on what other tools you may want to use. If you're using a reverse proxy, **make sure it's not decoding the API routes**.
 
 # Setup
 
