@@ -2,7 +2,7 @@ These are general instructions on how to get the web UI up and running. Steps ma
 
 # Setup
 
-1. Install redis, and if it's not installed locally, set `config.database.redis` to your redis URI.
+1. Install Redis, and if it's not installed locally, set `config.database.redis` to your Redis URI. More instructions on how to install Redis can be found [here](https://github.com/synzen/Discord.RSS/issues/95) if you choose not to install it locally.
 
 ## HTTP
 1. Set `config.web.enabled` to `true`.
