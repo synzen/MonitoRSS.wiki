@@ -27,7 +27,7 @@ Bot controllers are specified through the config `controllerIds` via user IDs. S
 |setstatus|\<status\>|Change the bot's status. Must be `"online"`, `"idle"`, `"invisible"`, or `"dnd"` (case sensitive).|
 |restore|\<guild id\>|Restore a guild's profile from an attached JSON file (created by the Guild Manager command rssbackup).|
 |dbbackup||`mongodump` the relevant database collections. Will only work if MongoDB is used, and is hosted locally. Exports out to settings/dbbackup.|
-|dbrestore||`mongorestore`s the collections in settings/dbbackup. Will only work if MongoDB is used.|
+|dbrestore||`mongorestore` the collections in settings/dbbackup. Will only work if MongoDB is used.|
 |listguilds||Attach a file listing all the guilds the bot is in, sorted by number of members.|
 |showtrace|`1` or `0`|Show full error stack traces.|
 
