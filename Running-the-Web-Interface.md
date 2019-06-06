@@ -5,19 +5,19 @@ These are general instructions on how to get the web UI up and running. Steps ma
 1. Install Redis, and if it's not installed locally, set `config.database.redis` to your Redis URI. More instructions on how to install Redis can be found [here](https://github.com/synzen/Discord.RSS/issues/95) if you choose not to install it locally.
 
 ## HTTP
-1. Set `config.web.enabled` to `true`.
-2. Set `config.web.sessionSecret` to a random string. See [here](https://martinfowler.com/articles/session-secret.html#WhatIsASessionSecret) for the importance of your session secret.
-3. Set `config.web.port` to whatever number for your HTTP port.
-4. Set `config.web.redirectUri` to your domain with `/authorize/` appended. For example, `http://www.website.com/authorize`.
+2. Set `config.web.enabled` to `true`.
+3. Set `config.web.sessionSecret` to a random string. See [here](https://martinfowler.com/articles/session-secret.html#WhatIsASessionSecret) for the importance of your session secret.
+4. Set `config.web.port` to whatever number for your HTTP port.
+5. Set `config.web.redirectUri` to your domain with `/authorize/` appended. For example, `http://www.website.com/authorize`.
     * If you don't have a domain, set to `http://local_ip:port`, replacing `local_ip` with your local ip and `port` with what you set `config.web.port` to.
     * Exchange `http` for `https` if you want (only if you're using HTTPS). 
-5. Set `config.web.clientId` to your application ID retrieved from [Discord Developers](https://discordapp.com/developers/applications/).
-6. Set `config.web.clientSecret` to your application secret retrieved from [Discord Developers](https://discordapp.com/developers/applications/).
+6. Set `config.web.clientId` to your application ID retrieved from [Discord Developers](https://discordapp.com/developers/applications/).
+7. Set `config.web.clientSecret` to your application secret retrieved from [Discord Developers](https://discordapp.com/developers/applications/).
 
-## HTTPS
-1. Do all the steps above for HTTP.
-2. Set `config.web.https.enabled` to `true`.
-3. Set your `config.web.https.privateKey`, `config.web.https.certificate` and `config.web.https.chain` paths to the relevant files.
+## HTTPS (Optional)
+8. Do all the steps above for HTTP.
+9. Set `config.web.https.enabled` to `true`.
+10. Set your `config.web.https.privateKey`, `config.web.https.certificate` and `config.web.https.chain` paths to the relevant files.
 
 # Access
 
