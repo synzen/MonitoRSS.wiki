@@ -2,6 +2,8 @@ These are general instructions on how to get the web UI up and running. Steps ma
 
 # Setup
 
+1. Install redis, and if it's not installed locally, set `config.database.redis` to your redis URI.
+
 ## HTTP
 1. Set `config.web.enabled` to `true`.
 2. Set `config.web.sessionSecret` to a random string. See [here](https://martinfowler.com/articles/session-secret.html#WhatIsASessionSecret) for the importance of your session secret.
