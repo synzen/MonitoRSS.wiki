@@ -16,7 +16,6 @@ These are general instructions on how to get the web UI up and running. Steps ma
 8. Set `config.web.clientSecret` to your application secret retrieved from [Discord Developers](https://discordapp.com/developers/applications/).
 
 ## HTTPS (Optional)
-8. Do all the steps above for HTTP.
 9. Set `config.web.https.enabled` to `true`.
 10. Set your `config.web.https.privateKey`, `config.web.https.certificate` and `config.web.https.chain` paths to the relevant files.
 
