@@ -2,20 +2,6 @@ Filters can be added to control what feeds get sent to Discord. There are four c
 
 I repeat - categories are things set by the feed author, and not by you. Setting a filter to a category that does not exist/is not identified by rsstest will cause all articles of the feed to fail the filter.
 
-```javascript
-"myFeedTableName": {
-    "link": "http://somewebsite.com/rss/",
-    "channel": "12345",
-    "message": "My Message here!",
-    "filters": {
-        "Title": ["Title Filter Here!", "another one~"],
-        "Description": ["Description Filter!"],
-        "Summary": ["Summary Filter Here!"],
-        "Author": ["Author Filter!"]
-    }
-}
-```
-
 The filters are essentially "OR" filters, and are *case insensitive*. This meaning that if *any* of the words defined in the filters are found in the feed in their respective categories, then it will pass the filter and be sent to Discord.
 
 ## Modifiers
