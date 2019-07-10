@@ -9,7 +9,7 @@ These are general instructions on how to get the web UI up and running. Steps ma
 3. Set `config.web.enabled` to `true`.
 4. Set `config.web.sessionSecret` to a random string. See [here](https://martinfowler.com/articles/session-secret.html#WhatIsASessionSecret) for the importance of your session secret.
 5. Set `config.web.port` to whatever number for your HTTP port.
-6. Set `config.web.redirectUri` to your domain with `/authorize/` appended. For example, `http://www.website.com/authorize`.
+6. Set `config.web.redirectUri` to your domain with `/authorize` appended. For example, `http://www.website.com/authorize`.
     * If you don't have a domain, set to `http://local_ip:port`, replacing `local_ip` with your local ip and `port` with what you set `config.web.port` to.
     * Exchange `http` for `https` if you want (only if you're using HTTPS). 
 7. Add the same `config.web.redirectUri` to your bot application at [Discord Developers](https://discordapp.com/developers/applications/) in the OAuth 2 section.
