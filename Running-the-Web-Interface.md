@@ -1,5 +1,7 @@
 These are general instructions on how to get the web UI up and running. Steps may vary depending on what other tools you may want to use. If you're using a reverse proxy, **make sure it's not decoding request URIs**. For apache, see [here](https://stackoverflow.com/questions/4390436/need-to-allow-encoded-slashes-on-apache). For nginx, see [here](https://serverfault.com/questions/459369/disabling-url-decoding-in-nginx-proxy).
 
+Note that MongoDB is **required**.
+
 # Setup
 
 1. Run `cd web && npm install`. This shouldn't be necessary since it should be automatically done after using `npm install`, but if it complains about missing dependencies, be sure to do this.
