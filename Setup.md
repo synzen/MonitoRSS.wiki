@@ -19,7 +19,7 @@ If you're using Docker, see [here](https://github.com/synzen/Discord.RSS/wiki/Do
 6. Click "OAuth2" on the left panel, check the "bot" scope on top, check whatever permissions at the bottom, and use the generated invite URL to invite the bot. 
 7. Configure whether the bot should use a MongoDB database. See [here](https://github.com/synzen/Discord.RSS/wiki/MongoDB-vs-Databaseless) for the difference.
    * **MongoDB** - Recommended (*only 64-bit systems are supported*)
-       * Install [MongoDB](https://www.mongodb.com/download-center?jmp=nav#community).
+       * Install [MongoDB](https://www.mongodb.com/download-center/community).
        * Start the DB server in console by `mongod`, or automatically on bootup (ubuntu/debian `sudo systemctl enable mongod.service`). It must be constantly running in the background.
    * **Databaseless** (if MongoDB is not possible)
        * Set the [config.json](https://github.com/synzen/Discord.RSS/wiki/Configuration#database) value of `database.uri` to a folder path where guild profiles will be stored.
