@@ -68,10 +68,10 @@ Usable by anyone in guild.
 
 |Command|Arguments|Description|
 |-------|-----------|----|
-|subme|<role name/mention>|Enabled/disabled by "Manage Roles" permission. Shows a list of feeds with their roles\* that can be added to the user. Add the role name/mention to add the role.
-|unsubme|<role name/mention>|Enabled/disabled by "Manage Roles" permission. Shows a list of feeds with their respective roles\*\* that can be removed from the user. Add the role name/mention to remove that role from the user.
+|subme|<role name/mention>|Enabled/disabled by "Manage Roles" permission. Shows a list of feeds with their roles¹ that can be added to the user. Add the role name/mention to add the role.
+|unsubme|<role name/mention>|Enabled/disabled by "Manage Roles" permission. Shows a list of feeds with their respective roles² that can be removed from the user. Add the role name/mention to remove that role from the user.
 
 
-\*Roles that are *beneath* the bot's role order (handled in role settings), and are subscribed to feeds.
+¹Roles that are *beneath* the bot's role order (handled in role settings), and are subscribed to feeds.
 
-\*\*Roles that are *beneath* the bot's role order (handled in role settings).
+²Roles that are *beneath* the bot's role order (handled in role settings).
