@@ -90,6 +90,6 @@ Config|Type|Description|
 |----|----|----|
 |`shards`|Number|Number of shards to spawn.|
 |`batchSize`|Number|Number of requests that must finish before proceeding to the next batch per retrieval cycle. Default is `400`.|
-|`forkBatches`|Boolean|Whether batches should be handled in a separate process to decrease load on the main process.` Default is `false`.|
+|`forkBatches`|Boolean|Whether batches should be handled in a separate process to decrease load on the main process. Default is `false`.|
 |`parallelBatches`|Number|Define the number of parallel processors that will be forked during a cycle. Only applicable if `forkBatches` is `true`. Default is `1`.|
 |`parallelShards`|Number|Define the number of parallel shards that will run batches of links at any given time during a cycle. Only applicable if sharding is used. Default is `1`.|
