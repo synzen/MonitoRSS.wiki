@@ -2,7 +2,7 @@ Webhooks are basically custom bots anyone can create within 10 seconds with a cu
 
 ![Webhook Example](https://cdn.discordapp.com/attachments/267436614110806024/529472223027658763/unknown.png)
 
-Note that webhooks can only operate in the channel they are authorized to. Each webhook is specific to a particular feed. To first add webhooks:
+Note that webhooks can only operate in the channel they are authorized to. Each webhook is specific to a particular feed. To first add a webhook:
 1. Go to the feed's Discord channel settings
 2. Click Webhooks
 3. Create a new one.
