@@ -1,4 +1,4 @@
-# All wiki information pertains to master branch, not dev branch
+# All wiki information pertains to master branch
 
 Navigate via the table of contents in the right-side panel.
 
