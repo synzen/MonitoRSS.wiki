@@ -2,6 +2,8 @@ These are general instructions on how to get the web UI up and running. Steps ma
 
 Note that MongoDB and Redis are **required**.
 
+Note that **dev branch does not currently work with the web interface since it is a major rewrite - see https://github.com/synzen/Discord.RSS/projects/6 for progress**
+
 # Setup
 
 1. Run `cd web && npm install`. This shouldn't be necessary since it should be automatically done after using `npm install`, but if it complains about missing dependencies, be sure to do this.
