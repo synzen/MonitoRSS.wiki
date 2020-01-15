@@ -86,7 +86,7 @@ With database cleaning on, **all unused collections with numbers in them will be
 
 ***
 
-Config|Type|Description|
+|Config|Type|Description|
 |----|----|----|
 |`shards`|Number|Number of shards to spawn.|
 |`batchSize`|Number|Number of requests that must finish before proceeding to the next batch per retrieval cycle. Default is `400`.|
