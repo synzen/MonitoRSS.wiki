@@ -3,7 +3,7 @@ Configs are set in the config.json file, or if you're using the bot programmatic
 
 Any configs with an asterisk `*` beside it indicates that it is *required* and the bot cannot function without them. There will be a automatic check on startup for any invalid/missing configs.
 
-#### Type Definitions:
+**Type Definitions:**
 
 Number - A non-negative integer (no quotes).
 
