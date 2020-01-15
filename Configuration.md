@@ -57,7 +57,7 @@ With database cleaning on, **all unused collections with numbers in them will be
 
 ## feeds
 
-Config|Type|Description|
+|Config|Type|Description|
 |----|----|----|
 |`refreshTimeMinutes`|Number|Check for new feeds regularly at every interval specified in minutes. Default is `15`.|
 |`checkTitles`|Boolean|Add title checking to articles to ensure no article with the same title is sent. Only enable this if necessary. Default is `false`.|
