@@ -11,7 +11,7 @@ If you're using Heroku, see [here](https://github.com/synzen/Discord.RSS/issues/
 If you're using Docker, see [here](https://github.com/synzen/Discord.RSS/wiki/Docker).
 
 1. Install [Node.js](https://nodejs.org/en/) (must be at least v7).
-2. Clone bot files into a directory (**preferably [master branch](https://github.com/synzen/Discord.RSS/tree/master) - all documentation refers to master branch**).
+2. Clone bot files into a directory (**preferably [master branch](https://github.com/synzen/Discord.RSS/tree/master) - all documentation refers to master branch**. The default branch is dev.).
 3. Use `npm install` in the directory from console to install all dependencies/modules.
 4. Create and get a bot token from https://discordapp.com/developers/applications/.
     * "Create an Application" -> Click "Bot" on the left panel -> "Add Bot" -> Set icon and username -> "Save Changes" -> Click "Copy" under Token
