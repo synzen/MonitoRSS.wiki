@@ -24,7 +24,7 @@ See [here](https://github.com/synzen/Discord.RSS/wiki/MongoDB-vs-Databaseless) f
 
 1. Clone bot files
 2. Set your `config.bot.token`
-3. `docker run -d --expose 27017 --name discord-rss-mongodb -v data:/data/db mongo`
+3. `docker run -d --expose 27017 --name discord-rss-mongodb -v drss-db:/data/db mongo`
 4. `docker build --tag=discord-rss .`
 5. `docker run -d --name discord-rss --link discord-rss-mongodb:mongo discord-rss`
 
