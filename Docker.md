@@ -25,7 +25,7 @@ See [here](https://github.com/synzen/Discord.RSS/wiki/MongoDB-vs-Databaseless) f
 1. Clone bot files
 2. Set your `config.bot.token`
 3. `docker run -d --expose 27017 --name discord-rss-mongodb -v ./data:/data/db mongo`
-4. `docker run build --tag=discord-rss .`
+4. `docker build --tag=discord-rss .`
 5. `docker run -d --name discord-rss --link discord-rss-mongodb:mongo discord-rss`
 
 #### Databaseless
@@ -33,7 +33,7 @@ See [here](https://github.com/synzen/Discord.RSS/wiki/MongoDB-vs-Databaseless) f
 1. Clone bot files
 2. Set your `config.bot.token`
 3. Set your `config.database.uri` to a folder path
-4. `docker run build --tag=discord-rss .`
+4. `docker build --tag=discord-rss .`
 5. `docker run -d --name discord-rss --link discord-rss`
 
 
