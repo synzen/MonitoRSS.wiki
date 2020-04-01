@@ -6,7 +6,7 @@ By default, filters are:
 
 * "OR" Filters - if at least one of your filters are found in the feed in their respective categories, it will pass
 * case insensitive
-* are matched in the article when they have spaces around them (defining them as a "word")
+* are matched in the article when they have spaces around them (like english words)
 
 ## Modifiers
 
