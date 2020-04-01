@@ -1,6 +1,6 @@
-Filters can be added to control what feeds get sent to Discord. There are four categories for which filters can be applied to: title, description, summary, author and tag (AKA categories, set by feed author). Each article's content of these categories can be found via rsstest.
+Filters can be added to control what feeds get sent to Discord. There are four categories for which filters can be applied to: title, description, summary, author and tag (AKA categories, set by feed author). Each article's content of these categories can be found via `rsstest`.
 
-I repeat - categories are things set by the feed author, and not by you. Setting a filter to a category that does not exist/is not identified by rsstest will cause all articles of the feed to fail the filter.
+Categories are things set by the feed author, and not by you. Setting a filter to a category that does not exist/is not identified by `rsstest` will cause all articles of the feed to fail the filter.
 
 The filters are essentially "OR" filters, and are *case insensitive*. This meaning that if *any* of the words defined in the filters are found in the feed in their respective categories, then it will pass the filter and be sent to Discord.
 
