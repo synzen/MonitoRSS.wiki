@@ -68,3 +68,7 @@ Example filter words and their respective example contents to be searched for th
 "Test Her" - BLOCKED
 
 "Test Me" - BLOCKED
+
+## Testing
+
+To test your filters, use `rsstest` again to see the "Filter Results" in the test details.
