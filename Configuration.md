@@ -1,3 +1,9 @@
+# THIS WIKI REFERS TO v5 (OUTDATED)
+
+Refer to https://docs.discordrss.xyz for updated documentation concerning v6
+
+***
+
 Configs are set in the config.json file, or if you're using the bot programmatically via npm, pass in the config object to override defaults as the first parameter to the constructor (see [here](https://github.com/synzen/Discord.RSS/wiki/Use-with-Existing-Bot) for more info on programmatically).
 
 
