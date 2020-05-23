@@ -1,3 +1,8 @@
+# THIS WIKI REFERS TO v5 (OUTDATED)
+
+See the README for updated documentation concerning the latest versions
+
+***
 
 1. **Why am I getting "Reason: Invalid feed. Be sure to first validate your feed online" for rssadd?**
 
