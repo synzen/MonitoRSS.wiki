@@ -1,3 +1,9 @@
+# THIS WIKI REFERS TO v5 (OUTDATED)
+
+See the README for updated documentation concerning the latest versions
+
+***
+
 Subscriptions are basically mentions for users who want to be notified when a new article for a feed has arrived. They make the use of roles by mentioning roles or users. There are two types of subscriptions: Global and Filtered. 
 
 ## Global
