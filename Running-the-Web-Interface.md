@@ -1,3 +1,9 @@
+# THIS WIKI REFERS TO v5 (OUTDATED)
+
+Refer to https://docs.discordrss.xyz for updated documentation concerning v6
+
+***
+
 These are general instructions on how to get the web UI up and running. Steps may vary depending on what other tools you may want to use. If you're using a reverse proxy, **make sure it's not decoding request URIs**. For apache, see [here](https://stackoverflow.com/questions/4390436/need-to-allow-encoded-slashes-on-apache). For nginx, see [here](https://serverfault.com/questions/459369/disabling-url-decoding-in-nginx-proxy).
 
 Note that MongoDB and Redis are **required**.
