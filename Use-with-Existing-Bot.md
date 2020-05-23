@@ -1,3 +1,9 @@
+# THIS WIKI REFERS TO v5 (OUTDATED)
+
+See the README for updated documentation concerning the latest versions
+
+***
+
 # Simple Way
 
 [Setup](https://github.com/synzen/Discord.RSS/wiki/Setup) and use the same bot token.
