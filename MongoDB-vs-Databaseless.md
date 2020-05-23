@@ -1,3 +1,9 @@
+# THIS WIKI REFERS TO v5 (OUTDATED)
+
+See the README for updated documentation concerning the latest versions
+
+***
+
 MongoDB is the database used to store guild profiles, guild profile backups, old articles (for comparisons to see what is old and new) and blacklists. 
 
 Databaseless is when no database is used - allowing the bot to be deployed quicker with no database dependency, but at the expense of some features.
