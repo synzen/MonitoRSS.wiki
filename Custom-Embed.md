@@ -1,3 +1,9 @@
+# THIS WIKI REFERS TO v5 (OUTDATED)
+
+See the README for updated documentation concerning the latest versions
+
+***
+
 In case you don't know what an Embed is, its those fancy Discord messages with a box and text inside it - something that can't be sent via regular messaging. Discord automatically creates an embed for links, such as the one below:
 
 ![](http://i.imgur.com/QDtek1N.png)
