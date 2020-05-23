@@ -1,3 +1,7 @@
+# THIS WIKI REFERS TO v5 (OUTDATED)
+
+Refer to https://docs.discordrss.xyz for updated documentation concerning v6
+
 ***
 
 **Do not follow these instructions if you're using this bot programmatically with `npm`. Follow [these](https://github.com/synzen/Discord.RSS/wiki/Use-with-Existing-Bot) instructions instead.**
