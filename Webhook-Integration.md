@@ -1,3 +1,9 @@
+# THIS WIKI REFERS TO v5 (OUTDATED)
+
+See the README for updated documentation concerning the latest versions
+
+***
+
 Webhooks are basically custom bots anyone can create within 10 seconds with a custom avatar and username that the bot can redirect feed articles to so the bot won't be directly be sending messages! An example of what it can do:
 
 ![Webhook Example](https://cdn.discordapp.com/attachments/267436614110806024/529472223027658763/unknown.png)
