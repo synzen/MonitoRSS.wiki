@@ -1,3 +1,9 @@
+# THIS WIKI REFERS TO v5 (OUTDATED)
+
+Refer to https://docs.discordrss.xyz for updated documentation concerning v6
+
+***
+
 Filters can be added to control what feeds get sent to Discord. There are four categories for which filters can be applied to: title, description, summary, author and tag (AKA categories, set by feed author). Each article's content of these categories can be found via `rsstest`.
 
 Categories are things set by the feed author for each article, and not by you. Setting a filter to a category that does not exist/is not identified by `rsstest` will cause all articles of the feed to fail the filter.
