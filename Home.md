@@ -1,5 +1,3 @@
-# All wiki information pertains to master branch
+# THIS WIKI REFERS TO v5 (OUTDATED)
 
-Navigate via the table of contents in the right-side panel.
-
-If you have any ideas for improvements or additions, feel free to open up an issue.
+Refer to https://docs.discordrss.xyz for updated documentation concerning v6
