@@ -1,3 +1,9 @@
+# THIS WIKI REFERS TO v5 (OUTDATED)
+
+See the README for updated documentation concerning the latest versions
+
+***
+
 With filtered formats, you're able to set specific message/embed formats to specially specified filters. For example, if you have a feed that tracks all the replies in a forum thread, you're able to set filters that can select certain replies and set a separate message format for them. The format to specify filtered formats is as follows (in a guild profile):
 
 
