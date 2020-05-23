@@ -1,3 +1,9 @@
+# THIS WIKI REFERS TO v5 (OUTDATED)
+
+Refer to https://docs.discordrss.xyz for updated documentation concerning v6
+
+***
+
 To see the difference between MongoDB and databaseless, see [here](https://github.com/synzen/Discord.RSS/wiki/MongoDB-vs-Databaseless)
 
 ### MongoDB
